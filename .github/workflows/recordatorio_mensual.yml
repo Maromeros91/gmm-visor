@@ -1,0 +1,35 @@
+# Cada mes, el día 12, revisa si el visor ya tiene el mes anterior.
+# Si falta, abre un aviso (issue) en el repositorio con las instrucciones.
+name: Recordatorio mensual
+
+on:
+  schedule:
+    - cron: "17 16 12 * *"   # día 12 de cada mes, 10:17 h de Ciudad de México
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Revisar vigencia de los datos
+        id: v
+        run: python scripts/verificar_vigencia.py
+
+      - name: Abrir aviso si falta el mes
+        if: steps.v.outputs.atrasado == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TITULO: ${{ steps.v.outputs.titulo }}
+          CUERPO: ${{ steps.v.outputs.cuerpo }}
+        run: |
+          if gh issue list --state open --search "\"$TITULO\" in:title" --json number --jq 'length' | grep -qv '^0$'; then
+            echo "Ya existe un aviso abierto: $TITULO"
+          else
+            gh issue create --title "$TITULO" --body "$CUERPO"
+          fi

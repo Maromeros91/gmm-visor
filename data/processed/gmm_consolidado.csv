@@ -1,0 +1,1912 @@
+estado,clave,hotel,dia,Año,disp,ocu,ocu_res,ocu_ext,lle_res,lle_ext,tn_res,tn_ext,Mes_num,archivo,periodo,Mes
+Chiapas,CHP-PAL-001,Palenque,1,2026,144,17,14,3,52,6,29,5,1,gmm_2026_09.csv,2026-01,Enero
+Chiapas,CHP-PAL-001,Palenque,2,2026,144,37,32,5,83,7,36,5,1,gmm_2026_09.csv,2026-01,Enero
+Chiapas,CHP-PAL-001,Palenque,3,2026,144,50,44,6,109,13,38,10,1,gmm_2026_09.csv,2026-01,Enero
+Chiapas,CHP-PAL-001,Palenque,4,2026,144,45,36,9,99,13,35,9,1,gmm_2026_09.csv,2026-01,Enero
+Chiapas,CHP-PAL-001,Palenque,5,2026,144,28,19,9,36,9,20,7,1,gmm_2026_09.csv,2026-01,Enero
+Chiapas,CHP-PAL-001,Palenque,6,2026,144,14,10,4,15,2,8,1,1,gmm_2026_09.csv,2026-01,Enero
+Chiapas,CHP-PAL-001,Palenque,7,2026,144,33,31,2,64,3,31,2,1,gmm_2026_09.csv,2026-01,Enero
+Chiapas,CHP-PAL-001,Palenque,8,2026,144,31,27,4,66,8,40,5,1,gmm_2026_09.csv,2026-01,Enero
+Chiapas,CHP-PAL-001,Palenque,9,2026,144,35,32,3,47,4,28,3,1,gmm_2026_09.csv,2026-01,Enero
+Chiapas,CHP-PAL-001,Palenque,10,2026,144,43,37,6,56,9,26,7,1,gmm_2026_09.csv,2026-01,Enero
+Chiapas,CHP-PAL-001,Palenque,11,2026,144,17,12,5,13,4,5,4,1,gmm_2026_09.csv,2026-01,Enero
+Chiapas,CHP-PAL-001,Palenque,12,2026,144,14,8,6,12,11,10,10,1,gmm_2026_09.csv,2026-01,Enero
+Chiapas,CHP-PAL-001,Palenque,13,2026,144,13,10,3,17,0,15,0,1,gmm_2026_09.csv,2026-01,Enero
+Chiapas,CHP-PAL-001,Palenque,14,2026,144,14,10,4,6,1,5,1,1,gmm_2026_09.csv,2026-01,Enero
+Chiapas,CHP-PAL-001,Palenque,15,2026,144,18,15,3,39,6,24,8,1,gmm_2026_09.csv,2026-01,Enero
+Chiapas,CHP-PAL-001,Palenque,16,2026,144,31,22,9,28,11,23,11,1,gmm_2026_09.csv,2026-01,Enero
+Chiapas,CHP-PAL-001,Palenque,17,2026,144,38,28,10,53,10,20,7,1,gmm_2026_09.csv,2026-01,Enero
+Chiapas,CHP-PAL-001,Palenque,18,2026,144,18,12,6,17,4,12,4,1,gmm_2026_09.csv,2026-01,Enero
+Chiapas,CHP-PAL-001,Palenque,19,2026,144,12,11,1,15,0,11,0,1,gmm_2026_09.csv,2026-01,Enero
+Chiapas,CHP-PAL-001,Palenque,20,2026,144,15,11,4,17,6,11,7,1,gmm_2026_09.csv,2026-01,Enero
+Chiapas,CHP-PAL-001,Palenque,21,2026,144,14,10,4,14,2,9,3,1,gmm_2026_09.csv,2026-01,Enero
+Chiapas,CHP-PAL-001,Palenque,22,2026,144,12,10,2,13,0,10,0,1,gmm_2026_09.csv,2026-01,Enero
+Chiapas,CHP-PAL-001,Palenque,23,2026,144,22,17,5,37,8,26,7,1,gmm_2026_09.csv,2026-01,Enero
+Chiapas,CHP-PAL-001,Palenque,24,2026,144,26,23,3,36,2,13,1,1,gmm_2026_09.csv,2026-01,Enero
+Chiapas,CHP-PAL-001,Palenque,25,2026,144,7,6,1,10,0,5,0,1,gmm_2026_09.csv,2026-01,Enero
+Chiapas,CHP-PAL-001,Palenque,26,2026,144,9,7,2,13,6,9,6,1,gmm_2026_09.csv,2026-01,Enero
+Chiapas,CHP-PAL-001,Palenque,27,2026,144,13,10,3,22,2,10,3,1,gmm_2026_09.csv,2026-01,Enero
+Chiapas,CHP-PAL-001,Palenque,28,2026,144,11,6,5,4,8,3,6,1,gmm_2026_09.csv,2026-01,Enero
+Chiapas,CHP-PAL-001,Palenque,29,2026,144,14,7,7,21,4,10,3,1,gmm_2026_09.csv,2026-01,Enero
+Chiapas,CHP-PAL-001,Palenque,30,2026,144,18,13,5,24,11,17,10,1,gmm_2026_09.csv,2026-01,Enero
+Chiapas,CHP-PAL-001,Palenque,31,2026,144,34,27,7,66,14,36,7,1,gmm_2026_09.csv,2026-01,Enero
+Chiapas,CHP-PAL-001,Palenque,1,2026,144,45,32,13,42,17,19,15,2,gmm_2026_09.csv,2026-02,Febrero
+Chiapas,CHP-PAL-001,Palenque,2,2026,144,21,11,10,17,14,13,20,2,gmm_2026_09.csv,2026-02,Febrero
+Chiapas,CHP-PAL-001,Palenque,3,2026,144,19,8,11,15,2,8,3,2,gmm_2026_09.csv,2026-02,Febrero
+Chiapas,CHP-PAL-001,Palenque,4,2026,144,18,7,11,13,11,3,14,2,gmm_2026_09.csv,2026-02,Febrero
+Chiapas,CHP-PAL-001,Palenque,5,2026,144,21,9,12,17,8,11,9,2,gmm_2026_09.csv,2026-02,Febrero
+Chiapas,CHP-PAL-001,Palenque,6,2026,144,20,13,7,31,6,18,7,2,gmm_2026_09.csv,2026-02,Febrero
+Chiapas,CHP-PAL-001,Palenque,7,2026,144,23,14,9,25,12,11,9,2,gmm_2026_09.csv,2026-02,Febrero
+Chiapas,CHP-PAL-001,Palenque,8,2026,144,18,8,10,9,10,5,18,2,gmm_2026_09.csv,2026-02,Febrero
+Chiapas,CHP-PAL-001,Palenque,9,2026,144,13,7,6,11,0,10,0,2,gmm_2026_09.csv,2026-02,Febrero
+Chiapas,CHP-PAL-001,Palenque,10,2026,144,19,7,12,8,19,5,18,2,gmm_2026_09.csv,2026-02,Febrero
+Chiapas,CHP-PAL-001,Palenque,11,2026,144,21,6,15,5,12,4,9,2,gmm_2026_09.csv,2026-02,Febrero
+Chiapas,CHP-PAL-001,Palenque,12,2026,144,23,8,15,14,16,14,20,2,gmm_2026_09.csv,2026-02,Febrero
+Chiapas,CHP-PAL-001,Palenque,13,2026,144,31,17,14,34,14,20,11,2,gmm_2026_09.csv,2026-02,Febrero
+Chiapas,CHP-PAL-001,Palenque,14,2026,144,70,50,20,109,22,46,17,2,gmm_2026_09.csv,2026-02,Febrero
+Chiapas,CHP-PAL-001,Palenque,15,2026,144,21,9,12,15,12,10,11,2,gmm_2026_09.csv,2026-02,Febrero
+Chiapas,CHP-PAL-001,Palenque,16,2026,144,28,12,16,15,17,11,35,2,gmm_2026_09.csv,2026-02,Febrero
+Chiapas,CHP-PAL-001,Palenque,17,2026,144,23,7,16,12,11,4,24,2,gmm_2026_09.csv,2026-02,Febrero
+Chiapas,CHP-PAL-001,Palenque,18,2026,144,39,25,14,41,2,66,4,2,gmm_2026_09.csv,2026-02,Febrero
+Chiapas,CHP-PAL-001,Palenque,19,2026,144,35,23,12,10,8,11,20,2,gmm_2026_09.csv,2026-02,Febrero
+Chiapas,CHP-PAL-001,Palenque,20,2026,144,53,30,23,36,26,17,29,2,gmm_2026_09.csv,2026-02,Febrero
+Chiapas,CHP-PAL-001,Palenque,21,2026,144,74,44,30,67,31,30,15,2,gmm_2026_09.csv,2026-02,Febrero
+Chiapas,CHP-PAL-001,Palenque,22,2026,144,29,11,18,14,20,10,15,2,gmm_2026_09.csv,2026-02,Febrero
+Chiapas,CHP-PAL-001,Palenque,23,2026,144,37,20,17,32,8,18,7,2,gmm_2026_09.csv,2026-02,Febrero
+Chiapas,CHP-PAL-001,Palenque,24,2026,144,21,7,14,11,14,7,14,2,gmm_2026_09.csv,2026-02,Febrero
+Chiapas,CHP-PAL-001,Palenque,25,2026,144,14,7,7,8,0,7,0,2,gmm_2026_09.csv,2026-02,Febrero
+Chiapas,CHP-PAL-001,Palenque,26,2026,144,22,12,10,29,13,24,12,2,gmm_2026_09.csv,2026-02,Febrero
+Chiapas,CHP-PAL-001,Palenque,27,2026,144,47,31,16,71,48,37,20,2,gmm_2026_09.csv,2026-02,Febrero
+Chiapas,CHP-PAL-001,Palenque,28,2026,144,68,49,19,116,22,45,14,2,gmm_2026_09.csv,2026-02,Febrero
+Chiapas,CHP-PAL-001,Palenque,1,2026,144,21,14,7,5,4,4,3,3,gmm_2026_09.csv,2026-03,Marzo
+Chiapas,CHP-PAL-001,Palenque,2,2026,144,14,9,5,2,2,1,8,3,gmm_2026_09.csv,2026-03,Marzo
+Chiapas,CHP-PAL-001,Palenque,3,2026,144,8,5,3,9,2,6,1,3,gmm_2026_09.csv,2026-03,Marzo
+Chiapas,CHP-PAL-001,Palenque,4,2026,144,9,3,6,5,7,2,9,3,gmm_2026_09.csv,2026-03,Marzo
+Chiapas,CHP-PAL-001,Palenque,5,2026,144,12,4,8,10,6,5,10,3,gmm_2026_09.csv,2026-03,Marzo
+Chiapas,CHP-PAL-001,Palenque,6,2026,144,29,14,15,41,24,20,17,3,gmm_2026_09.csv,2026-03,Marzo
+Chiapas,CHP-PAL-001,Palenque,7,2026,144,42,25,17,62,31,23,14,3,gmm_2026_09.csv,2026-03,Marzo
+Chiapas,CHP-PAL-001,Palenque,8,2026,144,23,12,11,25,15,11,10,3,gmm_2026_09.csv,2026-03,Marzo
+Chiapas,CHP-PAL-001,Palenque,9,2026,144,16,10,6,16,1,13,1,3,gmm_2026_09.csv,2026-03,Marzo
+Chiapas,CHP-PAL-001,Palenque,10,2026,144,19,15,4,17,7,17,4,3,gmm_2026_09.csv,2026-03,Marzo
+Chiapas,CHP-PAL-001,Palenque,11,2026,144,16,12,4,22,5,12,7,3,gmm_2026_09.csv,2026-03,Marzo
+Chiapas,CHP-PAL-001,Palenque,12,2026,144,25,16,9,34,24,23,14,3,gmm_2026_09.csv,2026-03,Marzo
+Chiapas,CHP-PAL-001,Palenque,13,2026,144,37,20,17,24,30,23,29,3,gmm_2026_09.csv,2026-03,Marzo
+Chiapas,CHP-PAL-001,Palenque,14,2026,144,96,48,48,138,107,61,58,3,gmm_2026_09.csv,2026-03,Marzo
+Chiapas,CHP-PAL-001,Palenque,15,2026,144,106,55,51,68,65,26,39,3,gmm_2026_09.csv,2026-03,Marzo
+Chiapas,CHP-PAL-001,Palenque,16,2026,144,19,8,11,13,2,15,1,3,gmm_2026_09.csv,2026-03,Marzo
+Chiapas,CHP-PAL-001,Palenque,17,2026,144,22,10,12,6,9,5,19,3,gmm_2026_09.csv,2026-03,Marzo
+Chiapas,CHP-PAL-001,Palenque,18,2026,144,16,8,8,9,6,7,5,3,gmm_2026_09.csv,2026-03,Marzo
+Chiapas,CHP-PAL-001,Palenque,19,2026,144,18,9,9,12,7,15,4,3,gmm_2026_09.csv,2026-03,Marzo
+Chiapas,CHP-PAL-001,Palenque,20,2026,144,20,11,9,36,12,12,13,3,gmm_2026_09.csv,2026-03,Marzo
+Chiapas,CHP-PAL-001,Palenque,21,2026,144,37,21,16,39,26,13,18,3,gmm_2026_09.csv,2026-03,Marzo
+Chiapas,CHP-PAL-001,Palenque,22,2026,144,29,15,14,28,19,31,18,3,gmm_2026_09.csv,2026-03,Marzo
+Chiapas,CHP-PAL-001,Palenque,23,2026,144,16,8,8,0,5,0,1,3,gmm_2026_09.csv,2026-03,Marzo
+Chiapas,CHP-PAL-001,Palenque,24,2026,144,14,6,8,2,4,2,8,3,gmm_2026_09.csv,2026-03,Marzo
+Chiapas,CHP-PAL-001,Palenque,25,2026,144,22,10,12,18,16,10,12,3,gmm_2026_09.csv,2026-03,Marzo
+Chiapas,CHP-PAL-001,Palenque,26,2026,144,16,5,11,5,8,5,5,3,gmm_2026_09.csv,2026-03,Marzo
+Chiapas,CHP-PAL-001,Palenque,27,2026,144,52,40,12,92,18,69,18,3,gmm_2026_09.csv,2026-03,Marzo
+Chiapas,CHP-PAL-001,Palenque,28,2026,144,72,51,21,73,44,31,28,3,gmm_2026_09.csv,2026-03,Marzo
+Chiapas,CHP-PAL-001,Palenque,29,2026,144,49,28,21,70,24,35,28,3,gmm_2026_09.csv,2026-03,Marzo
+Chiapas,CHP-PAL-001,Palenque,30,2026,144,52,26,26,56,34,22,21,3,gmm_2026_09.csv,2026-03,Marzo
+Chiapas,CHP-PAL-001,Palenque,31,2026,144,38,17,21,18,20,13,20,3,gmm_2026_09.csv,2026-03,Marzo
+Chiapas,CHP-PAL-001,Palenque,1,2026,144,46,34,12,79,0,56,0,4,gmm_2026_09.csv,2026-04,Abril
+Chiapas,CHP-PAL-001,Palenque,2,2026,144,104,94,10,211,13,145,11,4,gmm_2026_09.csv,2026-04,Abril
+Chiapas,CHP-PAL-001,Palenque,3,2026,144,110,102,8,138,4,81,4,4,gmm_2026_09.csv,2026-04,Abril
+Chiapas,CHP-PAL-001,Palenque,4,2026,144,108,101,7,111,8,46,4,4,gmm_2026_09.csv,2026-04,Abril
+Chiapas,CHP-PAL-001,Palenque,5,2026,144,43,35,8,87,19,40,13,4,gmm_2026_09.csv,2026-04,Abril
+Chiapas,CHP-PAL-001,Palenque,6,2026,144,47,34,13,84,23,45,16,4,gmm_2026_09.csv,2026-04,Abril
+Chiapas,CHP-PAL-001,Palenque,7,2026,144,53,39,14,87,21,45,15,4,gmm_2026_09.csv,2026-04,Abril
+Chiapas,CHP-PAL-001,Palenque,8,2026,144,53,41,12,92,12,39,10,4,gmm_2026_09.csv,2026-04,Abril
+Chiapas,CHP-PAL-001,Palenque,9,2026,144,59,52,7,74,2,41,2,4,gmm_2026_09.csv,2026-04,Abril
+Chiapas,CHP-PAL-001,Palenque,10,2026,144,66,58,8,150,12,69,8,4,gmm_2026_09.csv,2026-04,Abril
+Chiapas,CHP-PAL-001,Palenque,11,2026,144,79,73,6,161,4,45,2,4,gmm_2026_09.csv,2026-04,Abril
+Chiapas,CHP-PAL-001,Palenque,12,2026,144,14,13,1,23,6,19,1,4,gmm_2026_09.csv,2026-04,Abril
+Chiapas,CHP-PAL-001,Palenque,13,2026,144,11,9,2,7,4,8,8,4,gmm_2026_09.csv,2026-04,Abril
+Chiapas,CHP-PAL-001,Palenque,14,2026,144,12,9,3,10,2,12,2,4,gmm_2026_09.csv,2026-04,Abril
+Chiapas,CHP-PAL-001,Palenque,15,2026,144,15,11,4,10,2,6,1,4,gmm_2026_09.csv,2026-04,Abril
+Chiapas,CHP-PAL-001,Palenque,16,2026,144,16,13,3,21,2,18,1,4,gmm_2026_09.csv,2026-04,Abril
+Chiapas,CHP-PAL-001,Palenque,17,2026,144,33,32,1,71,2,45,1,4,gmm_2026_09.csv,2026-04,Abril
+Chiapas,CHP-PAL-001,Palenque,18,2026,144,63,56,7,99,17,47,12,4,gmm_2026_09.csv,2026-04,Abril
+Chiapas,CHP-PAL-001,Palenque,19,2026,144,18,14,4,15,2,8,3,4,gmm_2026_09.csv,2026-04,Abril
+Chiapas,CHP-PAL-001,Palenque,20,2026,144,19,13,6,21,6,10,3,4,gmm_2026_09.csv,2026-04,Abril
+Chiapas,CHP-PAL-001,Palenque,21,2026,144,40,36,4,91,6,62,6,4,gmm_2026_09.csv,2026-04,Abril
+Chiapas,CHP-PAL-001,Palenque,22,2026,144,45,38,7,17,12,18,7,4,gmm_2026_09.csv,2026-04,Abril
+Chiapas,CHP-PAL-001,Palenque,23,2026,144,20,16,4,27,2,11,1,4,gmm_2026_09.csv,2026-04,Abril
+Chiapas,CHP-PAL-001,Palenque,24,2026,144,22,19,3,39,6,30,8,4,gmm_2026_09.csv,2026-04,Abril
+Chiapas,CHP-PAL-001,Palenque,25,2026,144,41,34,7,65,9,30,6,4,gmm_2026_09.csv,2026-04,Abril
+Chiapas,CHP-PAL-001,Palenque,26,2026,144,24,19,5,23,8,9,6,4,gmm_2026_09.csv,2026-04,Abril
+Chiapas,CHP-PAL-001,Palenque,27,2026,144,16,8,8,10,7,3,8,4,gmm_2026_09.csv,2026-04,Abril
+Chiapas,CHP-PAL-001,Palenque,28,2026,144,14,5,9,12,13,9,14,4,gmm_2026_09.csv,2026-04,Abril
+Chiapas,CHP-PAL-001,Palenque,29,2026,144,18,9,9,19,7,19,7,4,gmm_2026_09.csv,2026-04,Abril
+Chiapas,CHP-PAL-001,Palenque,30,2026,144,40,21,19,48,31,32,31,4,gmm_2026_09.csv,2026-04,Abril
+Chiapas,CHP-PAL-001,Palenque,1,2026,144,88,11,21,0,30,0,21,5,gmm_2026_09.csv,2026-05,Mayo
+Chiapas,CHP-PAL-001,Palenque,2,2026,144,107,7,21,0,14,0,5,5,gmm_2026_09.csv,2026-05,Mayo
+Chiapas,CHP-PAL-001,Palenque,3,2026,144,33,3,2,0,0,0,0,5,gmm_2026_09.csv,2026-05,Mayo
+Chiapas,CHP-PAL-001,Palenque,4,2026,144,20,2,6,0,14,0,6,5,gmm_2026_09.csv,2026-05,Mayo
+Chiapas,CHP-PAL-001,Palenque,5,2026,144,20,1,3,0,2,0,2,5,gmm_2026_09.csv,2026-05,Mayo
+Chiapas,CHP-PAL-001,Palenque,6,2026,144,18,1,1,0,0,0,0,5,gmm_2026_09.csv,2026-05,Mayo
+Chiapas,CHP-PAL-001,Palenque,7,2026,144,15,1,1,2,2,3,2,5,gmm_2026_09.csv,2026-05,Mayo
+Chiapas,CHP-PAL-001,Palenque,8,2026,144,15,2,1,2,0,3,0,5,gmm_2026_09.csv,2026-05,Mayo
+Chiapas,CHP-PAL-001,Palenque,9,2026,144,30,4,0,6,0,2,0,5,gmm_2026_09.csv,2026-05,Mayo
+Chiapas,CHP-PAL-001,Palenque,10,2026,144,18,1,0,0,0,0,0,5,gmm_2026_09.csv,2026-05,Mayo
+Chiapas,CHP-PAL-001,Palenque,11,2026,144,11,0,2,0,4,0,4,5,gmm_2026_09.csv,2026-05,Mayo
+Chiapas,CHP-PAL-001,Palenque,12,2026,144,14,1,2,2,0,2,0,5,gmm_2026_09.csv,2026-05,Mayo
+Chiapas,CHP-PAL-001,Palenque,13,2026,144,14,3,2,4,4,4,2,5,gmm_2026_09.csv,2026-05,Mayo
+Chiapas,CHP-PAL-001,Palenque,14,2026,144,11,1,2,0,4,0,2,5,gmm_2026_09.csv,2026-05,Mayo
+Chiapas,CHP-PAL-001,Palenque,15,2026,144,17,1,0,0,0,0,0,5,gmm_2026_09.csv,2026-05,Mayo
+Chiapas,CHP-PAL-001,Palenque,16,2026,144,41,5,1,10,2,6,1,5,gmm_2026_09.csv,2026-05,Mayo
+Chiapas,CHP-PAL-001,Palenque,17,2026,144,19,2,0,2,0,1,0,5,gmm_2026_09.csv,2026-05,Mayo
+Chiapas,CHP-PAL-001,Palenque,18,2026,144,16,0,0,0,0,0,0,5,gmm_2026_09.csv,2026-05,Mayo
+Chiapas,CHP-PAL-001,Palenque,19,2026,144,17,0,1,0,2,0,2,5,gmm_2026_09.csv,2026-05,Mayo
+Chiapas,CHP-PAL-001,Palenque,20,2026,144,18,4,2,10,2,7,2,5,gmm_2026_09.csv,2026-05,Mayo
+Chiapas,CHP-PAL-001,Palenque,21,2026,144,26,5,2,3,2,3,2,5,gmm_2026_09.csv,2026-05,Mayo
+Chiapas,CHP-PAL-001,Palenque,22,2026,144,39,3,1,4,0,5,0,5,gmm_2026_09.csv,2026-05,Mayo
+Chiapas,CHP-PAL-001,Palenque,23,2026,144,45,4,0,4,0,2,0,5,gmm_2026_09.csv,2026-05,Mayo
+Chiapas,CHP-PAL-001,Palenque,24,2026,144,27,11,1,18,2,18,1,5,gmm_2026_09.csv,2026-05,Mayo
+Chiapas,CHP-PAL-001,Palenque,25,2026,144,18,4,1,2,2,2,1,5,gmm_2026_09.csv,2026-05,Mayo
+Chiapas,CHP-PAL-001,Palenque,26,2026,144,26,9,2,12,3,6,6,5,gmm_2026_09.csv,2026-05,Mayo
+Chiapas,CHP-PAL-001,Palenque,27,2026,144,17,4,3,2,1,3,3,5,gmm_2026_09.csv,2026-05,Mayo
+Chiapas,CHP-PAL-001,Palenque,28,2026,144,17,5,2,8,0,15,0,5,gmm_2026_09.csv,2026-05,Mayo
+Chiapas,CHP-PAL-001,Palenque,29,2026,144,28,12,2,17,0,15,0,5,gmm_2026_09.csv,2026-05,Mayo
+Chiapas,CHP-PAL-001,Palenque,30,2026,144,41,18,0,17,0,13,0,5,gmm_2026_09.csv,2026-05,Mayo
+Chiapas,CHP-PAL-001,Palenque,31,2026,144,17,5,0,0,0,0,0,5,gmm_2026_09.csv,2026-05,Mayo
+Chiapas,CHP-PAL-001,Palenque,1,2026,144,12,6,1,7,2,4,2,6,gmm_2026_09.csv,2026-06,Junio
+Chiapas,CHP-PAL-001,Palenque,2,2026,144,17,12,2,29,1,19,3,6,gmm_2026_09.csv,2026-06,Junio
+Chiapas,CHP-PAL-001,Palenque,3,2026,144,17,14,1,12,0,5,0,6,gmm_2026_09.csv,2026-06,Junio
+Chiapas,CHP-PAL-001,Palenque,4,2026,144,10,7,2,23,2,13,1,6,gmm_2026_09.csv,2026-06,Junio
+Chiapas,CHP-PAL-001,Palenque,5,2026,144,11,10,1,15,3,10,2,6,gmm_2026_09.csv,2026-06,Junio
+Chiapas,CHP-PAL-001,Palenque,6,2026,144,25,23,2,38,2,18,3,6,gmm_2026_09.csv,2026-06,Junio
+Chiapas,CHP-PAL-001,Palenque,7,2026,144,5,4,1,12,0,5,0,6,gmm_2026_09.csv,2026-06,Junio
+Chiapas,CHP-PAL-001,Palenque,8,2026,144,10,9,1,12,0,11,0,6,gmm_2026_09.csv,2026-06,Junio
+Chiapas,CHP-PAL-001,Palenque,9,2026,144,14,10,4,11,6,11,7,6,gmm_2026_09.csv,2026-06,Junio
+Chiapas,CHP-PAL-001,Palenque,10,2026,144,10,7,3,9,2,4,1,6,gmm_2026_09.csv,2026-06,Junio
+Chiapas,CHP-PAL-001,Palenque,11,2026,144,5,3,2,2,2,1,1,6,gmm_2026_09.csv,2026-06,Junio
+Chiapas,CHP-PAL-001,Palenque,12,2026,144,8,8,0,16,0,17,0,6,gmm_2026_09.csv,2026-06,Junio
+Chiapas,CHP-PAL-001,Palenque,13,2026,144,14,14,0,26,0,10,0,6,gmm_2026_09.csv,2026-06,Junio
+Chiapas,CHP-PAL-001,Palenque,14,2026,144,9,9,0,42,0,9,0,6,gmm_2026_09.csv,2026-06,Junio
+Chiapas,CHP-PAL-001,Palenque,15,2026,144,14,14,0,23,0,15,0,6,gmm_2026_09.csv,2026-06,Junio
+Chiapas,CHP-PAL-001,Palenque,16,2026,144,12,9,3,7,4,7,5,6,gmm_2026_09.csv,2026-06,Junio
+Chiapas,CHP-PAL-001,Palenque,17,2026,144,6,4,2,0,0,0,0,6,gmm_2026_09.csv,2026-06,Junio
+Chiapas,CHP-PAL-001,Palenque,18,2026,144,5,5,0,8,0,8,0,6,gmm_2026_09.csv,2026-06,Junio
+Chiapas,CHP-PAL-001,Palenque,19,2026,144,10,9,1,19,2,9,1,6,gmm_2026_09.csv,2026-06,Junio
+Chiapas,CHP-PAL-001,Palenque,20,2026,144,21,21,0,53,0,17,0,6,gmm_2026_09.csv,2026-06,Junio
+Chiapas,CHP-PAL-001,Palenque,21,2026,144,5,4,1,9,2,13,1,6,gmm_2026_09.csv,2026-06,Junio
+Chiapas,CHP-PAL-001,Palenque,22,2026,144,6,5,1,4,2,2,1,6,gmm_2026_09.csv,2026-06,Junio
+Chiapas,CHP-PAL-001,Palenque,23,2026,144,9,7,2,7,4,5,2,6,gmm_2026_09.csv,2026-06,Junio
+Chiapas,CHP-PAL-001,Palenque,24,2026,144,8,5,3,1,6,1,7,6,gmm_2026_09.csv,2026-06,Junio
+Chiapas,CHP-PAL-001,Palenque,25,2026,144,15,13,2,27,0,26,0,6,gmm_2026_09.csv,2026-06,Junio
+Chiapas,CHP-PAL-001,Palenque,26,2026,144,26,24,2,45,0,30,0,6,gmm_2026_09.csv,2026-06,Junio
+Chiapas,CHP-PAL-001,Palenque,27,2026,144,38,36,2,57,6,24,2,6,gmm_2026_09.csv,2026-06,Junio
+Chiapas,CHP-PAL-001,Palenque,28,2026,144,11,11,0,11,0,6,0,6,gmm_2026_09.csv,2026-06,Junio
+Chiapas,CHP-PAL-001,Palenque,29,2026,144,8,5,3,8,6,5,4,6,gmm_2026_09.csv,2026-06,Junio
+Chiapas,CHP-PAL-001,Palenque,30,2026,144,7,6,1,11,0,5,0,6,gmm_2026_09.csv,2026-06,Junio
+Chiapas,CHP-PAL-001,Palenque,1,2026,144,12,10,2,24,9,25,2,7,gmm_2026_09.csv,2026-07,Julio
+Chiapas,CHP-PAL-001,Palenque,2,2026,144,14,14,0,15,0,7,0,7,gmm_2026_09.csv,2026-07,Julio
+Chiapas,CHP-PAL-001,Palenque,3,2026,144,15,13,2,20,4,15,2,7,gmm_2026_09.csv,2026-07,Julio
+Chiapas,CHP-PAL-001,Palenque,4,2026,144,25,24,1,48,4,19,2,7,gmm_2026_09.csv,2026-07,Julio
+Chiapas,CHP-PAL-001,Palenque,5,2026,144,12,10,2,24,2,11,4,7,gmm_2026_09.csv,2026-07,Julio
+Chiapas,CHP-PAL-001,Palenque,6,2026,144,16,14,2,23,2,16,2,7,gmm_2026_09.csv,2026-07,Julio
+Chiapas,CHP-PAL-001,Palenque,7,2026,144,17,14,3,21,4,10,4,7,gmm_2026_09.csv,2026-07,Julio
+Chiapas,CHP-PAL-001,Palenque,8,2026,144,19,16,3,33,2,23,1,7,gmm_2026_09.csv,2026-07,Julio
+Chiapas,CHP-PAL-001,Palenque,9,2026,144,20,19,1,47,0,34,0,7,gmm_2026_09.csv,2026-07,Julio
+Chiapas,CHP-PAL-001,Palenque,10,2026,144,31,29,2,46,4,27,2,7,gmm_2026_09.csv,2026-07,Julio
+Chiapas,CHP-PAL-001,Palenque,11,2026,144,52,45,7,87,20,45,8,7,gmm_2026_09.csv,2026-07,Julio
+Chiapas,CHP-PAL-001,Palenque,12,2026,144,21,17,4,16,8,7,5,7,gmm_2026_09.csv,2026-07,Julio
+Chiapas,CHP-PAL-001,Palenque,13,2026,144,21,15,6,13,10,5,3,7,gmm_2026_09.csv,2026-07,Julio
+Chiapas,CHP-PAL-001,Palenque,14,2026,144,8,6,2,18,7,7,4,7,gmm_2026_09.csv,2026-07,Julio
+Chiapas,CHP-PAL-001,Palenque,15,2026,144,13,11,2,31,0,10,0,7,gmm_2026_09.csv,2026-07,Julio
+Chiapas,CHP-PAL-001,Palenque,16,2026,144,16,14,2,33,10,21,3,7,gmm_2026_09.csv,2026-07,Julio
+Chiapas,CHP-PAL-001,Palenque,17,2026,144,14,13,1,26,0,16,0,7,gmm_2026_09.csv,2026-07,Julio
+Chiapas,CHP-PAL-001,Palenque,18,2026,144,41,38,3,96,16,40,6,7,gmm_2026_09.csv,2026-07,Julio
+Chiapas,CHP-PAL-001,Palenque,19,2026,144,24,21,3,34,0,27,0,7,gmm_2026_09.csv,2026-07,Julio
+Chiapas,CHP-PAL-001,Palenque,20,2026,144,25,25,0,41,0,20,0,7,gmm_2026_09.csv,2026-07,Julio
+Chiapas,CHP-PAL-001,Palenque,21,2026,144,26,26,0,54,0,33,0,7,gmm_2026_09.csv,2026-07,Julio
+Chiapas,CHP-PAL-001,Palenque,22,2026,144,42,41,1,68,4,40,3,7,gmm_2026_09.csv,2026-07,Julio
+Chiapas,CHP-PAL-001,Palenque,23,2026,144,51,46,5,85,11,48,10,7,gmm_2026_09.csv,2026-07,Julio
+Chiapas,CHP-PAL-001,Palenque,24,2026,144,45,38,7,56,6,36,4,7,gmm_2026_09.csv,2026-07,Julio
+Chiapas,CHP-PAL-001,Palenque,25,2026,144,90,83,7,185,10,69,10,7,gmm_2026_09.csv,2026-07,Julio
+Chiapas,CHP-PAL-001,Palenque,26,2026,144,40,32,8,70,11,38,9,7,gmm_2026_09.csv,2026-07,Julio
+Chiapas,CHP-PAL-001,Palenque,27,2026,144,32,14,18,27,35,10,28,7,gmm_2026_09.csv,2026-07,Julio
+Chiapas,CHP-PAL-001,Palenque,28,2026,144,32,16,16,22,18,22,9,7,gmm_2026_09.csv,2026-07,Julio
+Chiapas,CHP-PAL-001,Palenque,29,2026,144,48,36,12,68,11,50,5,7,gmm_2026_09.csv,2026-07,Julio
+Chiapas,CHP-PAL-001,Palenque,30,2026,144,50,43,7,43,8,27,12,7,gmm_2026_09.csv,2026-07,Julio
+Chiapas,CHP-PAL-001,Palenque,31,2026,144,39,32,7,69,11,38,4,7,gmm_2026_09.csv,2026-07,Julio
+Chiapas,CHP-PAL-001,Palenque,1,2026,144,87,82,5,205,4,84,1,8,gmm_2026_09.csv,2026-08,Agosto
+Chiapas,CHP-PAL-001,Palenque,2,2026,144,35,31,4,33,7,25,5,8,gmm_2026_09.csv,2026-08,Agosto
+Chiapas,CHP-PAL-001,Palenque,3,2026,144,22,19,3,17,2,12,2,8,gmm_2026_09.csv,2026-08,Agosto
+Chiapas,CHP-PAL-001,Palenque,4,2026,144,27,23,4,50,7,24,5,8,gmm_2026_09.csv,2026-08,Agosto
+Chiapas,CHP-PAL-001,Palenque,5,2026,144,23,20,3,35,2,16,4,8,gmm_2026_09.csv,2026-08,Agosto
+Chiapas,CHP-PAL-001,Palenque,6,2026,144,37,29,8,71,23,39,9,8,gmm_2026_09.csv,2026-08,Agosto
+Chiapas,CHP-PAL-001,Palenque,7,2026,144,52,44,8,89,11,58,8,8,gmm_2026_09.csv,2026-08,Agosto
+Chiapas,CHP-PAL-001,Palenque,8,2026,144,76,70,6,134,5,59,4,8,gmm_2026_09.csv,2026-08,Agosto
+Chiapas,CHP-PAL-001,Palenque,9,2026,144,32,27,5,44,10,29,6,8,gmm_2026_09.csv,2026-08,Agosto
+Chiapas,CHP-PAL-001,Palenque,10,2026,144,23,20,3,32,2,16,2,8,gmm_2026_09.csv,2026-08,Agosto
+Chiapas,CHP-PAL-001,Palenque,11,2026,144,28,22,6,47,11,15,11,8,gmm_2026_09.csv,2026-08,Agosto
+Chiapas,CHP-PAL-001,Palenque,12,2026,144,28,20,8,41,8,21,3,8,gmm_2026_09.csv,2026-08,Agosto
+Chiapas,CHP-PAL-001,Palenque,13,2026,144,32,25,7,46,12,28,10,8,gmm_2026_09.csv,2026-08,Agosto
+Chiapas,CHP-PAL-001,Palenque,14,2026,144,62,55,7,150,5,71,3,8,gmm_2026_09.csv,2026-08,Agosto
+Chiapas,CHP-PAL-001,Palenque,15,2026,144,97,92,5,201,11,76,6,8,gmm_2026_09.csv,2026-08,Agosto
+Chiapas,CHP-PAL-001,Palenque,16,2026,144,43,36,7,72,10,34,7,8,gmm_2026_09.csv,2026-08,Agosto
+Chiapas,CHP-PAL-001,Palenque,17,2026,144,27,23,4,34,1,22,2,8,gmm_2026_09.csv,2026-08,Agosto
+Chiapas,CHP-PAL-001,Palenque,18,2026,144,29,25,4,55,8,30,7,8,gmm_2026_09.csv,2026-08,Agosto
+Chiapas,CHP-PAL-001,Palenque,19,2026,144,38,31,7,53,9,29,7,8,gmm_2026_09.csv,2026-08,Agosto
+Chiapas,CHP-PAL-001,Palenque,20,2026,144,46,39,7,108,8,52,5,8,gmm_2026_09.csv,2026-08,Agosto
+Chiapas,CHP-PAL-001,Palenque,21,2026,144,63,59,4,125,8,77,2,8,gmm_2026_09.csv,2026-08,Agosto
+Chiapas,CHP-PAL-001,Palenque,22,2026,144,89,82,7,121,20,53,7,8,gmm_2026_09.csv,2026-08,Agosto
+Chiapas,CHP-PAL-001,Palenque,23,2026,144,35,32,3,46,6,38,5,8,gmm_2026_09.csv,2026-08,Agosto
+Chiapas,CHP-PAL-001,Palenque,24,2026,144,24,22,2,46,2,24,1,8,gmm_2026_09.csv,2026-08,Agosto
+Chiapas,CHP-PAL-001,Palenque,25,2026,144,30,28,2,33,4,24,1,8,gmm_2026_09.csv,2026-08,Agosto
+Chiapas,CHP-PAL-001,Palenque,26,2026,144,39,37,2,80,10,69,2,8,gmm_2026_09.csv,2026-08,Agosto
+Chiapas,CHP-PAL-001,Palenque,27,2026,144,40,32,8,147,18,19,8,8,gmm_2026_09.csv,2026-08,Agosto
+Chiapas,CHP-PAL-001,Palenque,28,2026,144,43,40,3,56,5,27,3,8,gmm_2026_09.csv,2026-08,Agosto
+Chiapas,CHP-PAL-001,Palenque,29,2026,144,45,45,0,48,0,22,0,8,gmm_2026_09.csv,2026-08,Agosto
+Chiapas,CHP-PAL-001,Palenque,30,2026,144,22,19,3,31,5,22,5,8,gmm_2026_09.csv,2026-08,Agosto
+Chiapas,CHP-PAL-001,Palenque,31,2026,144,13,11,2,12,2,7,2,8,gmm_2026_09.csv,2026-08,Agosto
+Chiapas,CHP-PAL-001,Palenque,1,2026,144,17,15,2,28,0,19,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Chiapas,CHP-PAL-001,Palenque,2,2026,144,17,15,2,23,4,11,3,9,gmm_2026_09.csv,2026-09,Septiembre
+Chiapas,CHP-PAL-001,Palenque,3,2026,144,15,11,4,15,15,11,9,9,gmm_2026_09.csv,2026-09,Septiembre
+Chiapas,CHP-PAL-001,Palenque,4,2026,144,29,26,3,69,0,42,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Chiapas,CHP-PAL-001,Palenque,5,2026,144,69,63,6,123,6,49,5,9,gmm_2026_09.csv,2026-09,Septiembre
+Chiapas,CHP-PAL-001,Palenque,6,2026,144,29,26,3,57,2,32,2,9,gmm_2026_09.csv,2026-09,Septiembre
+Chiapas,CHP-PAL-001,Palenque,7,2026,144,14,12,2,12,1,6,2,9,gmm_2026_09.csv,2026-09,Septiembre
+Chiapas,CHP-PAL-001,Palenque,8,2026,144,27,22,5,22,6,23,4,9,gmm_2026_09.csv,2026-09,Septiembre
+Chiapas,CHP-PAL-001,Palenque,9,2026,144,7,7,0,5,0,2,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Chiapas,CHP-PAL-001,Palenque,10,2026,144,12,9,3,31,8,14,4,9,gmm_2026_09.csv,2026-09,Septiembre
+Chiapas,CHP-PAL-001,Palenque,11,2026,144,31,29,2,71,2,45,2,9,gmm_2026_09.csv,2026-09,Septiembre
+Chiapas,CHP-PAL-001,Palenque,12,2026,144,87,84,3,186,4,78,3,9,gmm_2026_09.csv,2026-09,Septiembre
+Chiapas,CHP-PAL-001,Palenque,13,2026,144,31,27,4,30,5,13,6,9,gmm_2026_09.csv,2026-09,Septiembre
+Chiapas,CHP-PAL-001,Palenque,14,2026,144,23,20,3,39,6,24,9,9,gmm_2026_09.csv,2026-09,Septiembre
+Chiapas,CHP-PAL-001,Palenque,15,2026,144,32,29,3,55,0,38,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Chiapas,CHP-PAL-001,Palenque,16,2026,144,25,21,4,16,2,10,1,9,gmm_2026_09.csv,2026-09,Septiembre
+Chiapas,CHP-PAL-001,Palenque,17,2026,144,27,23,4,43,4,39,5,9,gmm_2026_09.csv,2026-09,Septiembre
+Chiapas,CHP-PAL-001,Palenque,18,2026,144,43,40,3,69,0,42,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Chiapas,CHP-PAL-001,Palenque,19,2026,144,69,68,1,119,0,52,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Chiapas,CHP-PAL-001,Palenque,20,2026,144,12,11,1,15,1,10,2,9,gmm_2026_09.csv,2026-09,Septiembre
+Chiapas,CHP-PAL-001,Palenque,21,2026,144,9,8,1,10,0,7,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Chiapas,CHP-PAL-001,Palenque,22,2026,144,8,7,1,5,2,4,1,9,gmm_2026_09.csv,2026-09,Septiembre
+Chiapas,CHP-PAL-001,Palenque,23,2026,144,7,7,0,12,0,7,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Chiapas,CHP-PAL-001,Palenque,24,2026,144,11,11,0,30,0,15,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Chiapas,CHP-PAL-001,Palenque,25,2026,144,27,26,1,84,2,42,2,9,gmm_2026_09.csv,2026-09,Septiembre
+Chiapas,CHP-PAL-001,Palenque,26,2026,144,49,48,1,65,0,35,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Chiapas,CHP-PAL-001,Palenque,27,2026,144,22,20,2,43,5,23,2,9,gmm_2026_09.csv,2026-09,Septiembre
+Chiapas,CHP-PAL-001,Palenque,28,2026,144,10,10,0,8,0,6,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Chiapas,CHP-PAL-001,Palenque,29,2026,144,8,8,0,7,0,3,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Chiapas,CHP-PAL-001,Palenque,30,2026,144,10,9,1,12,2,7,1,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-CLK-002,Calakmul,1,2026,128,29,14,15,39,45,19,20,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-CLK-002,Calakmul,2,2026,128,42,26,16,91,32,31,15,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-CLK-002,Calakmul,3,2026,128,50,30,20,89,46,28,23,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-CLK-002,Calakmul,4,2026,128,38,21,17,51,25,26,15,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-CLK-002,Calakmul,5,2026,128,43,25,18,74,29,22,18,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-CLK-002,Calakmul,6,2026,128,40,16,24,30,48,12,36,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-CLK-002,Calakmul,7,2026,128,36,16,20,42,21,18,10,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-CLK-002,Calakmul,8,2026,128,18,8,10,3,10,2,6,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-CLK-002,Calakmul,9,2026,128,20,9,11,27,23,13,11,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-CLK-002,Calakmul,10,2026,128,19,11,8,23,13,9,8,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-CLK-002,Calakmul,11,2026,128,22,10,12,13,21,9,12,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-CLK-002,Calakmul,12,2026,128,17,9,8,24,12,8,6,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-CLK-002,Calakmul,13,2026,128,15,6,9,8,21,5,12,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-CLK-002,Calakmul,14,2026,128,17,9,8,24,16,11,6,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-CLK-002,Calakmul,15,2026,128,18,7,11,12,19,5,11,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-CLK-002,Calakmul,16,2026,128,16,6,10,18,16,10,13,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-CLK-002,Calakmul,17,2026,128,18,7,11,10,14,4,11,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-CLK-002,Calakmul,18,2026,128,20,8,12,10,15,12,8,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-CLK-002,Calakmul,19,2026,128,15,6,9,2,16,2,13,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-CLK-002,Calakmul,20,2026,128,18,6,12,7,14,9,14,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-CLK-002,Calakmul,21,2026,128,14,3,11,2,14,1,8,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-CLK-002,Calakmul,22,2026,128,15,3,12,10,16,4,13,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-CLK-002,Calakmul,23,2026,128,15,3,12,0,32,0,13,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-CLK-002,Calakmul,24,2026,128,19,7,12,16,11,7,10,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-CLK-002,Calakmul,25,2026,128,15,5,10,12,15,4,11,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-CLK-002,Calakmul,26,2026,128,13,2,11,4,12,4,9,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-CLK-002,Calakmul,27,2026,128,10,4,6,4,9,4,5,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-CLK-002,Calakmul,28,2026,128,20,7,13,12,25,10,15,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-CLK-002,Calakmul,29,2026,128,14,6,8,6,16,5,8,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-CLK-002,Calakmul,30,2026,128,18,9,9,21,13,12,11,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-CLK-002,Calakmul,31,2026,128,28,17,11,36,22,25,10,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-CLK-002,Calakmul,1,2026,128,33,18,15,14,28,10,17,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-CLK-002,Calakmul,2,2026,128,31,13,18,20,28,14,20,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-CLK-002,Calakmul,3,2026,128,24,12,12,13,12,6,7,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-CLK-002,Calakmul,4,2026,128,17,6,11,8,17,8,9,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-CLK-002,Calakmul,5,2026,128,19,7,12,10,28,5,11,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-CLK-002,Calakmul,6,2026,128,17,6,11,8,24,5,13,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-CLK-002,Calakmul,7,2026,128,17,4,13,6,25,8,14,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-CLK-002,Calakmul,8,2026,128,24,9,15,14,27,12,17,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-CLK-002,Calakmul,9,2026,128,35,10,25,15,46,15,29,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-CLK-002,Calakmul,10,2026,128,32,11,21,19,32,6,16,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-CLK-002,Calakmul,11,2026,128,29,11,18,12,35,7,17,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-CLK-002,Calakmul,12,2026,128,31,14,17,29,31,12,18,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-CLK-002,Calakmul,13,2026,128,27,7,20,11,38,8,20,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-CLK-002,Calakmul,14,2026,128,20,8,12,20,21,10,14,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-CLK-002,Calakmul,15,2026,128,32,14,18,24,32,16,19,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-CLK-002,Calakmul,16,2026,128,24,12,12,23,11,10,7,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-CLK-002,Calakmul,17,2026,128,17,7,10,25,15,5,10,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-CLK-002,Calakmul,18,2026,128,27,11,16,26,37,14,22,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-CLK-002,Calakmul,19,2026,128,32,13,19,19,35,15,19,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-CLK-002,Calakmul,20,2026,128,33,10,23,11,47,9,20,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-CLK-002,Calakmul,21,2026,128,37,9,28,12,55,6,29,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-CLK-002,Calakmul,22,2026,128,26,10,16,44,27,9,12,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-CLK-002,Calakmul,23,2026,128,23,10,13,16,30,11,15,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-CLK-002,Calakmul,24,2026,128,27,8,19,8,43,8,22,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-CLK-002,Calakmul,25,2026,128,24,9,15,25,25,16,14,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-CLK-002,Calakmul,26,2026,128,41,25,16,40,20,21,12,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-CLK-002,Calakmul,27,2026,128,22,12,10,16,21,9,9,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-CLK-002,Calakmul,28,2026,128,15,10,5,16,10,6,3,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-CLK-002,Calakmul,1,2026,128,7,7,0,147,0,11,0,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-CLK-002,Calakmul,2,2026,128,6,6,0,3,0,3,0,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-CLK-002,Calakmul,3,2026,128,14,6,8,11,18,10,14,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-CLK-002,Calakmul,4,2026,128,21,7,14,9,23,5,12,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-CLK-002,Calakmul,5,2026,128,23,7,16,9,25,4,17,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-CLK-002,Calakmul,6,2026,128,25,6,19,15,41,13,20,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-CLK-002,Calakmul,7,2026,128,23,11,12,16,13,13,11,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-CLK-002,Calakmul,8,2026,128,29,9,20,12,50,7,22,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-CLK-002,Calakmul,9,2026,128,21,7,14,5,21,4,11,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-CLK-002,Calakmul,10,2026,128,19,9,10,14,14,13,7,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-CLK-002,Calakmul,11,2026,128,24,9,15,10,32,5,17,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-CLK-002,Calakmul,12,2026,128,25,9,16,15,29,15,17,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-CLK-002,Calakmul,13,2026,128,27,14,13,24,33,11,12,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-CLK-002,Calakmul,14,2026,128,33,20,13,45,23,24,15,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-CLK-002,Calakmul,15,2026,128,25,18,7,18,6,9,2,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-CLK-002,Calakmul,16,2026,128,18,9,9,16,25,11,11,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-CLK-002,Calakmul,17,2026,128,23,9,14,15,24,9,15,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-CLK-002,Calakmul,18,2026,128,24,9,15,12,37,7,13,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-CLK-002,Calakmul,19,2026,128,15,7,8,13,16,12,11,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-CLK-002,Calakmul,20,2026,128,24,9,15,12,22,8,14,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-CLK-002,Calakmul,21,2026,128,24,14,10,26,20,11,9,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-CLK-002,Calakmul,22,2026,128,13,5,8,5,17,4,6,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-CLK-002,Calakmul,23,2026,128,17,8,9,18,25,8,14,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-CLK-002,Calakmul,24,2026,128,19,9,10,18,13,13,8,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-CLK-002,Calakmul,25,2026,128,27,12,15,30,27,16,15,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-CLK-002,Calakmul,26,2026,128,28,17,11,22,19,17,15,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-CLK-002,Calakmul,27,2026,128,27,16,11,33,12,12,6,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-CLK-002,Calakmul,28,2026,128,28,15,13,22,34,14,16,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-CLK-002,Calakmul,29,2026,128,33,13,20,18,39,14,22,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-CLK-002,Calakmul,30,2026,128,33,16,17,49,26,23,12,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-CLK-002,Calakmul,31,2026,128,21,16,5,28,9,10,5,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-CLK-002,Calakmul,1,2026,128,37,26,11,83,21,33,12,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-CLK-002,Calakmul,2,2026,128,40,28,12,58,23,32,19,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-CLK-002,Calakmul,3,2026,128,38,27,11,50,17,19,6,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-CLK-002,Calakmul,4,2026,128,39,26,13,49,20,21,10,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-CLK-002,Calakmul,5,2026,128,24,16,8,37,18,20,9,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-CLK-002,Calakmul,6,2026,128,26,14,12,32,31,15,12,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-CLK-002,Calakmul,7,2026,128,29,21,8,45,19,30,6,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-CLK-002,Calakmul,8,2026,128,29,24,5,36,14,20,6,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-CLK-002,Calakmul,9,2026,128,28,22,6,31,9,15,5,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-CLK-002,Calakmul,10,2026,128,20,16,4,38,12,14,4,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-CLK-002,Calakmul,11,2026,128,10,7,3,10,4,3,2,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-CLK-002,Calakmul,12,2026,128,14,5,9,10,25,6,12,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-CLK-002,Calakmul,13,2026,128,14,6,8,29,17,6,11,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-CLK-002,Calakmul,14,2026,128,12,4,8,8,11,4,5,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-CLK-002,Calakmul,15,2026,128,15,7,8,12,19,7,6,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-CLK-002,Calakmul,16,2026,128,14,5,9,8,28,3,10,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-CLK-002,Calakmul,17,2026,128,11,5,6,12,14,8,5,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-CLK-002,Calakmul,18,2026,128,18,13,5,33,11,16,7,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-CLK-002,Calakmul,19,2026,128,17,10,7,12,16,10,6,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-CLK-002,Calakmul,20,2026,128,17,12,5,20,9,10,3,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-CLK-002,Calakmul,21,2026,128,14,8,6,14,17,6,9,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-CLK-002,Calakmul,22,2026,128,22,12,10,28,20,14,8,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-CLK-002,Calakmul,23,2026,128,23,13,10,22,18,13,16,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-CLK-002,Calakmul,24,2026,128,24,7,17,8,42,8,13,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-CLK-002,Calakmul,25,2026,128,26,14,12,27,26,17,13,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-CLK-002,Calakmul,26,2026,128,13,5,8,0,14,0,7,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-CLK-002,Calakmul,27,2026,128,12,6,6,8,14,5,7,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-CLK-002,Calakmul,28,2026,128,19,8,11,15,19,8,11,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-CLK-002,Calakmul,29,2026,128,12,6,6,10,8,5,5,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-CLK-002,Calakmul,30,2026,128,13,4,9,11,14,6,6,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-CLK-002,Calakmul,1,2026,128,29,28,1,73,2,44,1,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-CLK-002,Calakmul,2,2026,128,38,31,7,50,18,17,9,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-CLK-002,Calakmul,3,2026,128,12,8,4,8,4,4,2,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-CLK-002,Calakmul,4,2026,128,15,6,9,15,26,15,11,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-CLK-002,Calakmul,5,2026,128,16,12,4,21,4,16,2,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-CLK-002,Calakmul,6,2026,128,11,8,3,6,6,3,6,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-CLK-002,Calakmul,7,2026,128,17,11,6,21,7,11,6,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-CLK-002,Calakmul,8,2026,128,17,13,4,21,7,10,3,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-CLK-002,Calakmul,9,2026,128,14,10,4,14,4,5,2,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-CLK-002,Calakmul,10,2026,128,5,4,1,8,2,4,5,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-CLK-002,Calakmul,11,2026,128,7,3,4,4,6,3,7,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-CLK-002,Calakmul,12,2026,128,16,7,9,17,13,9,9,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-CLK-002,Calakmul,13,2026,128,11,4,7,2,2,2,1,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-CLK-002,Calakmul,14,2026,128,9,5,4,9,8,6,3,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-CLK-002,Calakmul,15,2026,128,8,6,2,7,4,10,3,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-CLK-002,Calakmul,16,2026,128,10,8,2,14,3,7,3,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-CLK-002,Calakmul,17,2026,128,12,9,3,10,6,6,3,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-CLK-002,Calakmul,18,2026,128,10,5,5,13,6,6,3,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-CLK-002,Calakmul,19,2026,128,10,7,3,7,6,6,3,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-CLK-002,Calakmul,20,2026,128,7,4,3,4,5,2,5,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-CLK-002,Calakmul,21,2026,128,6,3,3,7,2,3,2,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-CLK-002,Calakmul,22,2026,128,10,6,4,17,6,10,4,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-CLK-002,Calakmul,23,2026,128,18,15,3,67,6,20,3,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-CLK-002,Calakmul,24,2026,128,11,9,2,6,2,7,1,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-CLK-002,Calakmul,25,2026,128,8,6,2,2,9,3,5,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-CLK-002,Calakmul,26,2026,128,7,5,2,8,0,4,0,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-CLK-002,Calakmul,27,2026,128,5,4,1,2,0,2,0,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-CLK-002,Calakmul,28,2026,128,2,2,0,2,0,1,0,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-CLK-002,Calakmul,29,2026,128,8,7,1,30,2,13,1,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-CLK-002,Calakmul,30,2026,128,9,7,2,5,8,3,4,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-CLK-002,Calakmul,31,2026,128,5,4,1,7,0,3,0,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-CLK-002,Calakmul,1,2026,128,6,4,2,9,2,3,2,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-CLK-002,Calakmul,2,2026,128,3,1,2,2,2,5,1,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-CLK-002,Calakmul,3,2026,128,9,8,1,17,2,9,1,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-CLK-002,Calakmul,4,2026,128,10,7,3,7,6,7,3,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-CLK-002,Calakmul,5,2026,128,13,10,3,17,6,8,4,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-CLK-002,Calakmul,6,2026,128,6,5,1,4,0,3,0,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-CLK-002,Calakmul,7,2026,128,3,3,0,5,0,3,0,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-CLK-002,Calakmul,8,2026,128,8,5,3,7,6,10,6,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-CLK-002,Calakmul,9,2026,128,8,6,2,6,0,6,0,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-CLK-002,Calakmul,10,2026,128,7,5,2,2,3,1,1,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-CLK-002,Calakmul,11,2026,128,5,4,1,4,1,4,1,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-CLK-002,Calakmul,12,2026,128,5,5,0,11,0,5,0,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-CLK-002,Calakmul,13,2026,128,9,5,4,10,8,5,6,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-CLK-002,Calakmul,14,2026,128,11,5,6,7,9,3,7,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-CLK-002,Calakmul,15,2026,128,7,1,6,4,11,1,5,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-CLK-002,Calakmul,16,2026,128,10,7,3,21,2,11,1,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-CLK-002,Calakmul,17,2026,128,6,6,0,7,0,4,0,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-CLK-002,Calakmul,18,2026,128,6,5,1,8,2,3,2,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-CLK-002,Calakmul,19,2026,128,7,4,3,12,4,6,3,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-CLK-002,Calakmul,20,2026,128,13,7,6,14,12,8,6,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-CLK-002,Calakmul,21,2026,128,9,6,3,7,6,6,3,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-CLK-002,Calakmul,22,2026,128,8,7,1,7,0,6,0,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-CLK-002,Calakmul,23,2026,128,3,3,0,8,0,3,0,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-CLK-002,Calakmul,24,2026,128,6,5,1,6,3,5,1,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-CLK-002,Calakmul,25,2026,128,7,4,3,6,8,3,4,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-CLK-002,Calakmul,26,2026,128,11,8,3,21,4,12,2,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-CLK-002,Calakmul,27,2026,128,12,9,3,12,10,5,4,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-CLK-002,Calakmul,28,2026,128,4,3,1,6,0,5,0,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-CLK-002,Calakmul,29,2026,128,9,8,1,14,2,13,1,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-CLK-002,Calakmul,30,2026,128,12,9,3,6,7,2,5,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-CLK-002,Calakmul,1,2026,128,3,2,1,6,0,2,0,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-CLK-002,Calakmul,2,2026,128,13,9,4,17,8,10,7,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-CLK-002,Calakmul,3,2026,128,13,9,4,19,8,12,2,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-CLK-002,Calakmul,4,2026,128,11,7,4,10,6,7,6,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-CLK-002,Calakmul,5,2026,128,15,8,7,16,11,7,6,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-CLK-002,Calakmul,6,2026,128,15,7,8,9,12,10,8,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-CLK-002,Calakmul,7,2026,128,18,10,8,15,19,11,8,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-CLK-002,Calakmul,8,2026,128,20,10,10,16,28,8,13,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-CLK-002,Calakmul,9,2026,128,16,5,11,3,23,2,9,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-CLK-002,Calakmul,10,2026,128,15,6,9,8,13,9,7,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-CLK-002,Calakmul,11,2026,128,17,9,8,22,21,5,11,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-CLK-002,Calakmul,12,2026,128,27,13,14,25,43,20,16,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-CLK-002,Calakmul,13,2026,128,22,12,10,18,9,9,5,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-CLK-002,Calakmul,14,2026,128,19,8,11,14,32,15,14,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-CLK-002,Calakmul,15,2026,128,22,11,11,20,34,7,15,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-CLK-002,Calakmul,16,2026,128,27,9,18,15,30,9,16,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-CLK-002,Calakmul,17,2026,128,21,8,13,21,19,7,11,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-CLK-002,Calakmul,18,2026,128,22,12,10,23,16,12,11,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-CLK-002,Calakmul,19,2026,128,24,12,12,29,25,9,11,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-CLK-002,Calakmul,20,2026,128,23,12,11,28,26,11,16,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-CLK-002,Calakmul,21,2026,128,22,9,13,19,19,10,9,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-CLK-002,Calakmul,22,2026,128,23,12,11,25,16,12,10,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-CLK-002,Calakmul,23,2026,128,21,12,9,28,15,13,8,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-CLK-002,Calakmul,24,2026,128,27,13,14,32,33,14,16,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-CLK-002,Calakmul,25,2026,128,42,22,20,64,46,23,25,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-CLK-002,Calakmul,26,2026,128,30,14,16,16,24,6,10,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-CLK-002,Calakmul,27,2026,128,33,14,19,47,49,21,20,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-CLK-002,Calakmul,28,2026,128,29,13,16,18,40,13,13,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-CLK-002,Calakmul,29,2026,128,28,10,18,15,41,6,23,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-CLK-002,Calakmul,30,2026,128,29,8,21,21,42,12,21,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-CLK-002,Calakmul,31,2026,128,27,12,15,22,36,14,10,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-CLK-002,Calakmul,1,2026,128,29,15,14,28,35,10,15,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-CLK-002,Calakmul,2,2026,128,18,7,11,13,19,3,8,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-CLK-002,Calakmul,3,2026,128,23,6,17,18,58,9,26,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-CLK-002,Calakmul,4,2026,128,25,9,16,20,21,9,9,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-CLK-002,Calakmul,5,2026,128,33,9,24,20,69,11,28,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-CLK-002,Calakmul,6,2026,128,24,8,16,12,33,5,15,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-CLK-002,Calakmul,7,2026,128,34,13,21,22,62,19,22,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-CLK-002,Calakmul,8,2026,128,37,12,25,17,57,6,24,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-CLK-002,Calakmul,9,2026,128,25,2,23,0,59,0,23,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-CLK-002,Calakmul,10,2026,128,21,3,18,7,36,4,19,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-CLK-002,Calakmul,11,2026,128,21,3,18,6,41,2,20,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-CLK-002,Calakmul,12,2026,128,34,8,26,22,52,12,24,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-CLK-002,Calakmul,13,2026,128,27,8,19,17,50,8,20,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-CLK-002,Calakmul,14,2026,128,29,8,21,18,40,8,16,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-CLK-002,Calakmul,15,2026,128,26,15,11,34,28,16,12,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-CLK-002,Calakmul,16,2026,128,21,11,10,21,18,9,7,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-CLK-002,Calakmul,17,2026,128,15,6,9,11,20,5,12,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-CLK-002,Calakmul,18,2026,128,23,7,16,24,48,14,21,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-CLK-002,Calakmul,19,2026,128,23,13,10,36,12,16,5,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-CLK-002,Calakmul,20,2026,128,24,13,11,24,20,9,9,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-CLK-002,Calakmul,21,2026,128,16,9,7,14,22,5,6,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-CLK-002,Calakmul,22,2026,128,18,13,5,24,9,10,5,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-CLK-002,Calakmul,23,2026,128,14,8,6,22,22,9,7,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-CLK-002,Calakmul,24,2026,128,7,5,2,13,0,5,0,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-CLK-002,Calakmul,25,2026,128,12,8,4,10,10,8,7,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-CLK-002,Calakmul,26,2026,128,11,5,6,12,6,5,4,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-CLK-002,Calakmul,27,2026,128,21,7,14,10,37,5,20,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-CLK-002,Calakmul,28,2026,128,12,4,8,15,4,6,3,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-CLK-002,Calakmul,29,2026,128,11,6,5,11,8,5,3,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-CLK-002,Calakmul,30,2026,128,5,4,1,12,4,6,2,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-CLK-002,Calakmul,31,2026,128,5,1,4,0,8,0,5,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-CLK-002,Calakmul,1,2026,128,6,2,4,2,6,2,2,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-CLK-002,Calakmul,2,2026,128,8,7,1,11,4,10,1,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-CLK-002,Calakmul,3,2026,128,7,4,3,2,7,2,3,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-CLK-002,Calakmul,4,2026,128,6,3,3,2,8,1,6,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-CLK-002,Calakmul,5,2026,128,10,4,6,10,6,4,4,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-CLK-002,Calakmul,6,2026,128,2,1,1,0,0,0,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-CLK-002,Calakmul,7,2026,128,4,4,0,7,0,6,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-CLK-002,Calakmul,8,2026,128,9,5,4,7,9,6,4,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-CLK-002,Calakmul,9,2026,128,4,4,0,6,0,2,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-CLK-002,Calakmul,10,2026,128,7,6,1,8,2,8,1,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-CLK-002,Calakmul,11,2026,128,4,4,0,6,0,5,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-CLK-002,Calakmul,12,2026,128,11,7,4,6,8,5,6,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-CLK-002,Calakmul,13,2026,128,11,8,3,14,2,8,1,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-CLK-002,Calakmul,14,2026,128,9,9,0,18,0,14,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-CLK-002,Calakmul,15,2026,128,9,9,0,13,0,8,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-CLK-002,Calakmul,16,2026,128,10,8,2,6,4,6,7,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-CLK-002,Calakmul,17,2026,128,13,7,6,5,7,4,6,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-CLK-002,Calakmul,18,2026,128,13,8,5,19,2,12,2,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-CLK-002,Calakmul,19,2026,128,11,9,2,11,0,8,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-CLK-002,Calakmul,20,2026,128,4,4,0,2,0,2,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-CLK-002,Calakmul,21,2026,128,4,4,0,4,0,2,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-CLK-002,Calakmul,22,2026,128,6,5,1,11,3,9,1,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-CLK-002,Calakmul,23,2026,128,7,6,1,5,2,5,2,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-CLK-002,Calakmul,24,2026,128,7,5,2,4,2,4,1,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-CLK-002,Calakmul,25,2026,128,5,5,0,13,0,5,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-CLK-002,Calakmul,26,2026,128,6,5,1,7,2,3,2,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-CLK-002,Calakmul,27,2026,128,10,8,2,20,2,12,1,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-CLK-002,Calakmul,28,2026,128,5,5,0,2,0,1,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-CLK-002,Calakmul,29,2026,128,7,5,2,18,4,8,3,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-CLK-002,Calakmul,30,2026,128,5,2,3,0,4,0,3,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-EDZ-002,Edzná,1,2026,144,12,11,1,0,0,17,1,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-EDZ-002,Edzná,2,2026,144,11,9,2,0,0,7,2,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-EDZ-002,Edzná,3,2026,144,11,11,0,0,0,7,0,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-EDZ-002,Edzná,4,2026,144,12,10,2,0,0,18,2,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-EDZ-002,Edzná,5,2026,144,6,5,1,0,0,2,1,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-EDZ-002,Edzná,6,2026,144,7,5,2,0,0,3,2,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-EDZ-002,Edzná,7,2026,144,8,6,2,0,0,4,2,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-EDZ-002,Edzná,8,2026,144,6,4,2,0,0,5,4,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-EDZ-002,Edzná,9,2026,144,10,5,5,0,0,9,7,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-EDZ-002,Edzná,10,2026,144,14,7,7,0,0,4,4,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-EDZ-002,Edzná,11,2026,144,6,4,2,0,0,2,1,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-EDZ-002,Edzná,12,2026,144,7,5,2,0,0,8,2,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-EDZ-002,Edzná,13,2026,144,10,8,2,0,0,6,3,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-EDZ-002,Edzná,14,2026,144,5,3,2,0,0,1,2,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-EDZ-002,Edzná,15,2026,144,4,1,3,0,0,1,3,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-EDZ-002,Edzná,16,2026,144,3,1,2,0,0,2,1,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-EDZ-002,Edzná,17,2026,144,6,5,1,0,0,6,1,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-EDZ-002,Edzná,18,2026,144,5,3,2,0,0,6,2,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-EDZ-002,Edzná,19,2026,144,3,3,0,0,0,0,0,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-EDZ-002,Edzná,20,2026,144,3,2,1,0,0,0,1,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-EDZ-002,Edzná,21,2026,144,6,2,4,0,0,3,4,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-EDZ-002,Edzná,22,2026,144,4,3,1,0,0,3,1,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-EDZ-002,Edzná,23,2026,144,5,5,0,0,0,5,0,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-EDZ-002,Edzná,24,2026,144,5,4,1,0,0,3,1,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-EDZ-002,Edzná,25,2026,144,3,2,1,0,0,3,1,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-EDZ-002,Edzná,26,2026,144,3,3,0,0,0,5,0,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-EDZ-002,Edzná,27,2026,144,4,3,1,0,0,4,1,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-EDZ-002,Edzná,28,2026,144,4,4,0,0,0,2,0,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-EDZ-002,Edzná,29,2026,144,5,5,0,0,0,4,0,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-EDZ-002,Edzná,30,2026,144,2,2,0,0,0,1,0,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-EDZ-002,Edzná,31,2026,144,3,3,0,0,0,5,0,1,gmm_2026_09.csv,2026-01,Enero
+Campeche,CPE-EDZ-002,Edzná,1,2026,144,5,5,0,8,0,3,0,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-EDZ-002,Edzná,2,2026,144,3,3,0,7,0,6,0,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-EDZ-002,Edzná,3,2026,144,3,3,0,5,0,3,0,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-EDZ-002,Edzná,4,2026,144,4,2,2,0,5,0,4,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-EDZ-002,Edzná,5,2026,144,5,3,2,4,0,5,0,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-EDZ-002,Edzná,6,2026,144,3,3,0,2,0,2,0,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-EDZ-002,Edzná,7,2026,144,5,3,2,4,3,1,2,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-EDZ-002,Edzná,8,2026,144,6,4,2,8,4,4,2,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-EDZ-002,Edzná,9,2026,144,6,4,2,6,7,4,5,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-EDZ-002,Edzná,10,2026,144,7,3,4,6,6,5,2,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-EDZ-002,Edzná,11,2026,144,7,4,3,6,6,4,2,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-EDZ-002,Edzná,12,2026,144,8,3,5,3,12,1,5,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-EDZ-002,Edzná,13,2026,144,21,19,2,58,3,35,4,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-EDZ-002,Edzná,14,2026,144,36,33,3,52,2,21,2,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-EDZ-002,Edzná,15,2026,144,9,7,2,6,3,3,2,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-EDZ-002,Edzná,16,2026,144,12,5,7,15,12,7,7,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-EDZ-002,Edzná,17,2026,144,13,7,6,15,11,8,5,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-EDZ-002,Edzná,18,2026,144,9,6,3,7,7,3,4,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-EDZ-002,Edzná,19,2026,144,6,2,4,3,5,2,7,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-EDZ-002,Edzná,20,2026,144,3,1,2,1,2,1,1,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-EDZ-002,Edzná,21,2026,144,9,5,4,16,10,7,3,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-EDZ-002,Edzná,22,2026,144,4,3,1,2,0,1,0,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-EDZ-002,Edzná,23,2026,144,7,4,3,8,4,7,2,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-EDZ-002,Edzná,24,2026,144,7,6,1,8,2,6,3,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-EDZ-002,Edzná,25,2026,144,9,5,4,3,6,3,4,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-EDZ-002,Edzná,26,2026,144,7,4,3,6,1,3,1,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-EDZ-002,Edzná,27,2026,144,6,3,3,10,8,3,3,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-EDZ-002,Edzná,28,2026,144,12,11,1,36,4,13,1,2,gmm_2026_09.csv,2026-02,Febrero
+Campeche,CPE-EDZ-002,Edzná,1,2026,144,6,5,1,8,2,3,1,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-EDZ-002,Edzná,2,2026,144,6,4,2,9,4,5,2,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-EDZ-002,Edzná,3,2026,144,7,5,2,13,3,8,2,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-EDZ-002,Edzná,4,2026,144,8,6,2,9,4,5,2,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-EDZ-002,Edzná,5,2026,144,10,8,2,15,4,10,2,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-EDZ-002,Edzná,6,2026,144,12,10,2,25,3,13,1,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-EDZ-002,Edzná,7,2026,144,16,14,2,28,3,10,2,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-EDZ-002,Edzná,8,2026,144,6,5,1,8,2,3,1,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-EDZ-002,Edzná,9,2026,144,6,4,2,9,4,5,2,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-EDZ-002,Edzná,10,2026,144,7,5,2,13,3,8,2,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-EDZ-002,Edzná,11,2026,144,8,6,2,9,4,5,2,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-EDZ-002,Edzná,12,2026,144,10,8,2,15,4,10,2,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-EDZ-002,Edzná,13,2026,144,12,10,2,25,3,13,1,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-EDZ-002,Edzná,14,2026,144,16,14,2,28,3,10,2,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-EDZ-002,Edzná,15,2026,144,6,5,1,8,2,3,1,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-EDZ-002,Edzná,16,2026,144,6,4,2,9,4,5,2,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-EDZ-002,Edzná,17,2026,144,7,5,2,13,3,8,2,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-EDZ-002,Edzná,18,2026,144,8,6,2,9,4,5,2,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-EDZ-002,Edzná,19,2026,144,10,8,2,15,4,10,2,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-EDZ-002,Edzná,20,2026,144,12,10,2,25,3,13,1,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-EDZ-002,Edzná,21,2026,144,16,14,2,28,3,10,2,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-EDZ-002,Edzná,22,2026,144,6,5,1,8,2,3,1,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-EDZ-002,Edzná,23,2026,144,6,4,2,9,4,5,2,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-EDZ-002,Edzná,24,2026,144,7,5,2,13,3,8,2,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-EDZ-002,Edzná,25,2026,144,8,6,2,9,4,5,2,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-EDZ-002,Edzná,26,2026,144,10,8,2,15,4,10,2,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-EDZ-002,Edzná,27,2026,144,12,10,2,25,3,13,1,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-EDZ-002,Edzná,28,2026,144,16,14,2,28,3,10,2,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-EDZ-002,Edzná,29,2026,144,6,5,1,8,2,3,1,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-EDZ-002,Edzná,30,2026,144,6,4,2,9,4,5,2,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-EDZ-002,Edzná,31,2026,144,7,5,2,13,3,8,2,3,gmm_2026_09.csv,2026-03,Marzo
+Campeche,CPE-EDZ-002,Edzná,1,2026,144,9,8,1,25,4,15,1,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-EDZ-002,Edzná,2,2026,144,26,24,2,68,7,37,3,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-EDZ-002,Edzná,3,2026,144,38,35,3,78,7,39,2,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-EDZ-002,Edzná,4,2026,144,30,30,0,31,0,10,0,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-EDZ-002,Edzná,5,2026,144,9,8,1,23,4,5,1,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-EDZ-002,Edzná,6,2026,144,3,2,1,3,4,1,1,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-EDZ-002,Edzná,7,2026,144,13,12,1,48,2,25,1,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-EDZ-002,Edzná,8,2026,144,17,17,0,20,0,11,0,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-EDZ-002,Edzná,9,2026,144,12,11,1,11,1,6,1,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-EDZ-002,Edzná,10,2026,144,6,6,0,15,0,5,0,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-EDZ-002,Edzná,11,2026,144,6,6,0,18,0,6,0,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-EDZ-002,Edzná,12,2026,144,3,3,0,5,0,3,0,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-EDZ-002,Edzná,13,2026,144,4,4,0,11,0,6,0,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-EDZ-002,Edzná,14,2026,144,5,4,1,6,2,3,2,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-EDZ-002,Edzná,15,2026,144,4,3,1,5,0,2,0,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-EDZ-002,Edzná,16,2026,144,8,6,2,10,4,12,3,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-EDZ-002,Edzná,17,2026,144,10,9,1,21,0,10,0,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-EDZ-002,Edzná,18,2026,144,17,16,1,32,1,10,6,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-EDZ-002,Edzná,19,2026,144,5,3,2,2,2,1,1,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-EDZ-002,Edzná,20,2026,144,4,3,1,9,0,3,0,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-EDZ-002,Edzná,21,2026,144,5,2,3,5,4,3,2,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-EDZ-002,Edzná,22,2026,144,6,3,3,9,4,4,4,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-EDZ-002,Edzná,23,2026,144,9,7,2,10,0,11,0,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-EDZ-002,Edzná,24,2026,144,9,7,2,15,4,5,1,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-EDZ-002,Edzná,25,2026,144,12,11,1,31,3,9,1,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-EDZ-002,Edzná,26,2026,144,6,6,0,10,0,6,0,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-EDZ-002,Edzná,27,2026,144,7,5,2,10,4,4,3,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-EDZ-002,Edzná,28,2026,144,5,4,1,9,0,9,0,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-EDZ-002,Edzná,29,2026,144,7,6,1,7,2,4,1,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-EDZ-002,Edzná,30,2026,144,10,9,1,23,3,14,2,4,gmm_2026_09.csv,2026-04,Abril
+Campeche,CPE-EDZ-002,Edzná,1,2026,144,20,18,2,36,2,26,1,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-EDZ-002,Edzná,2,2026,144,27,27,0,42,0,20,0,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-EDZ-002,Edzná,3,2026,144,16,14,2,21,6,14,2,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-EDZ-002,Edzná,4,2026,144,11,9,2,17,4,5,4,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-EDZ-002,Edzná,5,2026,144,11,7,4,7,6,9,3,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-EDZ-002,Edzná,6,2026,144,6,5,1,3,0,2,0,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-EDZ-002,Edzná,7,2026,144,7,7,0,4,0,6,0,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-EDZ-002,Edzná,8,2026,144,8,8,0,11,0,4,0,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-EDZ-002,Edzná,9,2026,144,11,10,1,36,2,12,2,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-EDZ-002,Edzná,10,2026,144,6,5,1,13,0,5,0,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-EDZ-002,Edzná,11,2026,144,3,3,0,2,0,1,0,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-EDZ-002,Edzná,12,2026,144,3,3,0,6,0,5,0,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-EDZ-002,Edzná,13,2026,144,4,3,1,4,4,2,1,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-EDZ-002,Edzná,14,2026,144,2,2,0,1,0,1,0,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-EDZ-002,Edzná,15,2026,144,5,4,1,9,2,6,1,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-EDZ-002,Edzná,16,2026,144,7,4,3,9,8,3,4,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-EDZ-002,Edzná,17,2026,144,4,3,1,7,0,4,0,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-EDZ-002,Edzná,18,2026,144,2,1,1,0,2,0,1,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-EDZ-002,Edzná,19,2026,144,4,3,1,4,5,4,2,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-EDZ-002,Edzná,20,2026,144,10,6,4,9,9,11,3,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-EDZ-002,Edzná,21,2026,144,5,5,0,0,0,0,0,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-EDZ-002,Edzná,22,2026,144,7,7,0,16,0,7,0,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-EDZ-002,Edzná,23,2026,144,16,16,0,35,0,17,0,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-EDZ-002,Edzná,24,2026,144,6,5,1,4,2,4,1,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-EDZ-002,Edzná,25,2026,144,5,5,0,11,0,6,0,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-EDZ-002,Edzná,26,2026,144,9,9,0,19,0,8,0,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-EDZ-002,Edzná,27,2026,144,4,4,0,4,0,6,0,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-EDZ-002,Edzná,28,2026,144,7,5,2,10,4,6,6,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-EDZ-002,Edzná,29,2026,144,10,8,2,18,2,10,1,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-EDZ-002,Edzná,30,2026,144,15,14,1,25,0,10,0,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-EDZ-002,Edzná,31,2026,144,9,8,1,14,0,8,0,5,gmm_2026_09.csv,2026-05,Mayo
+Campeche,CPE-EDZ-002,Edzná,1,2026,144,3,2,1,4,0,1,0,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-EDZ-002,Edzná,2,2026,144,4,4,0,10,0,6,0,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-EDZ-002,Edzná,3,2026,144,2,2,0,0,0,0,0,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-EDZ-002,Edzná,4,2026,144,2,2,0,3,0,1,0,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-EDZ-002,Edzná,5,2026,144,3,3,0,4,0,2,0,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-EDZ-002,Edzná,6,2026,144,5,5,0,17,0,5,0,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-EDZ-002,Edzná,7,2026,144,1,1,0,4,0,4,0,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-EDZ-002,Edzná,8,2026,144,3,3,0,8,0,4,0,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-EDZ-002,Edzná,9,2026,144,6,6,0,12,0,3,0,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-EDZ-002,Edzná,10,2026,144,3,1,2,0,6,0,9,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-EDZ-002,Edzná,11,2026,144,1,0,1,0,0,0,0,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-EDZ-002,Edzná,12,2026,144,6,5,1,14,0,13,0,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-EDZ-002,Edzná,13,2026,144,11,9,2,22,2,7,3,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-EDZ-002,Edzná,14,2026,144,6,4,2,3,0,2,0,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-EDZ-002,Edzná,15,2026,144,7,5,2,5,0,9,0,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-EDZ-002,Edzná,16,2026,144,5,3,2,0,2,0,1,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-EDZ-002,Edzná,17,2026,144,7,6,1,18,0,8,0,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-EDZ-002,Edzná,18,2026,144,7,7,0,23,0,3,0,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-EDZ-002,Edzná,19,2026,144,3,2,1,2,5,3,2,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-EDZ-002,Edzná,20,2026,144,9,8,1,32,0,7,0,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-EDZ-002,Edzná,21,2026,144,3,3,0,0,0,0,0,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-EDZ-002,Edzná,22,2026,144,5,4,1,11,3,4,1,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-EDZ-002,Edzná,23,2026,144,5,4,1,20,2,6,1,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-EDZ-002,Edzná,24,2026,144,3,3,0,3,0,2,0,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-EDZ-002,Edzná,25,2026,144,5,5,0,10,0,6,0,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-EDZ-002,Edzná,26,2026,144,5,5,0,10,0,7,0,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-EDZ-002,Edzná,27,2026,144,19,19,0,35,0,25,0,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-EDZ-002,Edzná,28,2026,144,11,11,0,7,0,3,0,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-EDZ-002,Edzná,29,2026,144,4,3,1,6,2,1,1,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-EDZ-002,Edzná,30,2026,144,2,2,0,5,0,3,0,6,gmm_2026_09.csv,2026-06,Junio
+Campeche,CPE-EDZ-002,Edzná,1,2026,144,4,3,1,6,10,3,2,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-EDZ-002,Edzná,2,2026,144,9,8,1,20,0,8,0,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-EDZ-002,Edzná,3,2026,144,9,8,1,28,5,8,3,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-EDZ-002,Edzná,4,2026,144,6,5,1,11,0,5,0,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-EDZ-002,Edzná,5,2026,144,7,5,2,11,6,4,1,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-EDZ-002,Edzná,6,2026,144,2,1,1,2,3,2,1,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-EDZ-002,Edzná,7,2026,144,3,2,1,4,3,2,1,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-EDZ-002,Edzná,8,2026,144,6,5,1,14,2,5,2,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-EDZ-002,Edzná,9,2026,144,7,5,2,12,2,4,1,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-EDZ-002,Edzná,10,2026,144,11,11,0,31,0,22,0,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-EDZ-002,Edzná,11,2026,144,20,20,0,31,0,11,0,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-EDZ-002,Edzná,12,2026,144,5,2,3,0,9,0,7,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-EDZ-002,Edzná,13,2026,144,6,2,4,14,1,2,2,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-EDZ-002,Edzná,14,2026,144,9,7,2,11,0,8,0,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-EDZ-002,Edzná,15,2026,144,7,4,3,9,4,6,7,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-EDZ-002,Edzná,16,2026,144,7,5,2,15,0,4,0,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-EDZ-002,Edzná,17,2026,144,10,5,5,14,10,7,4,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-EDZ-002,Edzná,18,2026,144,8,7,1,16,0,9,0,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-EDZ-002,Edzná,19,2026,144,9,9,0,21,0,7,0,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-EDZ-002,Edzná,20,2026,144,7,7,0,7,0,10,0,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-EDZ-002,Edzná,21,2026,144,5,5,0,38,0,4,0,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-EDZ-002,Edzná,22,2026,144,9,9,0,16,0,7,0,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-EDZ-002,Edzná,23,2026,144,8,8,0,14,0,9,0,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-EDZ-002,Edzná,24,2026,144,12,12,0,17,0,13,0,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-EDZ-002,Edzná,25,2026,144,19,18,1,67,2,20,2,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-EDZ-002,Edzná,26,2026,144,14,11,3,10,4,9,3,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-EDZ-002,Edzná,27,2026,144,12,11,1,12,0,9,0,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-EDZ-002,Edzná,28,2026,144,8,8,0,19,0,6,0,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-EDZ-002,Edzná,29,2026,144,10,9,1,26,1,9,1,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-EDZ-002,Edzná,30,2026,144,4,4,0,4,0,7,0,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-EDZ-002,Edzná,31,2026,144,21,20,1,67,4,21,1,7,gmm_2026_09.csv,2026-07,Julio
+Campeche,CPE-EDZ-002,Edzná,1,2026,144,11,10,1,20,2,10,1,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-EDZ-002,Edzná,2,2026,144,7,6,1,9,4,4,2,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-EDZ-002,Edzná,3,2026,144,7,6,1,10,0,5,0,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-EDZ-002,Edzná,4,2026,144,7,7,0,13,0,9,0,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-EDZ-002,Edzná,5,2026,144,11,10,0,16,0,10,0,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-EDZ-002,Edzná,6,2026,144,5,4,1,0,3,0,1,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-EDZ-002,Edzná,7,2026,144,10,8,2,15,5,9,3,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-EDZ-002,Edzná,8,2026,144,14,11,2,37,6,12,1,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-EDZ-002,Edzná,9,2026,144,6,4,2,4,6,1,2,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-EDZ-002,Edzná,10,2026,144,2,0,1,0,2,0,1,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-EDZ-002,Edzná,11,2026,144,5,3,1,8,3,3,1,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-EDZ-002,Edzná,12,2026,144,4,4,0,15,0,7,0,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-EDZ-002,Edzná,13,2026,144,5,3,2,2,8,2,3,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-EDZ-002,Edzná,14,2026,144,12,11,1,32,0,14,0,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-EDZ-002,Edzná,15,2026,144,15,13,0,29,0,9,0,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-EDZ-002,Edzná,16,2026,144,7,2,1,3,1,1,1,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-EDZ-002,Edzná,17,2026,144,8,5,2,15,3,9,3,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-EDZ-002,Edzná,18,2026,144,10,5,3,32,6,4,4,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-EDZ-002,Edzná,19,2026,144,12,7,1,14,0,12,0,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-EDZ-002,Edzná,20,2026,144,24,17,3,25,5,15,2,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-EDZ-002,Edzná,21,2026,144,27,25,0,56,0,40,0,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-EDZ-002,Edzná,22,2026,144,40,39,0,72,0,24,0,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-EDZ-002,Edzná,23,2026,144,8,8,0,15,0,4,0,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-EDZ-002,Edzná,24,2026,144,8,5,3,10,10,5,4,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-EDZ-002,Edzná,25,2026,144,5,4,1,4,0,4,0,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-EDZ-002,Edzná,26,2026,144,12,7,0,16,0,8,0,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-EDZ-002,Edzná,27,2026,144,9,8,1,16,3,6,1,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-EDZ-002,Edzná,28,2026,144,10,10,0,42,0,13,0,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-EDZ-002,Edzná,29,2026,144,9,9,0,13,0,5,0,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-EDZ-002,Edzná,30,2026,144,6,5,1,14,2,5,2,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-EDZ-002,Edzná,31,2026,144,1,0,1,0,0,0,0,8,gmm_2026_09.csv,2026-08,Agosto
+Campeche,CPE-EDZ-002,Edzná,1,2026,144,5,4,1,8,2,6,2,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-EDZ-002,Edzná,2,2026,144,5,4,1,6,0,7,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-EDZ-002,Edzná,3,2026,144,9,8,1,8,1,7,1,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-EDZ-002,Edzná,4,2026,144,11,6,5,23,9,6,8,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-EDZ-002,Edzná,5,2026,144,21,16,5,34,3,13,2,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-EDZ-002,Edzná,6,2026,144,5,5,0,11,0,7,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-EDZ-002,Edzná,7,2026,144,11,11,0,17,0,15,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-EDZ-002,Edzná,8,2026,144,7,6,1,0,3,0,1,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-EDZ-002,Edzná,9,2026,144,4,4,0,12,0,3,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-EDZ-002,Edzná,10,2026,144,2,2,0,5,0,2,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-EDZ-002,Edzná,11,2026,144,6,6,0,23,0,9,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-EDZ-002,Edzná,12,2026,144,21,21,0,61,0,22,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-EDZ-002,Edzná,13,2026,144,10,10,0,16,0,10,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-EDZ-002,Edzná,14,2026,144,8,7,1,7,2,7,3,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-EDZ-002,Edzná,15,2026,144,25,24,1,57,0,28,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-EDZ-002,Edzná,16,2026,144,8,7,1,6,0,5,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-EDZ-002,Edzná,17,2026,144,16,15,1,27,2,15,1,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-EDZ-002,Edzná,18,2026,144,18,15,3,32,9,14,6,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-EDZ-002,Edzná,19,2026,144,24,20,4,42,1,16,2,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-EDZ-002,Edzná,20,2026,144,7,5,2,9,2,8,3,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-EDZ-002,Edzná,21,2026,144,8,6,2,5,1,3,2,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-EDZ-002,Edzná,22,2026,144,4,2,2,2,0,1,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-EDZ-002,Edzná,23,2026,144,3,3,0,7,0,5,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-EDZ-002,Edzná,24,2026,144,6,6,0,24,0,8,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-EDZ-002,Edzná,25,2026,144,14,14,0,33,0,11,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-EDZ-002,Edzná,26,2026,144,13,12,1,30,2,12,2,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-EDZ-002,Edzná,27,2026,144,3,2,1,2,0,1,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-EDZ-002,Edzná,28,2026,144,5,5,0,16,0,12,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-EDZ-002,Edzná,29,2026,144,7,7,0,7,0,7,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Campeche,CPE-EDZ-002,Edzná,30,2026,144,6,6,0,4,0,4,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-CHI-001,Chichén Itzá,1,2026,144,8,2,6,9,16,2,11,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-CHI-001,Chichén Itzá,2,2026,144,19,6,13,21,38,8,16,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-CHI-001,Chichén Itzá,3,2026,144,23,8,15,24,30,12,10,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-CHI-001,Chichén Itzá,4,2026,144,11,7,4,10,3,3,2,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-CHI-001,Chichén Itzá,5,2026,144,16,9,7,20,15,13,7,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-CHI-001,Chichén Itzá,6,2026,144,11,7,4,19,7,4,6,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-CHI-001,Chichén Itzá,7,2026,144,13,7,6,21,11,6,7,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-CHI-001,Chichén Itzá,8,2026,144,9,4,5,7,8,2,4,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-CHI-001,Chichén Itzá,9,2026,144,9,5,4,17,5,6,3,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-CHI-001,Chichén Itzá,10,2026,144,28,23,5,47,5,25,4,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-CHI-001,Chichén Itzá,11,2026,144,33,32,1,62,0,56,0,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-CHI-001,Chichén Itzá,12,2026,144,30,29,1,7,2,2,1,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-CHI-001,Chichén Itzá,13,2026,144,1,1,0,2,0,1,0,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-CHI-001,Chichén Itzá,14,2026,144,2,1,1,3,4,3,2,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-CHI-001,Chichén Itzá,15,2026,144,7,4,3,8,6,3,4,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-CHI-001,Chichén Itzá,16,2026,144,4,1,3,0,5,0,4,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-CHI-001,Chichén Itzá,17,2026,144,20,3,17,5,26,5,15,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-CHI-001,Chichén Itzá,18,2026,144,26,19,7,37,17,34,6,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-CHI-001,Chichén Itzá,19,2026,144,23,18,5,2,9,1,11,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-CHI-001,Chichén Itzá,20,2026,144,10,4,6,11,2,6,2,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-CHI-001,Chichén Itzá,21,2026,144,8,3,5,4,6,1,6,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-CHI-001,Chichén Itzá,22,2026,144,9,5,4,13,4,9,2,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-CHI-001,Chichén Itzá,23,2026,144,11,8,3,15,4,12,3,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-CHI-001,Chichén Itzá,24,2026,144,56,9,47,7,73,5,48,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-CHI-001,Chichén Itzá,25,2026,144,14,7,7,10,13,5,7,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-CHI-001,Chichén Itzá,26,2026,144,19,5,14,17,20,4,12,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-CHI-001,Chichén Itzá,27,2026,144,4,2,2,2,4,1,2,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-CHI-001,Chichén Itzá,28,2026,144,6,0,6,0,15,0,10,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-CHI-001,Chichén Itzá,29,2026,144,8,2,6,7,6,4,6,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-CHI-001,Chichén Itzá,30,2026,144,10,6,4,14,2,9,1,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-CHI-001,Chichén Itzá,31,2026,144,26,6,20,8,37,3,19,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-CHI-001,Chichén Itzá,1,2026,144,20,6,14,11,35,4,18,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-CHI-001,Chichén Itzá,2,2026,144,8,1,7,2,8,1,7,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-CHI-001,Chichén Itzá,3,2026,144,5,1,4,2,4,3,4,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-CHI-001,Chichén Itzá,4,2026,144,10,4,6,6,5,4,3,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-CHI-001,Chichén Itzá,5,2026,144,12,6,6,10,13,7,11,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-CHI-001,Chichén Itzá,6,2026,144,15,5,10,6,10,4,11,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-CHI-001,Chichén Itzá,7,2026,144,12,3,9,7,12,3,5,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-CHI-001,Chichén Itzá,8,2026,144,11,3,8,2,12,1,10,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-CHI-001,Chichén Itzá,9,2026,144,14,4,10,8,14,10,15,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-CHI-001,Chichén Itzá,10,2026,144,16,5,11,3,17,1,12,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-CHI-001,Chichén Itzá,11,2026,144,15,4,11,6,15,3,10,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-CHI-001,Chichén Itzá,12,2026,144,10,4,6,9,2,4,2,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-CHI-001,Chichén Itzá,13,2026,144,13,2,11,2,19,1,10,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-CHI-001,Chichén Itzá,14,2026,144,18,2,16,4,33,4,25,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-CHI-001,Chichén Itzá,15,2026,144,25,5,20,8,18,3,10,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-CHI-001,Chichén Itzá,16,2026,144,21,4,17,14,36,6,18,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-CHI-001,Chichén Itzá,17,2026,144,17,3,14,3,34,1,16,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-CHI-001,Chichén Itzá,18,2026,144,12,2,10,5,16,5,7,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-CHI-001,Chichén Itzá,19,2026,144,18,2,16,0,25,0,17,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-CHI-001,Chichén Itzá,20,2026,144,18,3,15,4,31,4,17,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-CHI-001,Chichén Itzá,21,2026,144,23,6,17,12,27,4,22,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-CHI-001,Chichén Itzá,22,2026,144,16,3,13,9,20,6,7,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-CHI-001,Chichén Itzá,23,2026,144,17,4,13,6,21,5,11,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-CHI-001,Chichén Itzá,24,2026,144,17,4,13,2,28,1,15,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-CHI-001,Chichén Itzá,25,2026,144,11,1,10,0,9,0,5,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-CHI-001,Chichén Itzá,26,2026,144,8,0,8,0,22,0,10,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-CHI-001,Chichén Itzá,27,2026,144,8,0,8,0,10,0,7,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-CHI-001,Chichén Itzá,28,2026,144,11,1,10,5,16,1,13,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-CHI-001,Chichén Itzá,1,2026,144,8,2,6,4,11,5,8,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-CHI-001,Chichén Itzá,2,2026,144,9,3,6,2,4,1,3,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-CHI-001,Chichén Itzá,3,2026,144,4,1,3,0,0,0,0,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-CHI-001,Chichén Itzá,4,2026,144,9,3,6,7,10,6,9,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-CHI-001,Chichén Itzá,5,2026,144,9,2,7,2,8,1,6,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-CHI-001,Chichén Itzá,6,2026,144,7,1,6,0,6,0,5,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-CHI-001,Chichén Itzá,7,2026,144,25,7,18,17,31,8,20,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-CHI-001,Chichén Itzá,8,2026,144,12,4,8,4,12,2,7,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-CHI-001,Chichén Itzá,9,2026,144,23,0,23,0,40,0,20,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-CHI-001,Chichén Itzá,10,2026,144,7,1,6,2,13,2,8,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-CHI-001,Chichén Itzá,11,2026,144,8,1,7,0,22,0,10,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-CHI-001,Chichén Itzá,12,2026,144,16,3,13,7,19,5,12,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-CHI-001,Chichén Itzá,13,2026,144,8,3,5,2,3,1,2,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-CHI-001,Chichén Itzá,14,2026,144,28,7,21,19,39,9,22,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-CHI-001,Chichén Itzá,15,2026,144,19,12,7,36,13,11,10,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-CHI-001,Chichén Itzá,16,2026,144,8,3,5,5,2,3,2,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-CHI-001,Chichén Itzá,17,2026,144,21,1,20,0,39,0,23,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-CHI-001,Chichén Itzá,18,2026,144,27,8,19,22,25,10,20,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-CHI-001,Chichén Itzá,19,2026,144,45,26,19,28,37,26,27,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-CHI-001,Chichén Itzá,20,2026,144,60,13,47,29,93,20,56,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-CHI-001,Chichén Itzá,21,2026,144,62,27,35,52,37,20,20,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-CHI-001,Chichén Itzá,22,2026,144,26,4,22,10,32,2,34,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-CHI-001,Chichén Itzá,23,2026,144,18,2,16,4,8,2,6,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-CHI-001,Chichén Itzá,24,2026,144,15,1,14,2,15,2,5,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-CHI-001,Chichén Itzá,25,2026,144,4,1,3,0,4,0,2,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-CHI-001,Chichén Itzá,26,2026,144,15,3,12,6,23,3,14,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-CHI-001,Chichén Itzá,27,2026,144,9,4,5,13,12,6,5,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-CHI-001,Chichén Itzá,28,2026,144,22,4,18,13,31,5,18,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-CHI-001,Chichén Itzá,29,2026,144,26,9,17,21,47,7,18,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-CHI-001,Chichén Itzá,30,2026,144,20,10,10,23,17,21,10,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-CHI-001,Chichén Itzá,31,2026,144,30,9,21,9,55,4,29,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-CHI-001,Chichén Itzá,1,2026,144,23,6,17,10,27,4,12,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-CHI-001,Chichén Itzá,2,2026,144,37,23,14,52,31,35,18,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-CHI-001,Chichén Itzá,3,2026,144,38,24,14,30,21,15,10,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-CHI-001,Chichén Itzá,4,2026,144,23,11,12,9,21,4,11,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-CHI-001,Chichén Itzá,5,2026,144,25,6,19,14,44,10,26,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-CHI-001,Chichén Itzá,6,2026,144,32,9,23,19,48,9,18,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-CHI-001,Chichén Itzá,7,2026,144,22,9,13,18,20,8,11,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-CHI-001,Chichén Itzá,8,2026,144,16,4,12,0,25,0,10,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-CHI-001,Chichén Itzá,9,2026,144,16,8,8,16,16,8,8,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-CHI-001,Chichén Itzá,10,2026,144,9,4,5,16,5,10,3,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-CHI-001,Chichén Itzá,11,2026,144,10,3,7,2,17,2,7,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-CHI-001,Chichén Itzá,12,2026,144,9,5,4,6,11,5,3,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-CHI-001,Chichén Itzá,13,2026,144,9,4,5,5,14,1,5,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-CHI-001,Chichén Itzá,14,2026,144,10,3,7,4,15,3,10,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-CHI-001,Chichén Itzá,15,2026,144,11,5,6,6,14,5,10,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-CHI-001,Chichén Itzá,16,2026,144,10,5,5,7,5,3,3,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-CHI-001,Chichén Itzá,17,2026,144,8,2,6,3,12,8,6,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-CHI-001,Chichén Itzá,18,2026,144,10,6,4,14,2,5,1,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-CHI-001,Chichén Itzá,19,2026,144,5,3,2,5,4,1,1,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-CHI-001,Chichén Itzá,20,2026,144,11,3,8,4,19,3,13,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-CHI-001,Chichén Itzá,21,2026,144,11,2,9,0,17,0,6,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-CHI-001,Chichén Itzá,22,2026,144,10,5,5,9,5,7,5,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-CHI-001,Chichén Itzá,23,2026,144,13,3,10,2,18,4,11,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-CHI-001,Chichén Itzá,24,2026,144,10,3,7,2,9,1,4,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-CHI-001,Chichén Itzá,25,2026,144,14,9,5,17,11,15,6,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-CHI-001,Chichén Itzá,26,2026,144,14,7,7,2,13,3,9,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-CHI-001,Chichén Itzá,27,2026,144,16,6,10,10,16,3,6,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-CHI-001,Chichén Itzá,28,2026,144,6,3,3,5,9,4,4,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-CHI-001,Chichén Itzá,29,2026,144,10,4,6,6,8,2,8,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-CHI-001,Chichén Itzá,30,2026,144,10,2,8,6,15,2,6,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-CHI-001,Chichén Itzá,1,2026,144,5,2,3,7,4,3,2,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-CHI-001,Chichén Itzá,2,2026,144,5,1,4,0,8,0,4,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-CHI-001,Chichén Itzá,3,2026,144,5,1,4,2,10,1,4,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-CHI-001,Chichén Itzá,4,2026,144,3,1,2,2,6,1,2,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-CHI-001,Chichén Itzá,5,2026,144,2,1,1,3,4,1,1,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-CHI-001,Chichén Itzá,6,2026,144,1,0,1,0,2,0,1,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-CHI-001,Chichén Itzá,7,2026,144,3,2,1,3,2,6,1,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-CHI-001,Chichén Itzá,8,2026,144,2,2,0,0,0,0,0,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-CHI-001,Chichén Itzá,9,2026,144,4,3,1,2,2,1,2,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-CHI-001,Chichén Itzá,10,2026,144,3,2,1,6,0,3,0,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-CHI-001,Chichén Itzá,11,2026,144,1,1,0,0,0,0,0,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-CHI-001,Chichén Itzá,12,2026,144,2,0,2,0,5,0,4,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-CHI-001,Chichén Itzá,13,2026,144,3,0,3,0,1,0,1,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-CHI-001,Chichén Itzá,14,2026,144,2,1,1,1,4,1,1,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-CHI-001,Chichén Itzá,15,2026,144,2,1,1,3,3,1,1,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-CHI-001,Chichén Itzá,16,2026,144,1,1,0,3,0,1,0,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-CHI-001,Chichén Itzá,17,2026,144,2,1,1,3,4,1,2,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-CHI-001,Chichén Itzá,18,2026,144,2,0,2,0,2,0,1,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-CHI-001,Chichén Itzá,19,2026,144,1,1,0,2,0,1,0,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-CHI-001,Chichén Itzá,20,2026,144,0,0,0,0,0,0,0,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-CHI-001,Chichén Itzá,21,2026,144,0,0,0,0,0,0,0,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-CHI-001,Chichén Itzá,22,2026,144,0,0,0,0,0,0,0,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-CHI-001,Chichén Itzá,23,2026,144,1,1,0,2,0,1,0,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-CHI-001,Chichén Itzá,24,2026,144,1,0,1,0,1,0,2,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-CHI-001,Chichén Itzá,25,2026,144,1,0,1,0,0,0,0,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-CHI-001,Chichén Itzá,26,2026,144,1,0,1,0,2,0,2,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-CHI-001,Chichén Itzá,27,2026,144,2,1,1,4,0,2,0,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-CHI-001,Chichén Itzá,28,2026,144,1,1,0,0,0,0,0,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-CHI-001,Chichén Itzá,29,2026,144,2,1,1,2,4,2,4,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-CHI-001,Chichén Itzá,30,2026,144,2,1,1,0,0,0,0,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-CHI-001,Chichén Itzá,31,2026,144,2,0,2,0,2,0,1,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-CHI-001,Chichén Itzá,1,2026,144,3,1,2,2,1,2,1,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-CHI-001,Chichén Itzá,2,2026,144,1,1,0,0,0,0,0,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-CHI-001,Chichén Itzá,3,2026,144,9,8,1,14,2,36,1,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-CHI-001,Chichén Itzá,4,2026,144,9,8,1,6,1,1,2,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-CHI-001,Chichén Itzá,5,2026,144,10,9,1,8,0,3,0,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-CHI-001,Chichén Itzá,6,2026,144,28,10,18,4,34,3,18,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-CHI-001,Chichén Itzá,7,2026,144,12,11,1,15,5,5,1,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-CHI-001,Chichén Itzá,8,2026,144,8,3,5,1,19,1,6,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-CHI-001,Chichén Itzá,9,2026,144,2,0,2,0,4,0,1,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-CHI-001,Chichén Itzá,10,2026,144,4,4,0,6,0,7,0,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-CHI-001,Chichén Itzá,11,2026,144,3,2,1,0,4,0,1,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-CHI-001,Chichén Itzá,12,2026,144,3,1,2,0,3,0,5,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-CHI-001,Chichén Itzá,13,2026,144,4,0,4,0,6,0,3,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-CHI-001,Chichén Itzá,14,2026,144,2,0,2,0,0,0,0,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-CHI-001,Chichén Itzá,15,2026,144,0,0,0,0,0,0,0,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-CHI-001,Chichén Itzá,16,2026,144,3,2,1,9,4,4,2,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-CHI-001,Chichén Itzá,17,2026,144,6,2,4,0,4,0,3,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-CHI-001,Chichén Itzá,18,2026,144,4,1,3,4,15,2,4,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-CHI-001,Chichén Itzá,19,2026,144,5,3,2,8,2,2,2,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-CHI-001,Chichén Itzá,20,2026,144,3,1,2,3,3,1,2,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-CHI-001,Chichén Itzá,21,2026,144,3,1,2,2,3,1,2,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-CHI-001,Chichén Itzá,22,2026,144,2,1,1,2,0,2,0,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-CHI-001,Chichén Itzá,23,2026,144,3,1,2,0,7,0,2,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-CHI-001,Chichén Itzá,24,2026,144,0,0,0,0,0,0,0,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-CHI-001,Chichén Itzá,25,2026,144,6,3,3,6,6,3,5,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-CHI-001,Chichén Itzá,26,2026,144,6,2,4,5,7,4,3,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-CHI-001,Chichén Itzá,27,2026,144,8,4,4,10,9,3,3,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-CHI-001,Chichén Itzá,28,2026,144,6,4,2,6,5,6,7,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-CHI-001,Chichén Itzá,29,2026,144,6,3,3,0,4,0,1,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-CHI-001,Chichén Itzá,30,2026,144,2,0,2,0,5,0,2,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-CHI-001,Chichén Itzá,1,2026,144,10,2,8,6,20,5,16,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-CHI-001,Chichén Itzá,2,2026,144,12,3,9,8,10,3,4,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-CHI-001,Chichén Itzá,3,2026,144,17,3,14,2,19,1,10,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-CHI-001,Chichén Itzá,4,2026,144,10,5,5,15,8,6,5,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-CHI-001,Chichén Itzá,5,2026,144,10,3,7,3,19,2,7,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-CHI-001,Chichén Itzá,6,2026,144,8,2,6,6,10,1,7,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-CHI-001,Chichén Itzá,7,2026,144,9,5,4,19,2,6,1,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-CHI-001,Chichén Itzá,8,2026,144,10,5,5,16,16,6,8,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-CHI-001,Chichén Itzá,9,2026,144,10,2,8,0,17,0,7,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-CHI-001,Chichén Itzá,10,2026,144,37,31,6,68,10,59,4,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-CHI-001,Chichén Itzá,11,2026,144,36,33,3,13,14,7,3,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-CHI-001,Chichén Itzá,12,2026,144,11,5,6,14,13,4,10,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-CHI-001,Chichén Itzá,13,2026,144,8,2,6,2,7,2,4,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-CHI-001,Chichén Itzá,14,2026,144,9,5,4,31,7,7,2,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-CHI-001,Chichén Itzá,15,2026,144,8,5,3,5,10,2,5,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-CHI-001,Chichén Itzá,16,2026,144,9,4,5,13,13,6,8,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-CHI-001,Chichén Itzá,17,2026,144,11,4,7,9,8,4,8,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-CHI-001,Chichén Itzá,18,2026,144,18,4,14,6,31,2,23,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-CHI-001,Chichén Itzá,19,2026,144,7,0,7,0,2,0,1,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-CHI-001,Chichén Itzá,20,2026,144,9,0,9,0,17,0,6,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-CHI-001,Chichén Itzá,21,2026,144,12,2,10,11,16,3,13,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-CHI-001,Chichén Itzá,22,2026,144,12,3,9,9,13,3,8,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-CHI-001,Chichén Itzá,23,2026,144,11,4,7,12,7,5,4,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-CHI-001,Chichén Itzá,24,2026,144,20,7,13,16,35,10,18,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-CHI-001,Chichén Itzá,25,2026,144,17,6,11,10,9,5,3,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-CHI-001,Chichén Itzá,26,2026,144,44,39,5,77,11,45,6,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-CHI-001,Chichén Itzá,27,2026,144,17,11,6,3,12,3,6,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-CHI-001,Chichén Itzá,28,2026,144,8,4,4,9,10,4,3,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-CHI-001,Chichén Itzá,29,2026,144,11,6,5,15,11,5,6,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-CHI-001,Chichén Itzá,30,2026,144,27,17,10,47,36,30,16,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-CHI-001,Chichén Itzá,31,2026,144,65,55,10,94,7,43,3,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-CHI-001,Chichén Itzá,1,2026,144,9,5,4,9,9,5,6,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-CHI-001,Chichén Itzá,2,2026,144,15,4,11,4,40,2,12,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-CHI-001,Chichén Itzá,3,2026,144,14,3,11,12,28,3,10,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-CHI-001,Chichén Itzá,4,2026,144,11,2,9,5,19,3,7,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-CHI-001,Chichén Itzá,5,2026,144,13,5,8,12,17,4,9,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-CHI-001,Chichén Itzá,6,2026,144,9,2,7,5,14,3,6,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-CHI-001,Chichén Itzá,7,2026,144,9,4,5,12,9,7,4,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-CHI-001,Chichén Itzá,8,2026,144,13,8,5,20,17,9,6,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-CHI-001,Chichén Itzá,9,2026,144,21,6,15,10,49,6,18,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-CHI-001,Chichén Itzá,10,2026,144,14,8,6,11,7,6,2,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-CHI-001,Chichén Itzá,11,2026,144,8,4,4,7,14,4,3,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-CHI-001,Chichén Itzá,12,2026,144,12,8,4,11,11,9,6,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-CHI-001,Chichén Itzá,13,2026,144,13,6,7,12,19,4,6,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-CHI-001,Chichén Itzá,14,2026,144,12,4,8,9,21,4,10,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-CHI-001,Chichén Itzá,15,2026,144,14,5,9,10,23,3,12,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-CHI-001,Chichén Itzá,16,2026,144,11,6,5,17,6,7,2,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-CHI-001,Chichén Itzá,17,2026,144,7,3,4,6,4,3,2,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-CHI-001,Chichén Itzá,18,2026,144,5,2,3,2,6,2,3,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-CHI-001,Chichén Itzá,19,2026,144,16,8,8,22,22,7,12,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-CHI-001,Chichén Itzá,20,2026,144,17,5,12,17,23,8,9,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-CHI-001,Chichén Itzá,21,2026,144,17,7,10,12,22,7,10,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-CHI-001,Chichén Itzá,22,2026,144,19,12,7,41,18,14,6,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-CHI-001,Chichén Itzá,23,2026,144,16,11,5,25,10,11,6,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-CHI-001,Chichén Itzá,24,2026,144,10,7,3,5,5,2,4,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-CHI-001,Chichén Itzá,25,2026,144,5,3,2,9,0,4,0,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-CHI-001,Chichén Itzá,26,2026,144,7,4,3,8,5,4,2,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-CHI-001,Chichén Itzá,27,2026,144,4,2,2,5,13,2,3,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-CHI-001,Chichén Itzá,28,2026,144,7,5,2,13,4,7,1,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-CHI-001,Chichén Itzá,29,2026,144,17,12,5,25,14,12,9,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-CHI-001,Chichén Itzá,30,2026,144,12,6,6,6,8,3,6,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-CHI-001,Chichén Itzá,31,2026,144,5,2,3,9,0,2,0,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-CHI-001,Chichén Itzá,1,2026,144,11,6,5,15,10,17,7,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-CHI-001,Chichén Itzá,2,2026,144,8,6,2,2,0,1,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-CHI-001,Chichén Itzá,3,2026,144,7,6,1,6,0,3,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-CHI-001,Chichén Itzá,4,2026,144,3,3,0,4,0,3,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-CHI-001,Chichén Itzá,5,2026,144,9,4,5,7,10,2,17,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-CHI-001,Chichén Itzá,6,2026,144,10,6,4,12,4,8,3,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-CHI-001,Chichén Itzá,7,2026,144,7,3,4,4,2,14,4,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-CHI-001,Chichén Itzá,8,2026,144,10,4,6,3,5,2,3,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-CHI-001,Chichén Itzá,9,2026,144,11,6,5,8,5,3,3,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-CHI-001,Chichén Itzá,10,2026,144,10,5,5,15,9,6,1,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-CHI-001,Chichén Itzá,11,2026,144,18,7,11,15,19,6,15,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-CHI-001,Chichén Itzá,12,2026,144,13,8,5,14,2,5,1,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-CHI-001,Chichén Itzá,13,2026,144,8,5,3,9,2,5,2,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-CHI-001,Chichén Itzá,14,2026,144,8,5,3,6,7,4,3,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-CHI-001,Chichén Itzá,15,2026,144,4,3,1,2,0,2,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-CHI-001,Chichén Itzá,16,2026,144,10,5,5,7,10,6,5,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-CHI-001,Chichén Itzá,17,2026,144,6,4,2,0,6,0,2,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-CHI-001,Chichén Itzá,18,2026,144,10,7,3,17,6,10,4,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-CHI-001,Chichén Itzá,19,2026,144,18,11,7,16,14,10,10,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-CHI-001,Chichén Itzá,20,2026,144,12,7,5,12,1,4,4,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-CHI-001,Chichén Itzá,21,2026,144,9,3,6,6,8,5,7,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-CHI-001,Chichén Itzá,22,2026,144,7,3,4,5,2,3,1,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-CHI-001,Chichén Itzá,23,2026,144,8,2,6,0,10,0,6,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-CHI-001,Chichén Itzá,24,2026,144,7,4,3,11,4,9,3,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-CHI-001,Chichén Itzá,25,2026,144,9,6,3,12,4,6,2,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-CHI-001,Chichén Itzá,26,2026,144,27,12,15,18,26,10,16,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-CHI-001,Chichén Itzá,27,2026,144,4,2,2,0,1,0,1,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-CHI-001,Chichén Itzá,28,2026,144,9,5,4,7,10,6,5,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-CHI-001,Chichén Itzá,29,2026,144,7,2,5,2,8,1,8,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-CHI-001,Chichén Itzá,30,2026,144,15,2,13,3,19,1,11,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-NUX-002,Nuevo Uxmal,1,2026,144,7,5,2,19,6,5,5,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-NUX-002,Nuevo Uxmal,2,2026,144,6,5,1,18,0,7,0,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-NUX-002,Nuevo Uxmal,3,2026,144,8,3,5,4,8,2,5,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-NUX-002,Nuevo Uxmal,4,2026,144,5,1,4,0,7,0,2,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-NUX-002,Nuevo Uxmal,5,2026,144,5,2,3,4,8,3,4,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-NUX-002,Nuevo Uxmal,6,2026,144,3,2,1,2,0,1,0,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-NUX-002,Nuevo Uxmal,7,2026,144,3,1,2,4,5,2,2,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-NUX-002,Nuevo Uxmal,8,2026,144,1,1,0,0,0,0,0,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-NUX-002,Nuevo Uxmal,9,2026,144,5,3,2,8,5,3,2,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-NUX-002,Nuevo Uxmal,10,2026,144,2,2,0,8,0,2,0,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-NUX-002,Nuevo Uxmal,11,2026,144,6,4,2,7,5,6,3,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-NUX-002,Nuevo Uxmal,12,2026,144,5,4,1,6,0,2,0,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-NUX-002,Nuevo Uxmal,13,2026,144,2,2,0,6,0,3,0,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-NUX-002,Nuevo Uxmal,14,2026,144,2,2,0,2,0,1,0,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-NUX-002,Nuevo Uxmal,15,2026,144,3,1,2,2,4,2,3,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-NUX-002,Nuevo Uxmal,16,2026,144,3,2,1,2,0,1,0,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-NUX-002,Nuevo Uxmal,17,2026,144,4,1,3,2,6,1,4,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-NUX-002,Nuevo Uxmal,18,2026,144,1,0,1,0,0,0,0,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-NUX-002,Nuevo Uxmal,19,2026,144,0,0,0,0,0,0,0,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-NUX-002,Nuevo Uxmal,20,2026,144,1,0,1,0,3,0,2,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-NUX-002,Nuevo Uxmal,21,2026,144,3,2,1,4,0,2,0,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-NUX-002,Nuevo Uxmal,22,2026,144,0,0,0,0,0,0,0,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-NUX-002,Nuevo Uxmal,23,2026,144,5,3,2,6,4,3,3,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-NUX-002,Nuevo Uxmal,24,2026,144,4,2,2,3,2,3,1,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-NUX-002,Nuevo Uxmal,25,2026,144,3,2,1,3,2,1,1,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-NUX-002,Nuevo Uxmal,26,2026,144,4,0,4,0,8,0,7,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-NUX-002,Nuevo Uxmal,27,2026,144,4,0,4,0,2,0,1,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-NUX-002,Nuevo Uxmal,28,2026,144,2,0,2,0,4,0,2,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-NUX-002,Nuevo Uxmal,29,2026,144,1,1,0,4,0,1,0,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-NUX-002,Nuevo Uxmal,30,2026,144,3,0,3,0,7,0,4,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-NUX-002,Nuevo Uxmal,31,2026,144,2,0,2,0,2,0,1,1,gmm_2026_09.csv,2026-01,Enero
+Yucatán,MID-NUX-002,Nuevo Uxmal,1,2026,144,4,1,3,4,7,1,6,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-NUX-002,Nuevo Uxmal,2,2026,144,5,2,3,5,4,5,3,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-NUX-002,Nuevo Uxmal,3,2026,144,7,2,5,0,6,0,3,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-NUX-002,Nuevo Uxmal,4,2026,144,7,4,3,6,6,3,2,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-NUX-002,Nuevo Uxmal,5,2026,144,0,0,0,0,0,0,0,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-NUX-002,Nuevo Uxmal,6,2026,144,0,0,0,0,0,0,0,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-NUX-002,Nuevo Uxmal,7,2026,144,7,5,2,11,4,7,3,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-NUX-002,Nuevo Uxmal,8,2026,144,6,3,3,1,5,1,3,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-NUX-002,Nuevo Uxmal,9,2026,144,8,3,5,6,14,6,11,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-NUX-002,Nuevo Uxmal,10,2026,144,9,3,6,0,7,0,4,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-NUX-002,Nuevo Uxmal,11,2026,144,6,2,4,5,4,2,1,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-NUX-002,Nuevo Uxmal,12,2026,144,5,1,4,2,5,1,3,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-NUX-002,Nuevo Uxmal,13,2026,144,8,2,6,4,12,3,5,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-NUX-002,Nuevo Uxmal,14,2026,144,13,9,4,23,9,11,4,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-NUX-002,Nuevo Uxmal,15,2026,144,5,4,1,4,2,1,1,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-NUX-002,Nuevo Uxmal,16,2026,144,4,1,3,4,8,1,3,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-NUX-002,Nuevo Uxmal,17,2026,144,3,2,1,5,3,4,1,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-NUX-002,Nuevo Uxmal,18,2026,144,7,4,3,4,9,3,5,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-NUX-002,Nuevo Uxmal,19,2026,144,9,4,5,7,8,6,5,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-NUX-002,Nuevo Uxmal,20,2026,144,10,5,5,6,7,2,5,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-NUX-002,Nuevo Uxmal,21,2026,144,6,2,4,5,7,2,3,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-NUX-002,Nuevo Uxmal,22,2026,144,3,0,3,0,4,0,2,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-NUX-002,Nuevo Uxmal,23,2026,144,5,3,2,7,4,9,6,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-NUX-002,Nuevo Uxmal,24,2026,144,6,2,4,0,5,0,4,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-NUX-002,Nuevo Uxmal,25,2026,144,8,3,5,6,4,3,2,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-NUX-002,Nuevo Uxmal,26,2026,144,7,4,3,6,6,6,4,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-NUX-002,Nuevo Uxmal,27,2026,144,5,3,2,3,2,3,1,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-NUX-002,Nuevo Uxmal,28,2026,144,5,3,2,0,4,0,1,2,gmm_2026_09.csv,2026-02,Febrero
+Yucatán,MID-NUX-002,Nuevo Uxmal,1,2026,144,6,4,2,4,8,8,4,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-NUX-002,Nuevo Uxmal,2,2026,144,6,3,3,0,8,0,3,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-NUX-002,Nuevo Uxmal,3,2026,144,4,2,2,0,0,0,0,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-NUX-002,Nuevo Uxmal,4,2026,144,2,2,0,0,0,0,0,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-NUX-002,Nuevo Uxmal,5,2026,144,1,0,1,0,2,0,1,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-NUX-002,Nuevo Uxmal,6,2026,144,4,1,3,2,6,1,4,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-NUX-002,Nuevo Uxmal,7,2026,144,6,4,2,11,3,6,2,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-NUX-002,Nuevo Uxmal,8,2026,144,4,3,1,1,0,2,0,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-NUX-002,Nuevo Uxmal,9,2026,144,2,1,1,0,2,0,1,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-NUX-002,Nuevo Uxmal,10,2026,144,4,1,3,1,7,1,6,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-NUX-002,Nuevo Uxmal,11,2026,144,4,0,4,0,6,0,4,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-NUX-002,Nuevo Uxmal,12,2026,144,7,1,6,2,8,2,3,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-NUX-002,Nuevo Uxmal,13,2026,144,6,4,2,8,4,5,2,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-NUX-002,Nuevo Uxmal,14,2026,144,13,10,3,23,9,12,6,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-NUX-002,Nuevo Uxmal,15,2026,144,7,5,2,2,0,2,0,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-NUX-002,Nuevo Uxmal,16,2026,144,4,2,2,2,2,2,1,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-NUX-002,Nuevo Uxmal,17,2026,144,3,2,1,2,2,1,1,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-NUX-002,Nuevo Uxmal,18,2026,144,0,0,0,0,0,0,0,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-NUX-002,Nuevo Uxmal,19,2026,144,2,1,1,2,2,1,1,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-NUX-002,Nuevo Uxmal,20,2026,144,4,3,1,9,3,4,1,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-NUX-002,Nuevo Uxmal,21,2026,144,7,2,5,2,10,1,5,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-NUX-002,Nuevo Uxmal,22,2026,144,3,0,3,0,6,0,5,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-NUX-002,Nuevo Uxmal,23,2026,144,3,0,3,0,3,0,1,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-NUX-002,Nuevo Uxmal,24,2026,144,1,0,1,0,2,0,1,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-NUX-002,Nuevo Uxmal,25,2026,144,3,3,0,8,0,4,0,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-NUX-002,Nuevo Uxmal,26,2026,144,2,2,0,2,0,1,0,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-NUX-002,Nuevo Uxmal,27,2026,144,2,2,0,8,0,3,0,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-NUX-002,Nuevo Uxmal,28,2026,144,3,3,0,6,0,2,0,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-NUX-002,Nuevo Uxmal,29,2026,144,1,0,1,0,3,0,2,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-NUX-002,Nuevo Uxmal,30,2026,144,4,0,4,0,8,0,4,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-NUX-002,Nuevo Uxmal,31,2026,144,7,2,5,7,11,4,4,3,gmm_2026_09.csv,2026-03,Marzo
+Yucatán,MID-NUX-002,Nuevo Uxmal,1,2026,144,8,8,0,15,0,15,0,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-NUX-002,Nuevo Uxmal,2,2026,144,9,8,1,13,2,5,1,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-NUX-002,Nuevo Uxmal,3,2026,144,15,15,0,37,0,13,0,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-NUX-002,Nuevo Uxmal,4,2026,144,11,10,1,15,3,7,1,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-NUX-002,Nuevo Uxmal,5,2026,144,1,1,0,0,0,0,0,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-NUX-002,Nuevo Uxmal,6,2026,144,4,2,2,4,4,6,2,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-NUX-002,Nuevo Uxmal,7,2026,144,8,6,2,14,5,7,3,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-NUX-002,Nuevo Uxmal,8,2026,144,5,4,1,7,0,2,0,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-NUX-002,Nuevo Uxmal,9,2026,144,2,2,0,0,0,0,0,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-NUX-002,Nuevo Uxmal,10,2026,144,6,3,3,6,13,4,4,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-NUX-002,Nuevo Uxmal,11,2026,144,5,3,2,7,4,2,1,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-NUX-002,Nuevo Uxmal,12,2026,144,4,3,1,8,2,3,2,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-NUX-002,Nuevo Uxmal,13,2026,144,2,1,1,0,0,0,0,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-NUX-002,Nuevo Uxmal,14,2026,144,2,0,2,0,4,0,4,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-NUX-002,Nuevo Uxmal,15,2026,144,2,0,2,0,2,0,1,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-NUX-002,Nuevo Uxmal,16,2026,144,1,0,1,0,0,0,0,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-NUX-002,Nuevo Uxmal,17,2026,144,4,3,1,6,2,8,1,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-NUX-002,Nuevo Uxmal,18,2026,144,4,4,0,3,0,4,0,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-NUX-002,Nuevo Uxmal,19,2026,144,6,4,2,1,6,2,2,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-NUX-002,Nuevo Uxmal,20,2026,144,6,4,2,4,5,2,2,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-NUX-002,Nuevo Uxmal,21,2026,144,3,2,1,2,4,1,2,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-NUX-002,Nuevo Uxmal,22,2026,144,3,2,1,5,0,3,0,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-NUX-002,Nuevo Uxmal,23,2026,144,1,1,0,0,0,0,0,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-NUX-002,Nuevo Uxmal,24,2026,144,6,5,1,12,4,10,2,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-NUX-002,Nuevo Uxmal,25,2026,144,5,3,2,0,4,0,1,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-NUX-002,Nuevo Uxmal,26,2026,144,1,1,0,0,0,0,0,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-NUX-002,Nuevo Uxmal,27,2026,144,2,2,0,2,0,1,0,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-NUX-002,Nuevo Uxmal,28,2026,144,1,0,1,0,1,0,1,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-NUX-002,Nuevo Uxmal,29,2026,144,1,0,1,0,1,0,1,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-NUX-002,Nuevo Uxmal,30,2026,144,3,2,1,5,1,3,1,4,gmm_2026_09.csv,2026-04,Abril
+Yucatán,MID-NUX-002,Nuevo Uxmal,1,2026,144,12,10,2,22,6,18,3,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-NUX-002,Nuevo Uxmal,2,2026,144,16,14,2,18,3,8,1,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-NUX-002,Nuevo Uxmal,3,2026,144,10,7,3,11,6,4,3,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-NUX-002,Nuevo Uxmal,4,2026,144,0,0,0,0,0,0,0,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-NUX-002,Nuevo Uxmal,5,2026,144,0,0,0,0,0,0,0,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-NUX-002,Nuevo Uxmal,6,2026,144,0,0,0,0,0,0,0,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-NUX-002,Nuevo Uxmal,7,2026,144,0,0,0,0,0,0,0,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-NUX-002,Nuevo Uxmal,8,2026,144,3,3,0,9,0,6,0,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-NUX-002,Nuevo Uxmal,9,2026,144,4,4,0,4,0,2,0,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-NUX-002,Nuevo Uxmal,10,2026,144,3,3,0,13,0,4,0,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-NUX-002,Nuevo Uxmal,11,2026,144,1,1,0,0,0,0,0,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-NUX-002,Nuevo Uxmal,12,2026,144,1,1,0,0,0,0,0,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-NUX-002,Nuevo Uxmal,13,2026,144,2,2,0,5,0,8,0,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-NUX-002,Nuevo Uxmal,14,2026,144,5,4,1,7,2,4,1,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-NUX-002,Nuevo Uxmal,15,2026,144,6,6,0,8,0,5,0,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-NUX-002,Nuevo Uxmal,16,2026,144,7,6,1,3,2,1,1,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-NUX-002,Nuevo Uxmal,17,2026,144,3,2,1,5,2,2,1,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-NUX-002,Nuevo Uxmal,18,2026,144,1,0,1,0,2,0,1,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-NUX-002,Nuevo Uxmal,19,2026,144,2,0,2,0,7,0,2,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-NUX-002,Nuevo Uxmal,20,2026,144,4,2,2,5,6,3,3,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-NUX-002,Nuevo Uxmal,21,2026,144,3,1,2,0,1,0,1,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-NUX-002,Nuevo Uxmal,22,2026,144,5,2,3,8,5,3,4,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-NUX-002,Nuevo Uxmal,23,2026,144,15,10,5,26,12,10,6,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-NUX-002,Nuevo Uxmal,24,2026,144,5,2,3,2,2,2,1,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-NUX-002,Nuevo Uxmal,25,2026,144,3,2,1,4,4,1,1,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-NUX-002,Nuevo Uxmal,26,2026,144,1,1,0,2,0,1,0,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-NUX-002,Nuevo Uxmal,27,2026,144,7,5,2,7,9,13,3,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-NUX-002,Nuevo Uxmal,28,2026,144,10,9,1,14,0,19,0,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-NUX-002,Nuevo Uxmal,29,2026,144,7,7,0,2,0,2,0,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-NUX-002,Nuevo Uxmal,30,2026,144,7,5,2,2,5,2,3,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-NUX-002,Nuevo Uxmal,31,2026,144,7,5,2,3,1,2,1,5,gmm_2026_09.csv,2026-05,Mayo
+Yucatán,MID-NUX-002,Nuevo Uxmal,1,2026,144,4,4,0,0,0,0,0,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-NUX-002,Nuevo Uxmal,2,2026,144,3,3,0,0,0,0,0,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-NUX-002,Nuevo Uxmal,3,2026,144,0,0,0,0,0,0,0,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-NUX-002,Nuevo Uxmal,4,2026,144,1,1,0,3,0,2,0,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-NUX-002,Nuevo Uxmal,5,2026,144,4,4,0,40,0,5,0,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-NUX-002,Nuevo Uxmal,6,2026,144,2,2,0,0,0,0,0,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-NUX-002,Nuevo Uxmal,7,2026,144,2,1,1,2,2,1,1,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-NUX-002,Nuevo Uxmal,8,2026,144,0,0,0,0,0,0,0,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-NUX-002,Nuevo Uxmal,9,2026,144,2,1,1,3,2,1,2,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-NUX-002,Nuevo Uxmal,10,2026,144,1,0,1,0,0,0,0,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-NUX-002,Nuevo Uxmal,11,2026,144,2,2,0,6,0,3,0,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-NUX-002,Nuevo Uxmal,12,2026,144,5,5,0,8,0,8,0,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-NUX-002,Nuevo Uxmal,13,2026,144,5,5,0,3,0,2,0,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-NUX-002,Nuevo Uxmal,14,2026,144,3,2,1,10,2,1,1,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-NUX-002,Nuevo Uxmal,15,2026,144,1,1,0,2,0,1,0,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-NUX-002,Nuevo Uxmal,16,2026,144,1,1,0,2,0,1,0,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-NUX-002,Nuevo Uxmal,17,2026,144,1,1,0,6,0,1,0,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-NUX-002,Nuevo Uxmal,18,2026,144,2,1,1,4,2,2,1,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-NUX-002,Nuevo Uxmal,19,2026,144,4,4,0,7,0,4,0,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-NUX-002,Nuevo Uxmal,20,2026,144,4,4,0,6,0,8,0,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-NUX-002,Nuevo Uxmal,21,2026,144,3,3,0,3,0,1,0,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-NUX-002,Nuevo Uxmal,22,2026,144,2,2,0,0,0,0,0,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-NUX-002,Nuevo Uxmal,23,2026,144,1,1,0,0,0,0,0,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-NUX-002,Nuevo Uxmal,24,2026,144,0,0,0,0,0,0,0,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-NUX-002,Nuevo Uxmal,25,2026,144,0,0,0,0,0,0,0,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-NUX-002,Nuevo Uxmal,26,2026,144,1,1,0,5,0,2,0,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-NUX-002,Nuevo Uxmal,27,2026,144,1,1,0,0,0,0,0,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-NUX-002,Nuevo Uxmal,28,2026,144,1,1,0,9,0,1,0,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-NUX-002,Nuevo Uxmal,29,2026,144,1,1,0,2,0,2,0,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-NUX-002,Nuevo Uxmal,30,2026,144,3,2,1,2,3,2,2,6,gmm_2026_09.csv,2026-06,Junio
+Yucatán,MID-NUX-002,Nuevo Uxmal,1,2026,144,3,2,1,2,0,2,0,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-NUX-002,Nuevo Uxmal,2,2026,144,1,1,0,0,0,0,0,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-NUX-002,Nuevo Uxmal,3,2026,144,2,2,0,8,0,3,0,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-NUX-002,Nuevo Uxmal,4,2026,144,4,4,0,9,0,5,0,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-NUX-002,Nuevo Uxmal,5,2026,144,4,3,1,2,3,4,2,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-NUX-002,Nuevo Uxmal,6,2026,144,3,1,2,0,4,0,1,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-NUX-002,Nuevo Uxmal,7,2026,144,3,2,1,2,3,2,3,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-NUX-002,Nuevo Uxmal,8,2026,144,5,3,2,2,2,1,1,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-NUX-002,Nuevo Uxmal,9,2026,144,3,1,2,1,2,2,4,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-NUX-002,Nuevo Uxmal,10,2026,144,8,2,6,3,12,2,10,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-NUX-002,Nuevo Uxmal,11,2026,144,6,1,5,0,4,0,3,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-NUX-002,Nuevo Uxmal,12,2026,144,4,0,4,0,2,0,2,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-NUX-002,Nuevo Uxmal,13,2026,144,5,3,2,12,0,4,0,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-NUX-002,Nuevo Uxmal,14,2026,144,5,2,3,2,6,1,5,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-NUX-002,Nuevo Uxmal,15,2026,144,5,1,4,6,12,1,3,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-NUX-002,Nuevo Uxmal,16,2026,144,3,0,3,0,6,0,1,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-NUX-002,Nuevo Uxmal,17,2026,144,5,4,1,8,2,11,1,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-NUX-002,Nuevo Uxmal,18,2026,144,7,6,1,4,4,4,1,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-NUX-002,Nuevo Uxmal,19,2026,144,8,8,0,6,0,5,0,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-NUX-002,Nuevo Uxmal,20,2026,144,4,3,1,12,2,3,1,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-NUX-002,Nuevo Uxmal,21,2026,144,4,4,0,4,0,3,0,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-NUX-002,Nuevo Uxmal,22,2026,144,3,3,0,5,0,2,0,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-NUX-002,Nuevo Uxmal,23,2026,144,1,1,0,2,0,1,0,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-NUX-002,Nuevo Uxmal,24,2026,144,2,1,1,2,5,1,1,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-NUX-002,Nuevo Uxmal,25,2026,144,5,3,2,14,7,4,3,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-NUX-002,Nuevo Uxmal,26,2026,144,8,7,1,13,0,12,0,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-NUX-002,Nuevo Uxmal,27,2026,144,4,4,0,1,0,2,0,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-NUX-002,Nuevo Uxmal,28,2026,144,10,9,1,12,3,7,1,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-NUX-002,Nuevo Uxmal,29,2026,144,5,4,1,6,3,2,2,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-NUX-002,Nuevo Uxmal,30,2026,144,2,1,1,4,0,1,0,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-NUX-002,Nuevo Uxmal,31,2026,144,4,2,2,5,9,2,3,7,gmm_2026_09.csv,2026-07,Julio
+Yucatán,MID-NUX-002,Nuevo Uxmal,1,2026,144,6,2,4,8,9,5,4,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-NUX-002,Nuevo Uxmal,2,2026,144,5,2,3,4,6,1,2,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-NUX-002,Nuevo Uxmal,3,2026,144,3,2,1,2,4,3,2,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-NUX-002,Nuevo Uxmal,4,2026,144,6,2,4,0,7,0,5,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-NUX-002,Nuevo Uxmal,5,2026,144,3,1,2,0,0,0,0,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-NUX-002,Nuevo Uxmal,6,2026,144,1,0,1,0,4,0,1,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-NUX-002,Nuevo Uxmal,7,2026,144,1,1,0,44,0,3,0,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-NUX-002,Nuevo Uxmal,8,2026,144,6,3,3,6,8,3,5,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-NUX-002,Nuevo Uxmal,9,2026,144,4,2,2,0,0,0,0,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-NUX-002,Nuevo Uxmal,10,2026,144,1,0,1,0,4,0,1,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-NUX-002,Nuevo Uxmal,11,2026,144,1,1,0,4,0,2,0,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-NUX-002,Nuevo Uxmal,12,2026,144,5,4,1,12,4,4,1,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-NUX-002,Nuevo Uxmal,13,2026,144,4,4,0,7,0,4,0,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-NUX-002,Nuevo Uxmal,14,2026,144,6,5,1,10,2,5,1,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-NUX-002,Nuevo Uxmal,15,2026,144,12,9,3,27,6,10,3,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-NUX-002,Nuevo Uxmal,16,2026,144,6,5,1,10,5,3,1,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-NUX-002,Nuevo Uxmal,17,2026,144,7,4,3,13,12,4,4,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-NUX-002,Nuevo Uxmal,18,2026,144,5,3,2,14,4,4,2,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-NUX-002,Nuevo Uxmal,19,2026,144,6,5,1,11,0,5,0,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-NUX-002,Nuevo Uxmal,20,2026,144,3,2,1,3,2,3,1,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-NUX-002,Nuevo Uxmal,21,2026,144,7,4,3,8,12,3,5,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-NUX-002,Nuevo Uxmal,22,2026,144,16,14,2,33,3,18,1,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-NUX-002,Nuevo Uxmal,23,2026,144,10,9,1,16,0,8,0,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-NUX-002,Nuevo Uxmal,24,2026,144,6,5,1,5,6,3,1,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-NUX-002,Nuevo Uxmal,25,2026,144,5,3,2,2,4,1,2,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-NUX-002,Nuevo Uxmal,26,2026,144,2,1,1,1,2,2,1,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-NUX-002,Nuevo Uxmal,27,2026,144,3,2,1,3,2,1,1,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-NUX-002,Nuevo Uxmal,28,2026,144,1,0,1,0,2,0,3,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-NUX-002,Nuevo Uxmal,29,2026,144,12,10,2,25,3,11,1,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-NUX-002,Nuevo Uxmal,30,2026,144,2,1,1,0,0,0,0,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-NUX-002,Nuevo Uxmal,31,2026,144,3,1,2,2,4,2,2,8,gmm_2026_09.csv,2026-08,Agosto
+Yucatán,MID-NUX-002,Nuevo Uxmal,1,2026,144,7,6,1,9,2,6,1,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-NUX-002,Nuevo Uxmal,2,2026,144,5,4,1,9,2,3,1,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-NUX-002,Nuevo Uxmal,3,2026,144,1,0,1,0,2,0,3,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-NUX-002,Nuevo Uxmal,4,2026,144,5,4,1,10,0,7,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-NUX-002,Nuevo Uxmal,5,2026,144,9,6,3,11,4,9,3,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-NUX-002,Nuevo Uxmal,6,2026,144,8,5,3,3,7,2,2,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-NUX-002,Nuevo Uxmal,7,2026,144,1,1,0,0,0,0,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-NUX-002,Nuevo Uxmal,8,2026,144,2,1,1,0,3,0,2,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-NUX-002,Nuevo Uxmal,9,2026,144,4,2,2,2,1,1,2,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-NUX-002,Nuevo Uxmal,10,2026,144,7,2,5,6,6,2,4,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-NUX-002,Nuevo Uxmal,11,2026,144,4,1,3,3,6,1,4,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-NUX-002,Nuevo Uxmal,12,2026,144,7,4,3,10,5,4,4,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-NUX-002,Nuevo Uxmal,13,2026,144,4,3,1,7,0,9,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-NUX-002,Nuevo Uxmal,14,2026,144,3,2,1,2,0,4,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-NUX-002,Nuevo Uxmal,15,2026,144,12,12,0,31,0,12,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-NUX-002,Nuevo Uxmal,16,2026,144,6,5,1,5,2,2,2,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-NUX-002,Nuevo Uxmal,17,2026,144,5,4,1,2,0,1,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-NUX-002,Nuevo Uxmal,18,2026,144,8,3,5,7,10,2,10,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-NUX-002,Nuevo Uxmal,19,2026,144,16,9,7,22,3,10,2,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-NUX-002,Nuevo Uxmal,20,2026,144,3,3,0,3,0,1,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-NUX-002,Nuevo Uxmal,21,2026,144,1,1,0,2,0,1,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-NUX-002,Nuevo Uxmal,22,2026,144,1,1,0,4,0,1,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-NUX-002,Nuevo Uxmal,23,2026,144,0,0,0,0,0,0,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-NUX-002,Nuevo Uxmal,24,2026,144,4,3,1,7,2,4,1,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-NUX-002,Nuevo Uxmal,25,2026,144,2,1,1,0,2,0,1,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-NUX-002,Nuevo Uxmal,26,2026,144,6,4,2,13,5,6,2,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-NUX-002,Nuevo Uxmal,27,2026,144,4,4,0,4,0,4,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-NUX-002,Nuevo Uxmal,28,2026,144,2,1,1,0,2,0,1,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-NUX-002,Nuevo Uxmal,29,2026,144,2,1,1,0,1,0,2,9,gmm_2026_09.csv,2026-09,Septiembre
+Yucatán,MID-NUX-002,Nuevo Uxmal,30,2026,144,2,1,1,2,0,2,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,1,2026,130,8,6,2,10,4,6,3,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,2,2026,130,10,6,4,15,5,14,4,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,3,2026,130,10,3,7,5,18,2,6,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,4,2026,130,14,5,9,14,22,4,10,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,5,2026,130,8,4,4,7,7,4,6,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,6,2026,130,6,4,2,5,0,2,0,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,7,2026,130,14,12,2,26,2,14,3,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,8,2026,130,10,8,2,10,2,5,1,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,9,2026,130,6,2,4,0,8,0,4,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,10,2026,130,8,7,1,17,0,14,0,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,11,2026,130,7,5,2,11,3,3,2,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,12,2026,130,8,7,1,9,1,37,1,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,13,2026,130,8,7,1,8,2,5,1,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,14,2026,130,8,6,2,3,5,2,2,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,15,2026,130,9,6,3,6,5,3,3,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,16,2026,130,6,4,2,5,6,1,2,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,17,2026,130,9,9,0,13,0,7,0,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,18,2026,130,3,2,1,2,1,1,1,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,19,2026,130,3,2,1,6,3,1,1,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,20,2026,130,1,1,0,0,0,0,0,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,21,2026,130,1,1,0,0,0,0,0,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,22,2026,130,7,2,5,1,7,1,5,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,23,2026,130,3,1,2,0,3,0,2,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,24,2026,130,6,5,1,10,1,4,1,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,25,2026,130,5,3,2,6,3,2,2,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,26,2026,130,13,4,9,5,16,3,10,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,27,2026,130,8,5,3,6,4,5,2,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,28,2026,130,6,5,1,3,2,4,1,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,29,2026,130,4,2,2,0,3,0,2,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,30,2026,130,7,1,6,0,11,0,6,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,31,2026,130,4,4,0,6,0,3,0,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,1,2026,130,3,2,1,2,2,1,1,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,2,2026,130,6,4,2,8,3,4,2,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,3,2026,130,6,5,1,6,1,3,1,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,4,2026,130,5,2,3,1,6,1,3,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,5,2026,130,4,2,2,1,2,1,2,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,6,2026,130,7,2,5,3,10,1,5,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,7,2026,130,6,3,3,2,4,4,3,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,8,2026,130,3,2,1,0,2,0,1,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,9,2026,130,8,8,0,14,0,10,0,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,10,2026,130,3,2,1,1,1,1,2,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,11,2026,130,4,2,2,1,2,29,1,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,12,2026,130,7,3,4,2,6,1,4,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,13,2026,130,4,3,1,3,1,2,1,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,14,2026,130,1,1,0,0,0,0,0,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,15,2026,130,6,4,2,27,4,3,2,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,16,2026,130,6,4,2,14,4,4,3,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,17,2026,130,8,5,3,6,2,3,3,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,18,2026,130,7,2,5,3,8,1,4,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,19,2026,130,11,3,8,3,11,2,9,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,20,2026,130,7,1,6,0,143,0,5,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,21,2026,130,11,3,8,4,15,2,8,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,22,2026,130,14,8,6,14,10,9,6,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,23,2026,130,8,5,3,102,5,3,4,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,24,2026,130,7,4,3,3,5,4,3,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,25,2026,130,6,3,3,1,4,1,2,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,26,2026,130,6,5,1,5,2,6,1,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,27,2026,130,9,3,6,1,10,1,7,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,28,2026,130,15,4,11,5,14,2,13,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,1,2026,130,10,5,5,4,5,7,2,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,2,2026,130,7,7,0,5,0,8,0,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,3,2026,130,5,4,1,0,2,0,1,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,4,2026,130,7,7,0,9,0,6,0,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,5,2026,130,10,4,6,0,10,0,6,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,6,2026,130,4,2,2,1,2,4,2,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,7,2026,130,14,4,10,4,14,4,10,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,8,2026,130,5,4,1,2,1,1,1,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,9,2026,130,6,6,0,4,0,5,0,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,10,2026,130,11,7,4,5,4,7,19,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,11,2026,130,14,8,6,18,9,10,3,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,12,2026,130,14,8,6,4,6,3,3,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,13,2026,130,11,5,6,6,9,4,3,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,14,2026,130,12,0,12,0,14,0,9,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,15,2026,130,8,3,5,6,3,4,2,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,16,2026,130,5,2,3,2,4,1,6,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,17,2026,130,6,5,1,9,0,7,0,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,18,2026,130,14,4,10,4,15,3,10,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,19,2026,130,11,6,5,13,6,5,3,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,20,2026,130,14,12,2,33,2,12,6,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,21,2026,130,5,1,4,2,9,1,3,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,22,2026,130,4,3,1,7,0,3,0,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,23,2026,130,4,3,1,5,0,29,0,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,24,2026,130,8,6,2,5,3,3,1,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,25,2026,130,5,4,1,6,2,6,1,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,26,2026,130,8,6,2,5,2,3,2,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,27,2026,130,3,3,0,3,0,1,0,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,28,2026,130,1,1,0,0,0,0,0,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,29,2026,130,3,2,1,2,3,1,1,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,30,2026,130,1,1,0,0,0,0,0,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,31,2026,130,4,2,2,1,3,7,2,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,1,2026,130,5,4,1,3,2,2,1,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,2,2026,130,4,3,1,1,3,10,1,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,3,2026,130,6,4,2,2,9,1,5,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,4,2026,130,9,6,3,10,7,3,2,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,5,2026,130,7,6,1,6,0,3,0,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,6,2026,130,8,4,4,2,5,4,3,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,7,2026,130,10,7,3,4,7,28,4,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,8,2026,130,9,6,3,1,2,1,2,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,9,2026,130,5,4,1,0,3,0,1,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,10,2026,130,10,7,3,6,4,4,4,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,11,2026,130,12,7,5,11,10,4,4,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,12,2026,130,4,4,0,5,0,6,0,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,13,2026,130,4,4,0,0,0,0,0,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,14,2026,130,6,4,2,6,2,1,2,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,15,2026,130,7,4,3,1,4,1,3,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,16,2026,130,6,4,2,3,2,7,3,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,17,2026,130,4,2,2,0,2,0,1,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,18,2026,130,8,2,6,0,7,0,6,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,19,2026,130,4,3,1,3,2,1,1,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,20,2026,130,6,4,2,2,2,12,2,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,21,2026,130,11,10,1,20,1,33,6,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,22,2026,130,65,38,27,47,36,87,68,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,23,2026,130,81,38,43,17,43,15,55,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,24,2026,130,84,45,39,32,26,25,37,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,25,2026,130,85,41,44,40,22,21,16,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,26,2026,130,51,23,28,4,2,4,1,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,27,2026,130,14,9,5,6,6,4,4,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,28,2026,130,8,4,4,3,5,3,4,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,29,2026,130,7,4,3,2,6,1,3,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,30,2026,130,13,5,8,29,16,3,8,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,1,2026,130,2,2,0,2,0,4,0,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,2,2026,130,9,2,7,1,10,1,7,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,3,2026,130,2,2,0,2,0,1,0,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,4,2026,130,6,3,3,5,6,6,4,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,5,2026,130,7,6,1,11,0,5,0,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,6,2026,130,4,3,1,1,2,15,1,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,7,2026,130,3,3,0,4,0,2,0,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,8,2026,130,6,4,2,6,4,4,3,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,9,2026,130,10,3,7,1,9,1,6,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,10,2026,130,3,3,0,5,0,2,0,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,11,2026,130,1,1,0,0,0,0,0,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,12,2026,130,2,2,0,1,0,1,0,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,13,2026,130,1,1,0,0,0,0,0,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,14,2026,130,4,2,2,1,3,1,2,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,15,2026,130,3,1,2,0,2,0,4,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,16,2026,130,8,2,6,2,11,1,4,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,17,2026,130,1,1,0,0,0,0,0,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,18,2026,130,8,7,1,11,2,6,1,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,19,2026,130,5,5,0,6,0,4,0,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,20,2026,130,2,2,0,2,0,1,0,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,21,2026,130,8,6,2,20,2,9,2,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,22,2026,130,3,2,1,2,1,1,8,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,23,2026,130,6,1,5,0,6,0,4,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,24,2026,130,11,3,8,4,11,2,12,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,25,2026,130,9,6,3,13,1,24,4,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,26,2026,130,11,6,5,8,4,3,2,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,27,2026,130,8,3,5,1,4,4,2,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,28,2026,130,13,6,7,5,18,3,4,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,29,2026,130,9,4,5,12,3,2,3,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,30,2026,130,12,3,9,2,12,1,21,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,31,2026,130,5,1,4,0,4,0,2,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,1,2026,130,4,2,2,1,0,4,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,2,2026,130,4,2,2,0,0,0,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,3,2026,130,5,3,2,1,0,1,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,4,2026,130,5,2,3,0,1,0,1,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,5,2026,130,4,2,2,2,0,1,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,6,2026,130,5,4,1,10,1,3,1,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,7,2026,130,3,1,2,0,4,0,2,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,8,2026,130,4,3,1,3,2,2,1,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,9,2026,130,3,3,0,4,0,19,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,10,2026,130,2,2,0,0,0,0,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,11,2026,130,3,3,0,1,0,1,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,12,2026,130,2,2,0,0,0,0,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,13,2026,130,5,3,2,1,2,1,2,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,14,2026,130,4,3,1,2,1,3,2,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,15,2026,130,5,4,1,2,0,3,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,16,2026,130,2,2,0,0,0,0,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,17,2026,130,2,2,0,1,0,3,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,18,2026,130,2,2,0,0,0,0,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,19,2026,130,5,5,0,4,0,4,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,20,2026,130,3,3,0,4,0,1,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,21,2026,130,1,1,0,0,0,0,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,22,2026,130,2,1,1,1,1,18,1,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,23,2026,130,1,1,0,0,0,0,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,24,2026,130,2,1,1,0,2,0,1,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,25,2026,130,1,1,0,0,0,0,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,26,2026,130,1,1,0,0,0,0,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,27,2026,130,5,3,2,7,3,2,2,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,28,2026,130,3,1,2,0,3,0,2,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,29,2026,130,4,4,0,6,0,8,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,30,2026,130,7,6,1,3,1,3,6,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,1,2026,130,4,3,1,0,0,0,0,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,2,2026,130,3,2,1,0,0,0,0,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,3,2026,130,6,4,2,8,1,3,1,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,4,2026,130,3,1,2,0,2,0,1,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,5,2026,130,3,1,2,0,1,0,1,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,6,2026,130,6,3,3,4,4,4,13,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,7,2026,130,7,3,4,2,5,1,2,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,8,2026,130,9,6,3,17,3,5,1,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,9,2026,130,9,6,3,7,1,5,1,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,10,2026,130,7,2,5,1,4,21,6,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,11,2026,130,4,1,3,0,1,0,1,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,12,2026,130,3,1,2,0,0,0,0,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,13,2026,130,3,2,1,2,0,1,0,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,14,2026,130,7,4,3,14,4,8,3,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,15,2026,130,13,11,2,29,2,14,4,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,16,2026,130,33,27,6,61,5,18,4,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,17,2026,130,5,2,3,0,7,0,4,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,18,2026,130,5,2,3,2,4,1,2,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,19,2026,130,3,2,1,2,2,2,1,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,20,2026,130,3,3,0,1,0,1,0,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,21,2026,130,2,2,0,2,0,1,0,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,22,2026,130,2,2,0,1,0,2,0,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,23,2026,130,5,5,0,3,0,4,0,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,24,2026,130,5,2,3,0,6,0,3,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,25,2026,130,4,2,2,1,3,1,2,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,26,2026,130,4,3,1,12,1,2,1,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,27,2026,130,10,3,7,3,12,5,7,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,28,2026,130,8,5,3,7,3,4,3,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,29,2026,130,6,4,2,0,2,0,2,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,30,2026,130,4,2,2,1,2,1,3,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,31,2026,130,7,4,3,10,3,19,2,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,1,2026,130,2,1,1,0,3,0,1,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,2,2026,130,2,2,0,2,0,1,0,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,3,2026,130,6,3,3,4,3,5,5,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,4,2026,130,4,3,1,1,0,6,0,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,5,2026,130,4,3,1,0,0,0,0,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,6,2026,130,8,4,4,3,5,1,5,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,7,2026,130,4,2,2,0,104,0,1,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,8,2026,130,4,4,0,5,0,2,0,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,9,2026,130,2,2,0,0,0,0,0,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,10,2026,130,4,2,2,2,2,1,2,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,11,2026,130,3,3,0,2,0,2,0,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,12,2026,130,6,3,3,3,3,3,9,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,13,2026,130,3,2,1,0,0,0,0,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,14,2026,130,5,4,1,6,0,5,0,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,15,2026,130,12,9,3,18,3,7,2,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,16,2026,130,5,4,1,6,0,3,0,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,17,2026,130,3,0,3,0,5,0,2,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,18,2026,130,2,1,1,1,0,3,0,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,19,2026,130,8,7,1,15,4,6,1,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,20,2026,130,1,1,0,0,0,0,0,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,21,2026,130,3,1,2,1,3,1,2,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,22,2026,130,1,1,0,9,0,1,0,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,23,2026,130,1,1,0,2,0,1,0,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,24,2026,130,1,1,0,2,0,1,0,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,25,2026,130,4,2,2,3,2,4,18,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,26,2026,130,5,2,3,1,2,1,1,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,27,2026,130,4,2,2,2,0,1,0,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,28,2026,130,3,1,2,1,1,1,1,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,29,2026,130,3,1,2,3,2,1,2,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,30,2026,130,4,1,3,2,2,1,1,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,31,2026,130,5,2,3,3,2,2,19,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,1,2026,130,3,0,3,0,0,0,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,2,2026,130,7,3,4,5,1,5,1,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,3,2026,130,4,1,3,0,0,0,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,4,2026,130,8,3,5,3,7,2,3,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,5,2026,130,4,1,3,2,1,1,1,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,6,2026,130,3,0,3,0,2,0,1,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,7,2026,130,4,1,3,2,2,2,1,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,8,2026,130,6,3,3,3,1,2,2,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,9,2026,130,3,1,2,2,0,2,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,10,2026,130,4,2,2,1,1,1,1,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,11,2026,130,6,4,2,9,2,6,1,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,12,2026,130,5,4,1,5,0,3,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,13,2026,130,7,5,2,11,2,4,2,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,14,2026,130,5,3,2,6,0,3,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,15,2026,130,1,1,0,2,0,1,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,16,2026,130,2,2,0,6,0,2,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,17,2026,130,8,7,1,11,2,7,1,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,18,2026,130,4,3,1,7,2,5,1,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,19,2026,130,3,3,0,4,0,2,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,20,2026,130,4,4,0,5,0,4,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,21,2026,130,4,4,0,6,0,3,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,22,2026,130,0,0,0,0,0,0,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,23,2026,130,3,3,0,6,0,3,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,24,2026,130,2,2,0,4,0,2,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,25,2026,130,2,1,1,4,1,1,1,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,26,2026,130,1,0,1,0,1,0,1,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,27,2026,130,2,2,0,6,0,2,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,28,2026,130,3,3,0,4,0,5,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,29,2026,130,4,4,0,10,0,8,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUA-002,Tulum Aeropuerto,30,2026,130,6,6,0,2,0,4,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUL-001,Tulum,1,2026,336,19,4,15,13,42,6,37,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUL-001,Tulum,2,2026,336,31,9,22,13,29,18,21,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUL-001,Tulum,3,2026,336,31,10,21,10,20,8,26,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUL-001,Tulum,4,2026,336,48,26,22,54,27,32,21,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUL-001,Tulum,5,2026,336,32,13,19,12,20,7,40,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUL-001,Tulum,6,2026,336,32,11,21,14,21,13,14,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUL-001,Tulum,7,2026,336,27,12,15,21,4,15,6,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUL-001,Tulum,8,2026,336,22,10,12,5,4,4,8,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUL-001,Tulum,9,2026,336,21,11,10,20,4,11,3,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUL-001,Tulum,10,2026,336,37,25,12,48,11,21,8,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUL-001,Tulum,11,2026,336,17,7,10,5,4,5,2,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUL-001,Tulum,12,2026,336,28,24,4,56,0,26,0,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUL-001,Tulum,13,2026,336,25,23,2,37,0,20,0,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUL-001,Tulum,14,2026,336,4,2,2,2,2,4,2,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUL-001,Tulum,15,2026,336,15,13,2,24,2,12,2,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUL-001,Tulum,16,2026,336,6,5,1,20,0,12,0,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUL-001,Tulum,17,2026,336,12,12,0,15,0,13,0,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUL-001,Tulum,18,2026,336,9,9,0,2,0,2,0,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUL-001,Tulum,19,2026,336,3,3,0,3,0,2,0,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUL-001,Tulum,20,2026,336,2,2,0,0,0,0,0,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUL-001,Tulum,21,2026,336,2,1,1,2,3,2,5,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUL-001,Tulum,22,2026,336,6,4,2,8,2,4,3,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUL-001,Tulum,23,2026,336,3,1,2,0,0,0,0,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUL-001,Tulum,24,2026,336,5,3,2,9,0,4,0,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUL-001,Tulum,25,2026,336,3,2,1,2,0,2,0,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUL-001,Tulum,26,2026,336,3,2,1,2,4,3,2,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUL-001,Tulum,27,2026,336,3,2,1,2,0,2,0,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUL-001,Tulum,28,2026,336,4,4,0,11,0,3,0,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUL-001,Tulum,29,2026,336,2,2,0,3,0,3,0,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUL-001,Tulum,30,2026,336,3,3,0,7,0,3,0,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUL-001,Tulum,31,2026,336,5,5,0,11,0,6,0,1,gmm_2026_09.csv,2026-01,Enero
+Quintana Roo,QR-TUL-001,Tulum,1,2026,336,3,2,1,2,3,3,1,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUL-001,Tulum,2,2026,336,7,7,0,18,0,8,0,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUL-001,Tulum,3,2026,336,8,8,0,10,0,7,0,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUL-001,Tulum,4,2026,336,2,2,0,0,0,0,0,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUL-001,Tulum,5,2026,336,9,3,6,3,8,3,8,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUL-001,Tulum,6,2026,336,5,2,3,2,7,4,2,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUL-001,Tulum,7,2026,336,3,2,1,0,0,0,0,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUL-001,Tulum,8,2026,336,4,2,2,2,4,1,3,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUL-001,Tulum,9,2026,336,3,2,1,2,0,1,0,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUL-001,Tulum,10,2026,336,2,1,1,2,2,2,1,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUL-001,Tulum,11,2026,336,5,3,2,7,2,3,4,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUL-001,Tulum,12,2026,336,8,6,2,10,0,9,0,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUL-001,Tulum,13,2026,336,11,8,3,15,6,12,4,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUL-001,Tulum,14,2026,336,14,12,2,16,2,14,3,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUL-001,Tulum,15,2026,336,10,8,2,2,5,2,4,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUL-001,Tulum,16,2026,336,8,4,4,0,8,0,8,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUL-001,Tulum,17,2026,336,9,2,7,4,13,4,15,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUL-001,Tulum,18,2026,336,9,3,6,6,0,4,0,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUL-001,Tulum,19,2026,336,11,4,7,2,4,4,4,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUL-001,Tulum,20,2026,336,12,3,9,4,15,5,6,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUL-001,Tulum,21,2026,336,8,4,4,2,2,2,2,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUL-001,Tulum,22,2026,336,10,4,6,2,13,1,13,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUL-001,Tulum,23,2026,336,6,1,5,2,5,2,5,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUL-001,Tulum,24,2026,336,7,1,6,0,6,0,6,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUL-001,Tulum,25,2026,336,7,2,5,3,2,7,4,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUL-001,Tulum,26,2026,336,5,2,3,0,0,0,0,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUL-001,Tulum,27,2026,336,17,12,5,28,6,19,9,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUL-001,Tulum,28,2026,336,13,7,6,2,7,1,10,2,gmm_2026_09.csv,2026-02,Febrero
+Quintana Roo,QR-TUL-001,Tulum,1,2026,336,8,4,4,0,0,4,2,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUL-001,Tulum,2,2026,336,8,5,3,0,0,2,0,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUL-001,Tulum,3,2026,336,4,2,2,0,0,3,0,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUL-001,Tulum,4,2026,336,6,4,2,0,0,8,0,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUL-001,Tulum,5,2026,336,15,12,3,0,0,8,2,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUL-001,Tulum,6,2026,336,7,5,2,0,0,5,0,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUL-001,Tulum,7,2026,336,5,3,2,0,0,1,2,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUL-001,Tulum,8,2026,336,3,2,1,0,0,2,0,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUL-001,Tulum,9,2026,336,2,2,0,0,0,7,0,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUL-001,Tulum,10,2026,336,3,3,0,0,0,4,0,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUL-001,Tulum,11,2026,336,4,3,1,0,0,0,9,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUL-001,Tulum,12,2026,336,4,2,2,0,0,0,2,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUL-001,Tulum,13,2026,336,8,3,5,0,0,4,3,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUL-001,Tulum,14,2026,336,5,3,2,0,0,3,5,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUL-001,Tulum,15,2026,336,14,11,3,0,0,10,4,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUL-001,Tulum,16,2026,336,6,3,3,0,0,3,0,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUL-001,Tulum,17,2026,336,8,5,3,0,0,9,0,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUL-001,Tulum,18,2026,336,9,6,3,0,0,8,0,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUL-001,Tulum,19,2026,336,9,7,2,0,0,11,3,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUL-001,Tulum,20,2026,336,10,8,2,0,0,7,3,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUL-001,Tulum,21,2026,336,6,4,2,0,0,2,0,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUL-001,Tulum,22,2026,336,6,4,2,0,0,3,1,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUL-001,Tulum,23,2026,336,20,19,1,0,0,35,4,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUL-001,Tulum,24,2026,336,24,20,4,0,0,4,8,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUL-001,Tulum,25,2026,336,9,5,4,0,0,4,0,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUL-001,Tulum,26,2026,336,9,5,4,0,0,4,3,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUL-001,Tulum,27,2026,336,11,8,3,0,0,9,10,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUL-001,Tulum,28,2026,336,8,7,1,0,0,14,0,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUL-001,Tulum,29,2026,336,9,8,1,0,0,10,0,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUL-001,Tulum,30,2026,336,10,9,1,0,0,13,0,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUL-001,Tulum,31,2026,336,15,10,5,0,0,6,11,3,gmm_2026_09.csv,2026-03,Marzo
+Quintana Roo,QR-TUL-001,Tulum,1,2026,336,11,7,4,3,2,6,1,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUL-001,Tulum,2,2026,336,17,11,6,15,6,13,8,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUL-001,Tulum,3,2026,336,16,10,6,5,0,7,0,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUL-001,Tulum,4,2026,336,12,9,3,8,4,1,1,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUL-001,Tulum,5,2026,336,27,24,3,55,2,29,4,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUL-001,Tulum,6,2026,336,6,4,2,4,0,1,0,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUL-001,Tulum,7,2026,336,4,3,1,0,0,0,0,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUL-001,Tulum,8,2026,336,7,4,3,3,8,2,5,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUL-001,Tulum,9,2026,336,4,2,2,3,0,3,0,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUL-001,Tulum,10,2026,336,5,4,1,4,0,6,0,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUL-001,Tulum,11,2026,336,9,8,1,13,3,7,2,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUL-001,Tulum,12,2026,336,4,3,1,2,0,4,0,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUL-001,Tulum,13,2026,336,14,7,7,10,8,12,29,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUL-001,Tulum,14,2026,336,22,8,14,3,8,9,22,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUL-001,Tulum,15,2026,336,47,19,28,15,16,27,32,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUL-001,Tulum,16,2026,336,46,18,28,0,0,0,0,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUL-001,Tulum,17,2026,336,9,1,8,0,3,0,2,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUL-001,Tulum,18,2026,336,0,0,0,0,0,0,0,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUL-001,Tulum,19,2026,336,19,18,1,35,4,23,3,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUL-001,Tulum,20,2026,336,8,7,1,6,0,3,0,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUL-001,Tulum,21,2026,336,3,1,2,0,1,0,3,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUL-001,Tulum,22,2026,336,64,60,4,102,5,219,9,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUL-001,Tulum,23,2026,336,79,74,5,27,4,34,1,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUL-001,Tulum,24,2026,336,83,77,6,20,7,22,9,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUL-001,Tulum,25,2026,336,70,66,4,63,2,35,1,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUL-001,Tulum,26,2026,336,35,33,2,9,0,6,0,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUL-001,Tulum,27,2026,336,17,6,11,2,21,1,47,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUL-001,Tulum,28,2026,336,14,3,11,4,4,8,2,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUL-001,Tulum,29,2026,336,13,2,11,0,0,0,0,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUL-001,Tulum,30,2026,336,10,2,8,0,0,0,0,4,gmm_2026_09.csv,2026-04,Abril
+Quintana Roo,QR-TUL-001,Tulum,1,2026,336,12,4,8,8,0,6,0,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUL-001,Tulum,2,2026,336,4,3,1,2,0,2,0,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUL-001,Tulum,3,2026,336,3,3,0,0,0,0,0,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUL-001,Tulum,4,2026,336,0,0,0,0,0,0,0,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUL-001,Tulum,5,2026,336,1,1,0,2,0,1,0,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUL-001,Tulum,6,2026,336,7,5,2,11,7,8,2,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUL-001,Tulum,7,2026,336,3,3,0,0,0,0,0,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUL-001,Tulum,8,2026,336,0,0,0,0,0,0,0,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUL-001,Tulum,9,2026,336,1,1,0,3,0,2,0,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUL-001,Tulum,10,2026,336,2,2,0,3,0,2,0,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUL-001,Tulum,11,2026,336,3,3,0,4,0,3,0,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUL-001,Tulum,12,2026,336,6,5,1,12,2,11,2,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUL-001,Tulum,13,2026,336,7,5,2,2,1,2,2,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUL-001,Tulum,14,2026,336,5,4,1,3,0,1,0,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUL-001,Tulum,15,2026,336,6,4,2,6,5,5,2,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUL-001,Tulum,16,2026,336,6,6,0,8,0,8,0,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUL-001,Tulum,17,2026,336,4,4,0,3,0,3,0,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUL-001,Tulum,18,2026,336,5,5,0,4,0,4,0,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUL-001,Tulum,19,2026,336,5,4,1,4,1,11,1,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUL-001,Tulum,20,2026,336,8,8,0,17,0,11,0,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUL-001,Tulum,21,2026,336,7,7,0,8,0,3,0,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUL-001,Tulum,22,2026,336,7,7,0,16,0,10,0,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUL-001,Tulum,23,2026,336,9,8,1,11,4,7,2,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUL-001,Tulum,24,2026,336,8,7,1,2,0,3,0,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUL-001,Tulum,25,2026,336,5,5,0,2,0,2,0,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUL-001,Tulum,26,2026,336,4,4,0,3,0,2,0,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUL-001,Tulum,27,2026,336,1,1,0,0,0,0,0,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUL-001,Tulum,28,2026,336,2,1,1,2,2,3,1,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUL-001,Tulum,29,2026,336,1,1,0,0,0,0,0,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUL-001,Tulum,30,2026,336,2,2,0,3,0,2,0,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUL-001,Tulum,31,2026,336,2,2,0,5,0,1,0,5,gmm_2026_09.csv,2026-05,Mayo
+Quintana Roo,QR-TUL-001,Tulum,1,2026,336,2,1,1,5,2,1,2,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUL-001,Tulum,2,2026,336,4,2,2,8,2,5,1,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUL-001,Tulum,3,2026,336,4,3,1,4,2,6,1,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUL-001,Tulum,4,2026,336,7,7,0,9,0,7,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUL-001,Tulum,5,2026,336,8,8,0,8,0,9,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUL-001,Tulum,6,2026,336,6,6,0,5,0,3,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUL-001,Tulum,7,2026,336,4,4,0,2,0,1,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUL-001,Tulum,8,2026,336,4,4,0,5,0,11,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUL-001,Tulum,9,2026,336,6,6,0,4,0,3,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUL-001,Tulum,10,2026,336,4,4,0,5,0,7,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUL-001,Tulum,11,2026,336,3,3,0,0,0,0,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUL-001,Tulum,12,2026,336,1,1,0,0,0,0,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUL-001,Tulum,13,2026,336,1,1,0,0,0,0,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUL-001,Tulum,14,2026,336,2,1,1,0,3,0,4,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUL-001,Tulum,15,2026,336,3,2,1,4,0,2,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUL-001,Tulum,16,2026,336,3,2,1,0,0,0,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUL-001,Tulum,17,2026,336,2,0,2,0,2,0,1,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUL-001,Tulum,18,2026,336,0,0,0,0,0,0,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUL-001,Tulum,19,2026,336,1,1,0,4,0,2,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUL-001,Tulum,20,2026,336,13,13,0,26,0,24,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUL-001,Tulum,21,2026,336,13,13,0,2,0,1,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUL-001,Tulum,22,2026,336,0,0,0,0,0,0,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUL-001,Tulum,23,2026,336,0,0,0,0,0,0,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUL-001,Tulum,24,2026,336,0,0,0,0,0,0,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUL-001,Tulum,25,2026,336,1,1,0,4,0,1,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUL-001,Tulum,26,2026,336,0,0,0,0,0,0,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUL-001,Tulum,27,2026,336,1,1,0,2,0,1,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUL-001,Tulum,28,2026,336,1,1,0,3,0,3,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUL-001,Tulum,29,2026,336,1,1,0,0,0,0,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUL-001,Tulum,30,2026,336,2,2,0,2,0,1,0,6,gmm_2026_09.csv,2026-06,Junio
+Quintana Roo,QR-TUL-001,Tulum,1,2026,336,1,0,1,0,5,0,2,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUL-001,Tulum,2,2026,336,2,1,1,3,0,3,0,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUL-001,Tulum,3,2026,336,3,2,1,5,4,1,1,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUL-001,Tulum,4,2026,336,23,21,2,40,8,40,4,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUL-001,Tulum,5,2026,336,22,20,2,0,0,0,0,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUL-001,Tulum,6,2026,336,4,3,1,9,2,3,2,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUL-001,Tulum,7,2026,336,1,0,1,0,0,0,0,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUL-001,Tulum,8,2026,336,4,3,1,13,5,6,3,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUL-001,Tulum,9,2026,336,5,4,1,6,0,5,0,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUL-001,Tulum,10,2026,336,5,4,1,3,0,5,0,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUL-001,Tulum,11,2026,336,5,4,1,9,4,11,2,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUL-001,Tulum,12,2026,336,4,3,1,0,0,0,0,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUL-001,Tulum,13,2026,336,4,4,0,4,0,5,0,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUL-001,Tulum,14,2026,336,5,4,1,1,2,1,2,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUL-001,Tulum,15,2026,336,4,3,1,2,0,1,0,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUL-001,Tulum,16,2026,336,7,7,0,10,0,7,0,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUL-001,Tulum,17,2026,336,3,3,0,0,0,0,0,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUL-001,Tulum,18,2026,336,4,4,0,7,0,5,0,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUL-001,Tulum,19,2026,336,4,4,0,2,0,3,0,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUL-001,Tulum,20,2026,336,2,2,0,2,0,4,0,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUL-001,Tulum,21,2026,336,4,4,0,5,0,3,0,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUL-001,Tulum,22,2026,336,6,6,0,14,0,11,0,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUL-001,Tulum,23,2026,336,6,6,0,8,0,3,0,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUL-001,Tulum,24,2026,336,5,5,0,7,0,4,0,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUL-001,Tulum,25,2026,336,7,6,1,14,2,8,7,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUL-001,Tulum,26,2026,336,9,8,1,10,0,9,0,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUL-001,Tulum,27,2026,336,8,7,1,5,0,4,0,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUL-001,Tulum,28,2026,336,29,28,1,63,0,45,0,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUL-001,Tulum,29,2026,336,27,25,2,21,3,6,2,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUL-001,Tulum,30,2026,336,6,2,4,4,10,2,5,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUL-001,Tulum,31,2026,336,5,2,3,0,0,0,0,7,gmm_2026_09.csv,2026-07,Julio
+Quintana Roo,QR-TUL-001,Tulum,1,2026,336,4,3,1,6,0,8,0,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUL-001,Tulum,2,2026,336,4,4,0,2,0,1,0,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUL-001,Tulum,3,2026,336,7,6,1,14,3,9,2,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUL-001,Tulum,4,2026,336,3,2,1,0,0,0,0,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUL-001,Tulum,5,2026,336,5,5,0,10,0,10,0,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUL-001,Tulum,6,2026,336,5,5,0,8,0,1,0,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUL-001,Tulum,7,2026,336,10,10,0,16,0,8,0,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUL-001,Tulum,8,2026,336,4,4,0,6,0,6,0,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUL-001,Tulum,9,2026,336,5,5,0,3,0,4,0,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUL-001,Tulum,10,2026,336,6,6,0,7,0,7,0,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUL-001,Tulum,11,2026,336,4,4,0,3,0,1,0,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUL-001,Tulum,12,2026,336,2,2,0,2,0,5,0,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUL-001,Tulum,13,2026,336,5,5,0,10,0,5,0,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUL-001,Tulum,14,2026,336,6,4,2,6,7,2,5,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUL-001,Tulum,15,2026,336,11,7,4,15,10,8,7,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUL-001,Tulum,16,2026,336,10,5,5,7,8,6,2,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUL-001,Tulum,17,2026,336,9,4,5,5,9,2,8,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUL-001,Tulum,18,2026,336,12,6,6,14,8,7,3,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUL-001,Tulum,19,2026,336,7,5,2,5,6,3,2,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUL-001,Tulum,20,2026,336,6,2,4,2,6,1,6,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUL-001,Tulum,21,2026,336,6,2,4,6,9,4,4,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUL-001,Tulum,22,2026,336,10,6,4,17,4,16,2,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUL-001,Tulum,23,2026,336,10,8,2,8,0,6,0,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUL-001,Tulum,24,2026,336,8,7,1,6,0,5,0,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUL-001,Tulum,25,2026,336,8,7,1,8,4,9,3,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUL-001,Tulum,26,2026,336,8,7,1,4,0,1,0,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUL-001,Tulum,27,2026,336,26,22,4,33,12,28,5,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUL-001,Tulum,28,2026,336,7,6,1,0,0,0,0,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUL-001,Tulum,29,2026,336,6,5,1,7,0,4,0,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUL-001,Tulum,30,2026,336,8,5,3,7,5,4,4,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUL-001,Tulum,31,2026,336,5,4,1,4,0,2,0,8,gmm_2026_09.csv,2026-08,Agosto
+Quintana Roo,QR-TUL-001,Tulum,1,2026,336,4,2,2,3,4,4,2,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUL-001,Tulum,2,2026,336,10,9,1,10,1,7,1,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUL-001,Tulum,3,2026,336,2,1,1,2,3,1,5,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUL-001,Tulum,4,2026,336,10,7,3,16,6,13,4,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUL-001,Tulum,5,2026,336,27,24,3,38,0,155,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUL-001,Tulum,6,2026,336,23,21,2,5,2,4,3,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUL-001,Tulum,7,2026,336,22,20,2,6,0,2,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUL-001,Tulum,8,2026,336,25,21,4,5,5,7,4,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUL-001,Tulum,9,2026,336,27,25,2,10,2,10,2,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUL-001,Tulum,10,2026,336,24,22,2,8,4,3,2,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUL-001,Tulum,11,2026,336,23,21,2,6,1,7,3,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUL-001,Tulum,12,2026,336,26,25,1,12,0,9,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUL-001,Tulum,13,2026,336,25,23,2,3,2,3,2,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUL-001,Tulum,14,2026,336,5,2,3,0,3,0,10,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUL-001,Tulum,15,2026,336,7,2,5,0,6,0,11,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUL-001,Tulum,16,2026,336,12,5,7,10,3,15,2,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUL-001,Tulum,17,2026,336,9,6,3,6,2,2,2,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUL-001,Tulum,18,2026,336,11,6,5,7,6,4,6,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUL-001,Tulum,19,2026,336,8,4,4,5,0,3,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUL-001,Tulum,20,2026,336,12,6,6,8,4,7,4,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUL-001,Tulum,21,2026,336,5,3,2,3,0,2,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUL-001,Tulum,22,2026,336,5,3,2,2,2,1,2,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUL-001,Tulum,23,2026,336,9,7,2,19,3,9,1,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUL-001,Tulum,24,2026,336,7,6,1,6,2,11,2,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUL-001,Tulum,25,2026,336,7,6,1,7,0,5,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUL-001,Tulum,26,2026,336,8,8,0,16,0,4,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUL-001,Tulum,27,2026,336,8,8,0,11,0,15,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUL-001,Tulum,28,2026,336,13,11,2,21,5,9,3,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUL-001,Tulum,29,2026,336,8,7,1,0,0,0,0,9,gmm_2026_09.csv,2026-09,Septiembre
+Quintana Roo,QR-TUL-001,Tulum,30,2026,336,3,3,0,3,0,3,0,9,gmm_2026_09.csv,2026-09,Septiembre

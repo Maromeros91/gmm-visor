@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visor de hoteles · Grupo Mundo Maya</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+<style>
+:root{
+  color-scheme: light;
+  --page:#f9f9f9; --surface:#ffffff; --ink:#191919; --ink-2:#666666;
+  --grid:#e7e7e7; --axis:#c2c2c2; --border:rgba(11,11,11,.10);
+  --accent:#8a1c3c; --accent-ink:#ffffff;
+  --s1:#257de0; --s2:#f47230; --s3:#00b894; --s4:#f2a600; --s5:#ee7fac; --s6:#008a17; --s7:#6a4ce2; --s8:#ec4647;
+  --up:#006c10; --down:#c62f30;
+  --q1:#cce3fd; --q2:#9dc8f7; --q3:#6aabf1; --q4:#338ced; --q5:#2370cd; --q6:#1757ac; --q7:#0e3d7e;
+  --warn:#fbb315; --crit:#dc3c3d; --info:#257de0;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    color-scheme: dark;
+    --page:#0b0b0b; --surface:#191919; --ink:#efefef; --ink-2:#9c9c9c;
+    --grid:#303030; --axis:#474747; --border:rgba(255,255,255,.10);
+    --accent:#c1446a;
+    --s1:#338ced; --s2:#e76624; --s3:#00a888; --s4:#d28e05; --s5:#e24d8b; --s6:#0aac23; --s7:#9887ef; --s8:#eb6263;
+    --up:#53c556; --down:#eb6263;
+    --q1:#0e3d7e; --q2:#0f4a96; --q3:#1757ac; --q4:#2370cd; --q5:#338ced; --q6:#6aabf1; --q7:#b6d5f8;
+  }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{background:var(--accent);color:var(--accent-ink);padding:20px 28px}
+header h1{margin:0;font-size:22px;font-weight:650}
+header p{margin:4px 0 0;opacity:.85;font-size:13px}
+main{max-width:1280px;margin:0 auto;padding:20px 24px 48px}
+.barra{display:flex;flex-wrap:wrap;gap:16px;align-items:end;margin-bottom:18px}
+.barra label{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--ink-2)}
+select{font:inherit;padding:6px 10px;border:1px solid var(--border);border-radius:6px;background:var(--surface);color:var(--ink);min-width:170px}
+.tarjetas{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-bottom:20px}
+.tarjeta{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:14px 16px}
+.tarjeta .et{font-size:12px;color:var(--ink-2)}
+.tarjeta .v{font-size:28px;font-weight:600;margin-top:2px}
+.tarjeta .s{font-size:12px;color:var(--ink-2)}
+section.panel{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:18px 20px;margin-bottom:20px}
+section.panel h2{font-size:16px;margin:0 0 4px}
+.sub{color:var(--ink-2);font-size:12.5px;margin:0 0 14px}
+.rejilla{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media (max-width:900px){.rejilla{grid-template-columns:1fr}}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:7px 6px;border-bottom:1px solid var(--grid);text-align:right;white-space:nowrap}
+th{font-size:12px;color:var(--ink-2);font-weight:600;cursor:pointer;user-select:none;white-space:normal;vertical-align:bottom;line-height:1.25}
+th:first-child,td:first-child,th.izq,td.izq{text-align:left}
+td.activa{font-weight:600}
+th.orden::after{content:" ▾"} th.orden.asc::after{content:" ▴"}
+.tablaw{overflow-x:auto}
+.hotel{display:flex;align-items:center;gap:8px}
+.punto{width:10px;height:10px;border-radius:50%;flex:none}
+.estado{color:var(--ink-2);font-size:12px}
+.up{color:var(--up)} .down{color:var(--down)} .neu{color:var(--ink-2)}
+.chip{display:inline-flex;align-items:center;gap:4px;font-size:12px;padding:1px 7px;border-radius:10px;border:1px solid var(--border)}
+.chip.alta::before{content:"●";color:var(--crit)} .chip.media::before{content:"●";color:var(--warn)} .chip.info::before{content:"●";color:var(--info)}
+.lienzo{position:relative;height:340px}
+.lienzo.bajo{height:290px}
+.mapa td{text-align:center;font-size:12.5px;border:2px solid var(--surface);border-radius:4px}
+.mapa td:first-child{text-align:left}
+.mapa th{cursor:default}
+.leyenda-mapa{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--ink-2);margin-top:10px}
+.leyenda-mapa span{width:28px;height:10px;display:inline-block}
+.nota{font-size:12px;color:var(--ink-2);margin-top:10px}
+details summary{cursor:pointer;color:var(--ink-2);font-size:13px}
+dl.def{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;font-size:12.5px;margin:10px 0 0}
+dl.def dt{font-weight:600} dl.def dd{margin:0;color:var(--ink-2)}
+footer{text-align:center;color:var(--ink-2);font-size:12px;padding:10px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Grupo Mundo Maya · Visor de desempeño hotelero</h1>
+  <p id="subtitulo"></p>
+</header>
+<main>
+  <div class="barra">
+    <label>Periodo<select id="fPeriodo"></select></label>
+    <label>Estado<select id="fEstado"></select></label>
+  </div>
+
+  <div class="tarjetas" id="tarjetas"></div>
+
+  <section class="panel">
+    <h2>Ranking de hoteles</h2>
+    <p class="sub" id="subRanking"></p>
+    <div class="tablaw"><table id="tRanking"></table></div>
+    <p class="nota">La posición sigue la columna por la que se ordena (por defecto, tasa de ocupación). Haga clic en cualquier encabezado para reordenar; en la vista mensual, ▲▼ indica el cambio de lugar respecto al mes anterior con el mismo criterio.</p>
+  </section>
+
+  <section class="panel">
+    <h2>Evolución mensual por hotel</h2>
+    <div class="barra" style="margin:6px 0 10px">
+      <label>Indicador<select id="fIndicador"></select></label>
+    </div>
+    <div class="lienzo"><canvas id="gLinea"></canvas></div>
+  </section>
+
+  <section class="panel">
+    <h2>Mapa de calor: tasa de ocupación mensual</h2>
+    <p class="sub">Porcentaje de cuartos ocupados sobre cuartos disponibles. Tono más intenso = mayor ocupación.</p>
+    <div class="tablaw"><table class="mapa" id="tMapa"></table></div>
+    <div class="leyenda-mapa" id="leyMapa"></div>
+  </section>
+
+  <section class="panel">
+    <h2>Detalle por hotel</h2>
+    <div class="barra" style="margin:6px 0 10px">
+      <label>Hotel<select id="fHotel"></select></label>
+      <label>Mes (gráfica diaria)<select id="fMesDia"></select></label>
+    </div>
+    <div class="rejilla">
+      <div>
+        <p class="sub"><b>Llegadas de turistas por mes</b>, nacionales y extranjeros</p>
+        <div class="lienzo bajo"><canvas id="gLlegadas"></canvas></div>
+      </div>
+      <div>
+        <p class="sub"><b>Ocupación diaria (%)</b>, cuartos de nacionales y extranjeros</p>
+        <div class="lienzo bajo"><canvas id="gDiario"></canvas></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>Calidad de la información</h2>
+    <p class="sub">Inconsistencias detectadas automáticamente al procesar la base. Conviene revisarlas con cada hotel antes de difundir cifras.</p>
+    <div class="barra" style="margin:6px 0 10px">
+      <label>Severidad<select id="fSev"><option value="">Todas</option><option value="alta">Alta</option><option value="media">Media</option><option value="info">Informativa</option></select></label>
+    </div>
+    <div class="tablaw"><table id="tCalidad"></table></div>
+    <details style="margin-top:14px">
+      <summary>Definiciones de indicadores</summary>
+      <dl class="def">
+        <dt>Tasa de ocupación</dt><dd>Cuartos ocupados ÷ cuartos disponibles del periodo.</dd>
+        <dt>Llegadas totales</dt><dd>Llegadas nacionales + llegadas de extranjeros.</dd>
+        <dt>Llegadas nacionales</dt><dd>Columna «Llegada de turistas residentes» de la base.</dd>
+        <dt>Llegadas extranjeros</dt><dd>Columna «Llegada de turistas extranjeros» de la base.</dd>
+                <dt>% extranjeros</dt><dd>Llegadas de extranjeros ÷ llegadas totales.</dd>
+        <dt>Turistas noche</dt><dd>Turista noche residente (nacional) + extranjero, tal como se reporta en la base.</dd>
+        <dt>Δ ocupación</dt><dd>Diferencia en puntos porcentuales entre el último mes del periodo y el mes anterior.</dd>
+      </dl>
+    </details>
+  </section>
+</main>
+<footer id="pie"></footer>
+
+<script id="datos" type="application/json">__DATOS_JSON__</script>
+<script>
+(() => {
+const D = JSON.parse(document.getElementById('datos').textContent);
+const MESES = ['','Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'];
+const MESES_L = ['','Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];
+const etqPer = p => { const [a,m] = p.split('-'); return `${MESES[+m]} ${a.slice(2)}`; };
+const etqPerL = p => { const [a,m] = p.split('-'); return `${MESES_L[+m]} ${a}`; };
+const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const nf0 = new Intl.NumberFormat('es-MX',{maximumFractionDigits:0});
+const nf1 = new Intl.NumberFormat('es-MX',{minimumFractionDigits:1,maximumFractionDigits:1});
+const pct = x => x==null||isNaN(x) ? '—' : nf1.format(x*100)+'%';
+
+// ---------- índices ----------
+const H = D.hoteles;
+H.forEach((h,i) => h.slot = '--s'+(i%8+1));
+const porClave = Object.fromEntries(H.map(h => [h.clave,h]));
+const M = {}; // M[clave][periodo] = fila
+D.mensual.forEach(r => { (M[r.clave] ??= {})[r.periodo] = r; });
+const P = D.periodos;
+const anios = [...new Set(P.map(p => p.slice(0,4)))];
+
+// ---------- filtros ----------
+const fPer = document.getElementById('fPeriodo');
+const opcPer = [];
+anios.slice().reverse().forEach(a => {
+  const ps = P.filter(p => p.startsWith(a));
+  opcPer.push({v:'A'+a, t:`Acumulado ${a} (${MESES[+ps[0].slice(5)]}–${MESES[+ps.at(-1).slice(5)]})`, ps});
+});
+P.slice().reverse().forEach(p => opcPer.push({v:p, t:etqPerL(p), ps:[p]}));
+fPer.innerHTML = opcPer.map(o => `<option value="${o.v}">${o.t}</option>`).join('');
+const fEst = document.getElementById('fEstado');
+fEst.innerHTML = '<option value="">Todos</option>' + [...new Set(H.map(h=>h.estado))].map(e=>`<option>${e}</option>`).join('');
+
+document.getElementById('subtitulo').textContent =
+  `${H.length} hoteles · información diaria de ${etqPerL(D.meta.primer_periodo)} a ${etqPerL(D.meta.ultimo_periodo)} · actualizado ${D.meta.generado}`;
+document.getElementById('pie').textContent =
+  `Fuente: reportes diarios de los hoteles del Grupo Mundo Maya (${D.meta.archivos.join(', ')}). ${nf0.format(D.meta.registros)} registros hotel-día.`;
+
+// ---------- agregación ----------
+const CAMPOS = ['disp','ocu','ocu_res','ocu_ext','lle_res','lle_ext','tn_res','tn_ext','dias'];
+function suma(clave, ps){
+  const s = Object.fromEntries(CAMPOS.map(c=>[c,0])); let n=0;
+  ps.forEach(p => { const r = M[clave]?.[p]; if(r){ n++; CAMPOS.forEach(c => s[c]+=r[c]); }});
+  return n ? s : null;
+}
+function indicadores(clave, ps){
+  const s = suma(clave, ps); if(!s) return null;
+  const lle = s.lle_res + s.lle_ext;
+  const ult = ps.at(-1), prev = P[P.indexOf(ult)-1];
+  const oU = M[clave]?.[ult], oP = prev ? M[clave]?.[prev] : null;
+  const delta = (oU && oP && oU.disp && oP.disp) ? (oU.ocu/oU.disp - oP.ocu/oP.disp) : null;
+  return {
+    s, ocup: s.disp ? s.ocu/s.disp : null, lle, lle_nac: s.lle_res, lle_ext: s.lle_ext,
+    pctExt: lle ? s.lle_ext/lle : null,
+    tn: s.tn_res + s.tn_ext, delta
+  };
+}
+
+// ---------- ranking ----------
+const fmtDelta = x => { if(x==null) return '—'; const r=Math.round(x*1000)/10; return (r>0?'+':'')+nf1.format(r===0?0:r)+' pp'; };
+const COLS = [
+  {k:'ocup',    t:'Tasa de ocupación',  f:pct},
+  {k:'lle',     t:'Llegadas totales',   f:x=>nf0.format(x)},
+  {k:'lle_nac', t:'Llegadas nacionales', f:x=>nf0.format(x)},
+  {k:'lle_ext', t:'Llegadas extranjeros', f:x=>nf0.format(x)},
+  {k:'pctExt',  t:'% extranjeros',      f:pct},
+  {k:'delta',   t:'Δ ocupación vs mes previo', f:fmtDelta},
+  {k:'tn',      t:'Turistas noche',     f:x=>nf0.format(x)},
+];
+let orden = {k:'ocup', asc:false};
+const SEVPESO = {alta:0, media:1, info:2};
+function calidadDe(clave, ps){
+  return D.calidad.filter(q => q.periodo!=='' && ps.includes(q.periodo) && q.clave===clave && q.severidad!=='info');
+}
+function ordena(filas){
+  return [...filas].sort((a,b)=>{
+    const va=a[orden.k], vb=b[orden.k];
+    const r = typeof va==='string' ? va.localeCompare(vb) : ((va??-Infinity)-(vb??-Infinity));
+    return (orden.asc ? r : -r) || a.hotel.localeCompare(b.hotel);
+  });
+}
+function filasDe(claves, ps){
+  return claves.map(c => ({clave:c, h:porClave[c], hotel:porClave[c].hotel, ...indicadores(c, ps)})).filter(f => f.s);
+}
+const etqOrden = () => orden.k==='hotel' ? 'nombre del hotel' : COLS.find(c=>c.k===orden.k).t.toLowerCase();
+
+function render(){
+  const op = opcPer.find(o=>o.v===fPer.value), ps = op.ps;
+  const claves = H.filter(h => !fEst.value || h.estado===fEst.value).map(h=>h.clave);
+  const s = ordena(filasDe(claves, ps));
+  s.forEach((f,i)=>f.pos=i+1);
+
+  // movimiento de posición vs mes previo, con el mismo criterio de orden (sólo vista mensual)
+  const mov = {};
+  if(ps.length===1 && orden.k!=='hotel'){
+    const prev = P[P.indexOf(ps[0])-1];
+    if(prev) ordena(filasDe(claves,[prev])).forEach((f,i) => mov[f.clave]=i+1);
+  }
+
+  // tarjetas del grupo
+  const g = claves.map(c=>suma(c,ps)).filter(Boolean).reduce((a,x)=>{CAMPOS.forEach(c=>a[c]+=x[c]);return a;}, Object.fromEntries(CAMPOS.map(c=>[c,0])));
+  const gl = g.lle_res+g.lle_ext;
+  document.getElementById('tarjetas').innerHTML = [
+    ['Ocupación del grupo', pct(g.disp? g.ocu/g.disp:null), `${nf0.format(g.ocu)} de ${nf0.format(g.disp)} cuartos-noche`],
+    ['Llegadas totales', nf0.format(gl), 'nacionales + extranjeros'],
+    ['Llegadas nacionales', nf0.format(g.lle_res), `${pct(gl? g.lle_res/gl:null)} del total`],
+    ['Llegadas extranjeros', nf0.format(g.lle_ext), `${pct(gl? g.lle_ext/gl:null)} del total`],
+    ['Turistas noche', nf0.format(g.tn_res+g.tn_ext), `${nf0.format(g.tn_res)} nacionales · ${nf0.format(g.tn_ext)} extranjeros`],
+  ].map(([e,v,t])=>`<div class="tarjeta"><div class="et">${e}</div><div class="v">${v}</div><div class="s">${t}</div></div>`).join('');
+
+  document.getElementById('subRanking').textContent =
+    `${op.t} · ${claves.length} hoteles${fEst.value? ' de '+fEst.value:''} · ordenado por ${etqOrden()}` +
+    (ps.length>1 ? ' · Δ ocupación compara el último mes del acumulado con el anterior' : '');
+
+  const cols = [{k:'pos', t:'#'}, {k:'hotel', t:'Hotel', izq:true}, ...COLS, {k:'cal', t:'Calidad', izq:true}];
+  s.forEach(f => f.cal = calidadDe(f.clave, ps));
+  const t = document.getElementById('tRanking');
+  t.innerHTML = `<thead><tr>${cols.map(c=>`<th data-k="${c.k}" class="${c.izq?'izq':''} ${orden.k===c.k?'orden'+(orden.asc?' asc':''):''}">${c.t}</th>`).join('')}</tr></thead><tbody>${
+    s.map(f => {
+      let m = '';
+      if(mov[f.clave]){ const d = mov[f.clave]-f.pos;
+        m = d>0?` <span class="up" title="Sube ${d} lugar(es) vs mes previo">▲${d}</span>`: d<0?` <span class="down" title="Baja ${-d} lugar(es) vs mes previo">▼${-d}</span>`:' <span class="neu" title="Sin cambio">=</span>'; }
+      const nq = f.cal.length, alta = f.cal.some(q=>q.severidad==='alta');
+      const calTxt = nq ? `<span class="chip ${alta?'alta':'media'}" title="${f.cal.map(q=>q.periodo+': '+q.tipo).join('\n')}">${nq} aviso${nq>1?'s':''}</span>` : '<span class="neu">Sin avisos</span>';
+      return `<tr>
+        <td>${f.pos}${m}</td>
+        <td class="izq"><div class="hotel"><span class="punto" style="background:var(${f.h.slot})"></span><div>${f.h.hotel}<div class="estado">${f.h.estado} · ${f.h.cuartos} cuartos</div></div></div></td>
+        ${COLS.map(c=>`<td class="${c.k===orden.k?'activa ':''}${c.k==='delta'&&f.delta!=null?(f.delta>=0.0005?'up':f.delta<=-0.0005?'down':'neu'):''}">${c.f(f[c.k])}</td>`).join('')}
+        <td class="izq">${calTxt}</td></tr>`;
+    }).join('')}</tbody>`;
+  t.querySelectorAll('th').forEach(th => th.onclick = () => {
+    const k = th.dataset.k; if(k==='cal' || k==='pos') return;
+    orden = {k, asc: orden.k===k ? !orden.asc : k==='hotel'};
+    render();
+  });
+
+  renderLinea(claves);
+  renderMapa(claves);
+  renderCalidad();
+}
+
+// ---------- gráficas ----------
+Chart.defaults.font.family = 'system-ui,-apple-system,"Segoe UI",sans-serif';
+Chart.defaults.font.size = 12;
+const charts = {};
+function base(){
+  return {
+    responsive:true, maintainAspectRatio:false, animation:false,
+    interaction:{mode:'index', intersect:false},
+    plugins:{legend:{position:'bottom', labels:{color:css('--ink-2'), usePointStyle:true, pointStyle:'circle', boxWidth:8, boxHeight:8}},
+             tooltip:{backgroundColor:css('--surface'), titleColor:css('--ink'), bodyColor:css('--ink'), borderColor:css('--axis'), borderWidth:1, padding:10, usePointStyle:true}},
+    scales:{x:{grid:{display:false}, border:{color:css('--axis')}, ticks:{color:css('--ink-2')}},
+            y:{beginAtZero:true, grid:{color:css('--grid')}, border:{display:false}, ticks:{color:css('--ink-2')}}}
+  };
+}
+function dibuja(id, cfg){ charts[id]?.destroy(); charts[id] = new Chart(document.getElementById(id), cfg); }
+
+const SERIES = [
+  {k:'ocup', t:'Tasa de ocupación (%)', v:i=>i.ocup*100, fmt:x=>nf1.format(x)+'%'},
+  {k:'lle', t:'Llegadas totales', v:i=>i.lle, fmt:x=>nf0.format(x)},
+  {k:'lle_nac', t:'Llegadas nacionales', v:i=>i.lle_nac, fmt:x=>nf0.format(x)},
+  {k:'lle_ext', t:'Llegadas extranjeros', v:i=>i.lle_ext, fmt:x=>nf0.format(x)},
+  {k:'pctExt', t:'% de llegadas extranjeras', v:i=>i.pctExt==null?null:i.pctExt*100, fmt:x=>nf1.format(x)+'%'},
+  {k:'tn', t:'Turistas noche', v:i=>i.tn, fmt:x=>nf0.format(x)},
+];
+const fInd = document.getElementById('fIndicador');
+fInd.innerHTML = SERIES.map(s=>`<option value="${s.k}">${s.t}</option>`).join('');
+fInd.onchange = () => render();
+
+function renderLinea(claves){
+  const S = SERIES.find(s=>s.k===fInd.value);
+  const o = base();
+  o.plugins.tooltip.callbacks = {label: c => ` ${c.dataset.label}: ${c.raw==null?'—':S.fmt(c.raw)}`};
+  o.plugins.tooltip.itemSort = (a,b) => (b.raw??-1)-(a.raw??-1);
+  o.scales.y.ticks.callback = v => S.fmt(v);
+  dibuja('gLinea', {type:'line', data:{labels:P.map(etqPer), datasets: claves.map(c => {
+    const col = css(porClave[c].slot);
+    return {label:porClave[c].hotel, data:P.map(p=>{const i=indicadores(c,[p]); return i?S.v(i):null;}),
+      borderColor:col, backgroundColor:col, borderWidth:2, pointRadius:3, pointHoverRadius:5,
+      pointBorderColor:css('--surface'), pointBorderWidth:1.5, cubicInterpolationMode:'monotone', spanGaps:false};
+  })}, options:o});
+}
+
+function renderMapa(claves){
+  const pasos = ['--q1','--q2','--q3','--q4','--q5','--q6','--q7'];
+  const vals = []; claves.forEach(c=>P.forEach(p=>{const r=M[c]?.[p]; if(r&&r.disp) vals.push(r.ocu/r.disp);}));
+  const mx = Math.max(...vals, 0.0001);
+  const paso = x => Math.min(pasos.length-1, Math.floor(x/mx*pasos.length));
+  const oscuro = matchMedia('(prefers-color-scheme: dark)').matches;
+  document.getElementById('tMapa').innerHTML =
+    `<thead><tr><th class="izq">Hotel</th>${P.map(p=>`<th>${etqPer(p)}</th>`).join('')}<th>Acum.</th></tr></thead><tbody>${
+    claves.map(c=>{
+      const tot = suma(c,P);
+      return `<tr><td><div class="hotel"><span class="punto" style="background:var(${porClave[c].slot})"></span>${porClave[c].hotel}</div></td>${
+      P.map(p=>{const r=M[c]?.[p]; if(!r||!r.disp) return '<td>—</td>';
+        const x=r.ocu/r.disp, k=paso(x), claro = oscuro ? k>=4 : k<=2;
+        return `<td style="background:var(${pasos[k]});color:${claro?'#0b0b0b':'#ffffff'}" title="${porClave[c].hotel}, ${etqPerL(p)}: ${pct(x)} (${nf0.format(r.ocu)} de ${nf0.format(r.disp)} cuartos-noche)">${nf1.format(x*100)}</td>`;}).join('')
+      }<td><b>${tot&&tot.disp?nf1.format(tot.ocu/tot.disp*100):'—'}</b></td></tr>`;}).join('')}</tbody>`;
+  document.getElementById('leyMapa').innerHTML = `0% ${pasos.map(s=>`<span style="background:var(${s})"></span>`).join('')} ${nf1.format(mx*100)}%`;
+}
+
+// ---------- detalle por hotel ----------
+const fHot = document.getElementById('fHotel'), fMes = document.getElementById('fMesDia');
+fHot.innerHTML = H.map(h=>`<option value="${h.clave}">${h.hotel} (${h.estado})</option>`).join('');
+fMes.innerHTML = P.slice().reverse().map(p=>`<option value="${p}">${etqPerL(p)}</option>`).join('');
+fHot.onchange = fMes.onchange = () => renderDetalle();
+const IDX = Object.fromEntries(D.diario_campos.map((c,i)=>[c,i]));
+
+function renderDetalle(){
+  const c = fHot.value, cR = css('--s1'), cE = css('--s2');
+  const o = base(); o.scales.x.stacked = o.scales.y.stacked = true;
+  o.plugins.tooltip.callbacks = {footer: it => 'Total: '+nf0.format(it.reduce((a,b)=>a+(b.raw||0),0))};
+  const bar = {borderRadius:{topLeft:4,topRight:4}, borderSkipped:'bottom', borderColor:css('--surface'), borderWidth:{top:2}, maxBarThickness:36};
+  dibuja('gLlegadas', {type:'bar', data:{labels:P.map(etqPer), datasets:[
+    {label:'Nacionales', data:P.map(p=>M[c]?.[p]?.lle_res ?? null), backgroundColor:cR, ...bar, borderRadius:0},
+    {label:'Extranjeros', data:P.map(p=>M[c]?.[p]?.lle_ext ?? null), backgroundColor:cE, ...bar},
+  ]}, options:o});
+
+  const filas = D.diario.filter(r=>r[IDX.clave]===c && r[IDX.periodo]===fMes.value).sort((a,b)=>a[IDX.dia]-b[IDX.dia]);
+  const od = base(); od.scales.x.stacked = od.scales.y.stacked = true;
+  od.scales.y.ticks.callback = v => v+'%';
+  od.plugins.tooltip.callbacks = {
+    title: it => `Día ${it[0].label} de ${etqPerL(fMes.value)}`,
+    label: x => ` ${x.dataset.label}: ${nf1.format(x.raw)}%`,
+    footer: it => { const r = filas[it[0].dataIndex]; return `Ocupación total: ${pct(r[IDX.ocu]/r[IDX.disp])}\n${r[IDX.ocu]} de ${r[IDX.disp]} cuartos · ${r[IDX.lle_res]+r[IDX.lle_ext]} llegadas`; }
+  };
+  const p = (r,k) => r[IDX.disp] ? r[IDX[k]]/r[IDX.disp]*100 : 0;
+  const barD = {...bar, maxBarThickness:18};
+  dibuja('gDiario', {type:'bar', data:{labels:filas.map(r=>r[IDX.dia]), datasets:[
+    {label:'Nacionales', data:filas.map(r=>p(r,'ocu_res')), backgroundColor:cR, ...barD, borderRadius:0},
+    {label:'Extranjeros', data:filas.map(r=>p(r,'ocu_ext')), backgroundColor:cE, ...barD},
+  ]}, options:od});
+}
+
+// ---------- calidad ----------
+const fSev = document.getElementById('fSev'); fSev.onchange = () => renderCalidad();
+function renderCalidad(){
+  const q = D.calidad.filter(x => (!fSev.value || x.severidad===fSev.value) && (!fEst.value || porClave[x.clave]?.estado===fEst.value))
+    .sort((a,b)=>SEVPESO[a.severidad]-SEVPESO[b.severidad] || (a.periodo||'').localeCompare(b.periodo||'') || a.hotel.localeCompare(b.hotel));
+  const etSev = {alta:'Alta', media:'Media', info:'Informativa'};
+  document.getElementById('tCalidad').innerHTML = q.length ?
+    `<thead><tr><th class="izq">Severidad</th><th class="izq">Hotel</th><th class="izq">Mes</th><th class="izq">Tipo</th><th>Días / casos</th><th class="izq">Detalle</th></tr></thead><tbody>${
+      q.map(x=>`<tr><td class="izq"><span class="chip ${x.severidad}">${etSev[x.severidad]}</span></td><td class="izq">${x.hotel}</td><td class="izq">${x.periodo?etqPerL(x.periodo):'—'}</td><td class="izq">${x.tipo}</td><td>${x.n}</td><td class="izq" style="white-space:normal">${x.detalle}</td></tr>`).join('')}</tbody>`
+    : '<tbody><tr><td class="neu">Sin hallazgos para esta selección.</td></tr></tbody>';
+}
+
+fPer.onchange = fEst.onchange = () => render();
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { render(); renderDetalle(); });
+render(); renderDetalle();
+})();
+</script>
+</body>
+</html>

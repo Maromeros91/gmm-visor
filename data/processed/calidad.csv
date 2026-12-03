@@ -1,0 +1,7 @@
+tipo,severidad,clave,hotel,periodo,n,detalle
+Suma de cuartos no cuadra,media,CHP-PAL-001,Palenque,2026-05,31,Días donde cuartos ocupados totales ≠ nacionales + extranjeros
+Suma de cuartos no cuadra,media,CHP-PAL-001,Palenque,2026-06,4,Días donde cuartos ocupados totales ≠ nacionales + extranjeros
+Suma de cuartos no cuadra,media,CPE-EDZ-002,Edzná,2026-08,13,Días donde cuartos ocupados totales ≠ nacionales + extranjeros
+Llegadas en cero,alta,CPE-EDZ-002,Edzná,2026-01,1,Mes con 193 cuartos ocupados pero 0 llegadas de nacionales y extranjeros
+Llegadas en cero,alta,QR-TUL-001,Tulum,2026-03,1,Mes con 265 cuartos ocupados pero 0 llegadas de nacionales y extranjeros
+Razón llegadas/cuarto atípica,media,CHP-PAL-001,Palenque,2026-05,1,0.26 llegadas por cuarto ocupado vs. mediana del hotel de 1.73

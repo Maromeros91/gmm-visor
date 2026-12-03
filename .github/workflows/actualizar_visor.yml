@@ -1,0 +1,50 @@
+# Regenera el visor cada vez que se sube un CSV nuevo a data/raw/
+# (o cambia el script o la plantilla). También se puede correr a mano
+# desde la pestaña Actions → "Actualizar visor" → Run workflow.
+name: Actualizar visor
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/raw/**"
+      - "scripts/procesar.py"
+      - "plantilla/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar-visor
+  cancel-in-progress: false
+
+jobs:
+  construir:
+    # Si el commit viene del notebook de Colab, el visor ya viene regenerado.
+    if: ${{ github.event_name == 'workflow_dispatch' || !contains(github.event.head_commit.message, '[colab]') }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Procesar datos y generar visor
+        run: python scripts/procesar.py
+
+      - name: Guardar resultados
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs data/processed
+          if git diff --cached --quiet; then
+            echo "Sin cambios en el visor."
+          else
+            git commit -m "Visor regenerado automáticamente"
+            git push
+          fi
