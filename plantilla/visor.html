@@ -17,7 +17,7 @@
   --warn:#fbb315; --crit:#dc3c3d; --info:#257de0;
 }
 @media (prefers-color-scheme: dark){
-  :root{
+  :root:not([data-tema="claro"]){
     color-scheme: dark;
     --page:#0b0b0b; --surface:#191919; --ink:#efefef; --ink-2:#9c9c9c;
     --grid:#303030; --axis:#474747; --border:rgba(255,255,255,.10);
@@ -27,6 +27,20 @@
     --q1:#0e3d7e; --q2:#0f4a96; --q3:#1757ac; --q4:#2370cd; --q5:#338ced; --q6:#6aabf1; --q7:#b6d5f8;
   }
 }
+:root[data-tema="oscuro"]{
+    color-scheme: dark;
+    --page:#0b0b0b; --surface:#191919; --ink:#efefef; --ink-2:#9c9c9c;
+    --grid:#303030; --axis:#474747; --border:rgba(255,255,255,.10);
+    --accent:#c1446a;
+    --s1:#338ced; --s2:#e76624; --s3:#00a888; --s4:#d28e05; --s5:#e24d8b; --s6:#0aac23; --s7:#9887ef; --s8:#eb6263;
+    --up:#53c556; --down:#eb6263;
+    --q1:#0e3d7e; --q2:#0f4a96; --q3:#1757ac; --q4:#2370cd; --q5:#338ced; --q6:#6aabf1; --q7:#b6d5f8;
+}
+.tema{display:inline-flex;border:1px solid rgba(255,255,255,.45);border-radius:8px;overflow:hidden;flex:none}
+.tema button{font:inherit;font-size:12.5px;background:transparent;color:var(--accent-ink);border:0;padding:6px 12px;cursor:pointer}
+.tema button+button{border-left:1px solid rgba(255,255,255,.45)}
+.tema button[aria-pressed="true"]{background:rgba(255,255,255,.22);font-weight:600}
+.cab{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
 *{box-sizing:border-box}
 body{margin:0;background:var(--page);color:var(--ink);font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
 header{background:var(--accent);color:var(--accent-ink);padding:20px 28px}
@@ -75,8 +89,17 @@ footer{text-align:center;color:var(--ink-2);font-size:12px;padding:10px}
 </head>
 <body>
 <header>
-  <h1>Grupo Mundo Maya · Visor de desempeño hotelero</h1>
-  <p id="subtitulo"></p>
+  <div class="cab">
+    <div>
+      <h1>Grupo Mundo Maya · Visor de desempeño hotelero</h1>
+      <p id="subtitulo"></p>
+    </div>
+    <div class="tema" role="group" aria-label="Modo de color">
+      <button type="button" data-t="claro">☀ Claro</button>
+      <button type="button" data-t="oscuro">☾ Oscuro</button>
+      <button type="button" data-t="auto">Automático</button>
+    </div>
+  </div>
 </header>
 <main>
   <div class="barra">
@@ -338,7 +361,7 @@ function renderMapa(claves){
   const vals = []; claves.forEach(c=>P.forEach(p=>{const r=M[c]?.[p]; if(r&&r.disp) vals.push(r.ocu/r.disp);}));
   const mx = Math.max(...vals, 0.0001);
   const paso = x => Math.min(pasos.length-1, Math.floor(x/mx*pasos.length));
-  const oscuro = matchMedia('(prefers-color-scheme: dark)').matches;
+  const oscuro = esOscuro();
   document.getElementById('tMapa').innerHTML =
     `<thead><tr><th class="izq">Hotel</th>${P.map(p=>`<th>${etqPer(p)}</th>`).join('')}<th>Acum.</th></tr></thead><tbody>${
     claves.map(c=>{
@@ -397,7 +420,18 @@ function renderCalidad(){
 }
 
 fPer.onchange = fEst.onchange = () => render();
-matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { render(); renderDetalle(); });
+const mq = matchMedia('(prefers-color-scheme: dark)');
+function esOscuro(){ const t = document.documentElement.dataset.tema; return t==='oscuro' || (t!=='claro' && mq.matches); }
+function aplicaTema(t, guardar){
+  if(t==='auto') delete document.documentElement.dataset.tema; else document.documentElement.dataset.tema = t;
+  document.querySelectorAll('.tema button').forEach(b => b.setAttribute('aria-pressed', b.dataset.t===t));
+  if(guardar){ try{ localStorage.setItem('gmm-tema', t); }catch(e){} }
+}
+let temaInicial = 'claro';
+try{ temaInicial = localStorage.getItem('gmm-tema') || 'claro'; }catch(e){}
+aplicaTema(temaInicial, false);
+document.querySelectorAll('.tema button').forEach(b => b.onclick = () => { aplicaTema(b.dataset.t, true); render(); renderDetalle(); });
+mq.addEventListener('change', () => { if(!document.documentElement.dataset.tema){ render(); renderDetalle(); } });
 render(); renderDetalle();
 })();
 </script>
