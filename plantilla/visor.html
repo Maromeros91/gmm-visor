@@ -40,6 +40,7 @@
 .tema button{font:inherit;font-size:12.5px;background:transparent;color:var(--accent-ink);border:0;padding:6px 12px;cursor:pointer}
 .tema button+button{border-left:1px solid rgba(255,255,255,.45)}
 .tema button[aria-pressed="true"]{background:rgba(255,255,255,.22);font-weight:600}
+.uso{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;border:1px solid rgba(255,255,255,.55);border-radius:4px;padding:2px 8px;margin-bottom:8px}
 .cab{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
 *{box-sizing:border-box}
 body{margin:0;background:var(--page);color:var(--ink);font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -95,6 +96,7 @@ footer{text-align:center;color:var(--ink-2);font-size:12px;padding:10px}
   color:var(--ink);font:11px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif}
 .rep .pag{width:794px;height:1123px;background:#fff;padding:0 44px;position:relative;overflow:hidden;margin-bottom:10px}
 .rep .banda{background:var(--accent);color:#fff;margin:0 -44px 18px;padding:18px 44px 14px}
+.rep .uso{font-size:9px;margin-bottom:6px;padding:1px 6px}
 .rep .banda h1{margin:0;font-size:19px;font-weight:650}
 .rep .banda p{margin:3px 0 0;font-size:11px;opacity:.9}
 .rep h2{font-size:14px;margin:16px 0 4px;color:var(--accent)}
@@ -121,6 +123,7 @@ footer{text-align:center;color:var(--ink-2);font-size:12px;padding:10px}
 <header>
   <div class="cab">
     <div>
+      <div class="uso">Para uso interno de la Secretaría de Turismo</div>
       <h1>Grupo Mundo Maya · Visor de desempeño hotelero</h1>
       <p id="subtitulo"></p>
     </div>
@@ -519,7 +522,7 @@ async function generarPDF(){
     const g = claves.map(c=>suma(c,ps)).filter(Boolean).reduce((a,x)=>{CAMPOS.forEach(c=>a[c]+=x[c]);return a;}, Object.fromEntries(CAMPOS.map(c=>[c,0])));
     const gl = g.lle_res+g.lle_ext;
     p.innerHTML = `
-      <div class="banda"><h1>Grupo Mundo Maya · Reporte de desempeño hotelero</h1>
+      <div class="banda"><div class="uso">Para uso interno de la Secretaría de Turismo</div><h1>Grupo Mundo Maya · Reporte de desempeño hotelero</h1>
         <p>${esc(op.t)} · ${esc(ambito)} (${claves.length}) · elaborado el ${fechaGen} con datos a ${etqPerL(D.meta.ultimo_periodo)}</p></div>
       <h2>Indicadores del grupo</h2>
       ${tiles([
@@ -626,7 +629,7 @@ async function generarPDF(){
 
     // pies de página
     paginas.forEach((pg,i) => pg.insertAdjacentHTML('beforeend',
-      `<div class="pie"><span>Grupo Mundo Maya · Reporte de desempeño hotelero · ${esc(op.t)}</span><span>Página ${i+1} de ${paginas.length}</span></div>`));
+      `<div class="pie"><span>Grupo Mundo Maya · Reporte de desempeño hotelero · ${esc(op.t)} · Para uso interno de la Secretaría de Turismo</span><span>Página ${i+1} de ${paginas.length}</span></div>`));
 
     // --- a PDF ---
     const { jsPDF } = window.jspdf;
