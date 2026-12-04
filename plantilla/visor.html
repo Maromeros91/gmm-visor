@@ -85,6 +85,36 @@ details summary{cursor:pointer;color:var(--ink-2);font-size:13px}
 dl.def{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;font-size:12.5px;margin:10px 0 0}
 dl.def dt{font-weight:600} dl.def dd{margin:0;color:var(--ink-2)}
 footer{text-align:center;color:var(--ink-2);font-size:12px;padding:10px}
+.btn{font:inherit;font-size:13px;padding:7px 14px;border-radius:6px;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);cursor:pointer;margin-left:auto}
+.btn:disabled{opacity:.6;cursor:progress}
+/* ---- reporte PDF: siempre en modo claro, fuera de pantalla ---- */
+.rep{position:fixed;left:-20000px;top:0;z-index:-1;color-scheme:light;
+  --page:#f9f9f9; --surface:#ffffff; --ink:#191919; --ink-2:#666666; --grid:#e7e7e7; --axis:#c2c2c2; --border:rgba(11,11,11,.12);
+  --accent:#8a1c3c; --s1:#257de0; --s2:#f47230; --s3:#00b894; --s4:#f2a600; --s5:#ee7fac; --s6:#008a17; --s7:#6a4ce2; --s8:#ec4647;
+  --up:#006c10; --down:#c62f30; --q1:#cce3fd; --q2:#9dc8f7; --q3:#6aabf1; --q4:#338ced; --q5:#2370cd; --q6:#1757ac; --q7:#0e3d7e;
+  color:var(--ink);font:11px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif}
+.rep .pag{width:794px;height:1123px;background:#fff;padding:0 44px;position:relative;overflow:hidden;margin-bottom:10px}
+.rep .banda{background:var(--accent);color:#fff;margin:0 -44px 18px;padding:18px 44px 14px}
+.rep .banda h1{margin:0;font-size:19px;font-weight:650}
+.rep .banda p{margin:3px 0 0;font-size:11px;opacity:.9}
+.rep h2{font-size:14px;margin:16px 0 4px;color:var(--accent)}
+.rep h3{font-size:11.5px;margin:0 0 4px;font-weight:600}
+.rep .sub{font-size:10px;color:var(--ink-2);margin:0 0 8px}
+.rep .tiles{display:grid;grid-template-columns:repeat(var(--n,5),1fr);gap:8px;margin-bottom:6px}
+.rep .tile{border:1px solid var(--border);border-radius:8px;padding:8px 10px}
+.rep .tile .et{font-size:9.5px;color:var(--ink-2)} .rep .tile .v{font-size:19px;font-weight:600;margin-top:1px} .rep .tile .s{font-size:9px;color:var(--ink-2)}
+.rep table{border-collapse:collapse;width:100%;font-variant-numeric:normal;font-size:10.5px}
+.rep td{font-feature-settings:normal}
+.rep th,.rep td{padding:5px 5px;border-bottom:1px solid var(--grid);text-align:right;white-space:nowrap}
+.rep th{font-size:9.5px;color:var(--ink-2);font-weight:600;white-space:normal;vertical-align:bottom;line-height:1.2}
+.rep th.izq,.rep td.izq{text-align:left}
+.rep .g2{display:grid;grid-template-columns:1fr 1fr;gap:14px 16px}
+.rep .caja{border:1px solid var(--border);border-radius:8px;padding:8px 10px 6px}
+.rep .mapa td{text-align:center;border:2px solid #fff;font-size:10px}
+.rep .mapa td.izq{text-align:left}
+.rep .punto{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:middle}
+.rep .pie{position:absolute;left:44px;right:44px;bottom:16px;display:flex;justify-content:space-between;font-size:9px;color:var(--ink-2);border-top:1px solid var(--grid);padding-top:6px}
+.rep .up{color:var(--up)} .rep .down{color:var(--down)} .rep .neu{color:var(--ink-2)}
 </style>
 </head>
 <body>
@@ -105,6 +135,7 @@ footer{text-align:center;color:var(--ink-2);font-size:12px;padding:10px}
   <div class="barra">
     <label>Periodo<select id="fPeriodo"></select></label>
     <label>Estado<select id="fEstado"></select></label>
+    <button type="button" class="btn" id="btnPDF" title="Reporte con el periodo y el estado seleccionados; incluye una página por hotel">⬇ Descargar reporte PDF</button>
   </div>
 
   <div class="tarjetas" id="tarjetas"></div>
@@ -432,6 +463,196 @@ try{ temaInicial = localStorage.getItem('gmm-tema') || 'claro'; }catch(e){}
 aplicaTema(temaInicial, false);
 document.querySelectorAll('.tema button').forEach(b => b.onclick = () => { aplicaTema(b.dataset.t, true); render(); renderDetalle(); });
 mq.addEventListener('change', () => { if(!document.documentElement.dataset.tema){ render(); renderDetalle(); } });
+// ---------- reporte PDF ----------
+const LIBS = [
+  'https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js',
+  'https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js',
+];
+const cargaScript = src => new Promise((ok, mal) => {
+  if([...document.scripts].some(s => s.src===src)) return ok();
+  const s = document.createElement('script'); s.src = src; s.onload = ok;
+  s.onerror = () => mal(new Error('No se pudo descargar ' + src)); document.head.appendChild(s);
+});
+const esc = t => String(t).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+function opcionesRep(cv, extra={}){
+  const ink2 = '#666666', grid = '#e7e7e7', axis = '#c2c2c2';
+  const o = {
+    responsive:false, animation:false, devicePixelRatio:2.5,
+    plugins:{legend:{position:'bottom', labels:{color:ink2, usePointStyle:true, pointStyle:'circle', boxWidth:7, boxHeight:7, font:{size:9.5}, padding:8}},
+             tooltip:{enabled:false}},
+    scales:{x:{grid:{display:false}, border:{color:axis}, ticks:{color:ink2, font:{size:9.5}, maxRotation:0, autoSkip:true}},
+            y:{beginAtZero:true, grid:{color:grid}, border:{display:false}, ticks:{color:ink2, font:{size:9.5}, maxTicksLimit:6}}}
+  };
+  if(extra.stacked){ o.scales.x.stacked = o.scales.y.stacked = true; }
+  if(extra.fmt){ o.scales.y.ticks.callback = extra.fmt; }
+  if(extra.sinLeyenda){ o.plugins.legend.display = false; }
+  return o;
+}
+
+async function generarPDF(){
+  const btn = document.getElementById('btnPDF');
+  const txt = btn.textContent; btn.disabled = true;
+  const avance = t => btn.textContent = t;
+  const graficas = [];
+  let rep;
+  try{
+    avance('Preparando…');
+    await Promise.all(LIBS.map(cargaScript));
+    const op = opcPer.find(o=>o.v===fPer.value), ps = op.ps;
+    const claves = H.filter(h => !fEst.value || h.estado===fEst.value).map(h=>h.clave);
+    const filas = ordena(filasDe(claves, ps)); filas.forEach((f,i)=>f.pos=i+1);
+    const ultimo = ps.at(-1);
+    const ambito = fEst.value ? `Hoteles de ${fEst.value}` : 'Todos los hoteles';
+    const fechaGen = new Date().toLocaleDateString('es-MX',{day:'numeric', month:'long', year:'numeric'});
+
+    rep = document.createElement('div'); rep.className = 'rep'; document.body.appendChild(rep);
+    const cs = v => getComputedStyle(rep).getPropertyValue(v).trim();
+    const paginas = [];
+    const nuevaPag = () => { const p = document.createElement('div'); p.className='pag'; rep.appendChild(p); paginas.push(p); return p; };
+    const lienzo = (cont, w, h) => { const c = document.createElement('canvas'); c.width=w; c.height=h; c.style.width=w+'px'; c.style.height=h+'px'; cont.appendChild(c); return c; };
+    const grafica = (cont, w, h, cfg) => { graficas.push(new Chart(lienzo(cont,w,h), cfg)); };
+    const tiles = (lista) => `<div class="tiles" style="--n:${lista.length}">${lista.map(([e,v,s])=>`<div class="tile"><div class="et">${e}</div><div class="v">${v}</div><div class="s">${s||''}</div></div>`).join('')}</div>`;
+
+    // --- Página 1: resumen y ranking ---
+    let p = nuevaPag();
+    const g = claves.map(c=>suma(c,ps)).filter(Boolean).reduce((a,x)=>{CAMPOS.forEach(c=>a[c]+=x[c]);return a;}, Object.fromEntries(CAMPOS.map(c=>[c,0])));
+    const gl = g.lle_res+g.lle_ext;
+    p.innerHTML = `
+      <div class="banda"><h1>Grupo Mundo Maya · Reporte de desempeño hotelero</h1>
+        <p>${esc(op.t)} · ${esc(ambito)} (${claves.length}) · elaborado el ${fechaGen} con datos a ${etqPerL(D.meta.ultimo_periodo)}</p></div>
+      <h2>Indicadores del grupo</h2>
+      ${tiles([
+        ['Ocupación del grupo', pct(g.disp?g.ocu/g.disp:null), `${nf0.format(g.ocu)} de ${nf0.format(g.disp)} cuartos-noche`],
+        ['Llegadas totales', nf0.format(gl), 'nacionales + extranjeros'],
+        ['Llegadas nacionales', nf0.format(g.lle_res), `${pct(gl?g.lle_res/gl:null)} del total`],
+        ['Llegadas extranjeros', nf0.format(g.lle_ext), `${pct(gl?g.lle_ext/gl:null)} del total`],
+        ['Turistas noche', nf0.format(g.tn_res+g.tn_ext), `${nf0.format(g.tn_res)} nac. · ${nf0.format(g.tn_ext)} ext.`],
+      ])}
+      <h2>Ranking de hoteles</h2>
+      <p class="sub">Ordenado por ${esc(etqOrden())}${ps.length>1?' · Δ ocupación compara el último mes del periodo con el anterior':''}.</p>
+      <table><thead><tr><th>#</th><th class="izq">Hotel</th><th class="izq">Estado</th>${COLS.map(c=>`<th>${c.t}</th>`).join('')}</tr></thead><tbody>${
+        filas.map(f=>`<tr><td>${f.pos}</td><td class="izq"><span class="punto" style="background:${cs(f.h.slot)}"></span>${esc(f.h.hotel)}</td><td class="izq">${esc(f.h.estado)}</td>${
+          COLS.map(c=>`<td class="${c.k==='delta'&&f.delta!=null?(f.delta>=0.0005?'up':f.delta<=-0.0005?'down':'neu'):''}">${c.f(f[c.k])}</td>`).join('')}</tr>`).join('')
+      }</tbody></table>
+      <h2>Resumen mensual del grupo</h2>
+      <table><thead><tr><th class="izq">Mes</th><th>Tasa de ocupación</th><th>Llegadas totales</th><th>Llegadas nacionales</th><th>Llegadas extranjeros</th><th>% extranjeros</th><th>Turistas noche</th></tr></thead><tbody>${
+        P.map(per=>{ const s = claves.map(c=>suma(c,[per])).filter(Boolean).reduce((a,x)=>{CAMPOS.forEach(c=>a[c]+=x[c]);return a;}, Object.fromEntries(CAMPOS.map(c=>[c,0])));
+          const l = s.lle_res+s.lle_ext;
+          return `<tr${ps.includes(per)?' style="font-weight:600"':''}><td class="izq">${etqPerL(per)}</td><td>${pct(s.disp?s.ocu/s.disp:null)}</td><td>${nf0.format(l)}</td><td>${nf0.format(s.lle_res)}</td><td>${nf0.format(s.lle_ext)}</td><td>${pct(l?s.lle_ext/l:null)}</td><td>${nf0.format(s.tn_res+s.tn_ext)}</td></tr>`; }).join('')
+      }</tbody></table>
+      ${ps.length < P.length ? '<p class="sub" style="margin-top:6px">En negritas, los meses del periodo seleccionado.</p>' : ''}`;
+
+    // --- Página 2: evolución mensual (6 indicadores) ---
+    p = nuevaPag();
+    p.innerHTML = `<h2 style="margin-top:34px">Evolución mensual por hotel</h2><p class="sub">${etqPerL(P[0])} a ${etqPerL(P.at(-1))}.</p><div class="g2" id="rg2"></div>`;
+    const g2 = p.querySelector('#rg2');
+    SERIES.forEach(S => {
+      const caja = document.createElement('div'); caja.className='caja'; caja.innerHTML = `<h3>${S.t}</h3>`; g2.appendChild(caja);
+      grafica(caja, 330, 262, {type:'line', data:{labels:P.map(etqPer), datasets:claves.map(c=>{ const col = cs(porClave[c].slot);
+        return {label:porClave[c].hotel, data:P.map(per=>{const i=indicadores(c,[per]); return i?S.v(i):null;}), borderColor:col, backgroundColor:col,
+          borderWidth:1.8, pointRadius:2.2, pointBorderColor:'#fff', pointBorderWidth:1, cubicInterpolationMode:'monotone'};})},
+        options:opcionesRep(null,{fmt:v=>S.fmt(v)})});
+    });
+
+    // --- Página 3: mapa de calor ---
+    p = nuevaPag();
+    const pasos = ['--q1','--q2','--q3','--q4','--q5','--q6','--q7'];
+    const vals = []; claves.forEach(c=>P.forEach(per=>{const r=M[c]?.[per]; if(r&&r.disp) vals.push(r.ocu/r.disp);}));
+    const mx = Math.max(...vals, 0.0001);
+    const paso = x => Math.min(pasos.length-1, Math.floor(x/mx*pasos.length));
+    p.innerHTML = `<h2 style="margin-top:34px">Mapa de calor: tasa de ocupación mensual (%)</h2>
+      <p class="sub">Cuartos ocupados ÷ cuartos disponibles. Tono más intenso = mayor ocupación.</p>
+      <table class="mapa"><thead><tr><th class="izq">Hotel</th>${P.map(per=>`<th style="text-align:center">${etqPer(per)}</th>`).join('')}<th>Acum.</th></tr></thead><tbody>${
+        claves.map(c=>{ const tot = suma(c,P);
+          return `<tr><td class="izq"><span class="punto" style="background:${cs(porClave[c].slot)}"></span>${esc(porClave[c].hotel)}</td>${
+            P.map(per=>{const r=M[c]?.[per]; if(!r||!r.disp) return '<td>—</td>'; const x=r.ocu/r.disp, k=paso(x);
+              return `<td style="background:${cs(pasos[k])};color:${k<=2?'#0b0b0b':'#ffffff'}">${nf1.format(x*100)}</td>`;}).join('')
+          }<td><b>${tot&&tot.disp?nf1.format(tot.ocu/tot.disp*100):'—'}</b></td></tr>`;}).join('')
+      }</tbody></table>
+      <p class="sub" style="margin-top:8px">Escala: 0% ${pasos.map(s=>`<span style="display:inline-block;width:22px;height:8px;background:${cs(s)};vertical-align:middle"></span>`).join('')} ${nf1.format(mx*100)}%</p>
+      <h2>Definiciones</h2>
+      <table><tbody>
+        <tr><td class="izq"><b>Tasa de ocupación</b></td><td class="izq" style="white-space:normal">Cuartos ocupados ÷ cuartos disponibles del periodo.</td></tr>
+        <tr><td class="izq"><b>Llegadas nacionales</b></td><td class="izq" style="white-space:normal">Columna «Llegada de turistas residentes» de la base.</td></tr>
+        <tr><td class="izq"><b>Llegadas extranjeros</b></td><td class="izq" style="white-space:normal">Columna «Llegada de turistas extranjeros» de la base.</td></tr>
+        <tr><td class="izq"><b>Llegadas totales</b></td><td class="izq" style="white-space:normal">Nacionales + extranjeros.</td></tr>
+        <tr><td class="izq"><b>% extranjeros</b></td><td class="izq" style="white-space:normal">Llegadas de extranjeros ÷ llegadas totales.</td></tr>
+        <tr><td class="izq"><b>Δ ocupación</b></td><td class="izq" style="white-space:normal">Diferencia en puntos porcentuales entre el último mes del periodo y el mes anterior.</td></tr>
+        <tr><td class="izq"><b>Turistas noche</b></td><td class="izq" style="white-space:normal">Turista noche residente (nacional) + extranjero, tal como se reporta en la base.</td></tr>
+      </tbody></table>`;
+
+    // --- Una página por hotel ---
+    const grupoOcup = P.map(per => { let o=0,d=0; claves.forEach(c=>{const r=M[c]?.[per]; if(r){o+=r.ocu;d+=r.disp;}}); return d? o/d*100 : null; });
+    filas.forEach(f => {
+      const h = f.h, c = f.clave, col = cs(h.slot);
+      p = nuevaPag();
+      p.innerHTML = `
+        <div class="banda" style="padding:14px 44px 12px"><h1 style="font-size:17px">${esc(h.hotel)}</h1>
+          <p>${esc(h.estado)} · ${esc(c)} · ${h.cuartos} cuartos · ${esc(op.t)} · lugar ${f.pos} de ${filas.length} por ${esc(etqOrden())}</p></div>
+        ${tiles([
+          ['Tasa de ocupación', pct(f.ocup), f.delta==null?'':`${fmtDelta(f.delta)} vs mes previo`],
+          ['Llegadas totales', nf0.format(f.lle), ''],
+          ['Llegadas nacionales', nf0.format(f.lle_nac), `${pct(f.lle?f.lle_nac/f.lle:null)} del total`],
+          ['Llegadas extranjeros', nf0.format(f.lle_ext), `${pct(f.pctExt)} del total`],
+          ['Turistas noche', nf0.format(f.tn), ''],
+        ])}
+        <div class="caja" style="margin-top:10px" id="rLle"><h3>Llegadas de turistas por mes</h3></div>
+        <div class="g2" style="margin-top:12px"><div class="caja" id="rOcu"><h3>Tasa de ocupación mensual (%)</h3></div>
+          <div class="caja" id="rDia"><h3>Ocupación diaria, ${etqPerL(ultimo)} (%)</h3></div></div>
+        <h2 style="margin-top:12px">Detalle mensual</h2>
+        <table><thead><tr><th class="izq">Mes</th><th>Días reportados</th><th>Tasa de ocupación</th><th>Llegadas totales</th><th>Llegadas nacionales</th><th>Llegadas extranjeros</th><th>% extranjeros</th><th>Turistas noche</th></tr></thead><tbody>${
+          P.map(per=>{const r=M[c]?.[per]; if(!r) return `<tr><td class="izq">${etqPerL(per)}</td><td colspan="7" class="neu">Sin datos</td></tr>`;
+            const l=r.lle_res+r.lle_ext;
+            return `<tr${ps.includes(per)&&ps.length<P.length?' style="font-weight:600"':''}><td class="izq">${etqPerL(per)}</td><td>${r.dias}</td><td>${pct(r.disp?r.ocu/r.disp:null)}</td><td>${nf0.format(l)}</td><td>${nf0.format(r.lle_res)}</td><td>${nf0.format(r.lle_ext)}</td><td>${pct(l?r.lle_ext/l:null)}</td><td>${nf0.format(r.tn_res+r.tn_ext)}</td></tr>`;}).join('')
+        }</tbody></table>`;
+      const cN = cs('--s1'), cE = cs('--s2');
+      const bar = {borderColor:'#fff', borderWidth:{top:1.5}, borderSkipped:'bottom'};
+      grafica(p.querySelector('#rLle'), 684, 190, {type:'bar', data:{labels:P.map(etqPer), datasets:[
+        {label:'Nacionales', data:P.map(per=>M[c]?.[per]?.lle_res ?? null), backgroundColor:cN, maxBarThickness:34, ...bar, borderWidth:0},
+        {label:'Extranjeros', data:P.map(per=>M[c]?.[per]?.lle_ext ?? null), backgroundColor:cE, maxBarThickness:34, ...bar, borderRadius:{topLeft:3,topRight:3}},
+      ]}, options:opcionesRep(null,{stacked:true})});
+      grafica(p.querySelector('#rOcu'), 330, 200, {type:'line', data:{labels:P.map(etqPer), datasets:[
+        {label:h.hotel, data:P.map(per=>{const r=M[c]?.[per]; return r&&r.disp? r.ocu/r.disp*100 : null;}), borderColor:col, backgroundColor:col, borderWidth:2, pointRadius:2.5, pointBorderColor:'#fff', pointBorderWidth:1},
+        {label:fEst.value?`Promedio ${fEst.value}`:'Promedio del grupo', data:grupoOcup, borderColor:'#9c9c9c', backgroundColor:'#9c9c9c', borderWidth:1.5, borderDash:[4,3], pointRadius:0},
+      ]}, options:opcionesRep(null,{fmt:v=>v+'%'})});
+      const dias = D.diario.filter(r=>r[IDX.clave]===c && r[IDX.periodo]===ultimo).sort((a,b)=>a[IDX.dia]-b[IDX.dia]);
+      const pd = (r,k) => r[IDX.disp] ? r[IDX[k]]/r[IDX.disp]*100 : 0;
+      grafica(p.querySelector('#rDia'), 330, 200, {type:'bar', data:{labels:dias.map(r=>r[IDX.dia]), datasets:[
+        {label:'Nacionales', data:dias.map(r=>pd(r,'ocu_res')), backgroundColor:cN, maxBarThickness:9},
+        {label:'Extranjeros', data:dias.map(r=>pd(r,'ocu_ext')), backgroundColor:cE, maxBarThickness:9, borderRadius:{topLeft:2,topRight:2}},
+      ]}, options:opcionesRep(null,{stacked:true, fmt:v=>v+'%'})});
+    });
+
+    // pies de página
+    paginas.forEach((pg,i) => pg.insertAdjacentHTML('beforeend',
+      `<div class="pie"><span>Grupo Mundo Maya · Reporte de desempeño hotelero · ${esc(op.t)}</span><span>Página ${i+1} de ${paginas.length}</span></div>`));
+
+    // --- a PDF ---
+    const { jsPDF } = window.jspdf;
+    const pdf = new jsPDF({unit:'pt', format:'a4', orientation:'portrait', compress:true});
+    const W = pdf.internal.pageSize.getWidth(), Hh = pdf.internal.pageSize.getHeight();
+    for(let i=0;i<paginas.length;i++){
+      avance(`Generando PDF… ${i+1}/${paginas.length}`);
+      const canvas = await html2canvas(paginas[i], {scale:2, backgroundColor:'#ffffff', logging:false, useCORS:true});
+      if(i) pdf.addPage();
+      pdf.addImage(canvas.toDataURL('image/jpeg', 0.9), 'JPEG', 0, 0, W, Hh);
+    }
+    pdf.setProperties({title:`Reporte de desempeño hotelero · Grupo Mundo Maya · ${op.t}`, author:'SECTUR', subject:'Grupo Mundo Maya'});
+    const sufijo = (fEst.value ? '_' + normalizaNombre(fEst.value) : '');
+    pdf.save(`Reporte_GMM_${op.v.replace(/^A/,'Acumulado_')}${sufijo}.pdf`);
+  }catch(e){
+    console.error(e);
+    alert('No se pudo generar el PDF: ' + e.message + '\nRevise su conexión a internet e intente de nuevo.');
+  }finally{
+    graficas.forEach(ch=>ch.destroy());
+    rep?.remove();
+    btn.disabled = false; btn.textContent = txt;
+  }
+}
+const normalizaNombre = t => t.normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/\s+/g,'_');
+document.getElementById('btnPDF').onclick = generarPDF;
+
 render(); renderDetalle();
 })();
 </script>
